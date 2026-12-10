@@ -37,6 +37,7 @@ repeat a story already covered unless there is a real update, and say what chang
 
 ```bash
 cd suzu-reels && git pull
+git config user.name "Sushil Kumar"; git config user.email "sushil@suzutravels.com"   # owner's rule for all commits
 date "+%Y-%m-%d %H:%M %Z"; TZ=Asia/Kolkata date "+IST %Y-%m-%d %H:%M"
 tail -n 15 log/runs.csv; cat log/strategy.md; ls log/ | tail -n 5
 python3 -c "import PIL; print(PIL.__version__)"; ffmpeg -version | head -1
