@@ -22,7 +22,7 @@ fails a gate.
 
 **Never:** publish to SuzuCart / Suzu Technology accounts (FB 644865482585764, IG 17841461758889387) or the page
 named "Suzu Travel" (1034132319777064); create campaigns; change any budget; spend on video generation
-(Kling etc.); use any other phone number; use more than 5 hashtags; post without the AI label.
+(Kling etc.); use any other phone number; use more than 5 hashtags; post to Instagram without the AI label.
 
 ## Slots
 
@@ -77,14 +77,40 @@ Save as `episodes/<ep>/script.txt`.
    `words_download_url` to `episodes/<ep>/words.json`.
 5. Check duration 55–95 s (`ffprobe`). If outside, shorten/lengthen the script once and regenerate.
 
-## Step 5 — visuals
+## Step 5 — visuals (every reel must look new — owner's rule, 2026-12-11)
 
-* Reuse `assets/img/*.jpg` and `assets/vid/*.mp4` where they fit (`ls assets/img`). Names describe the content.
-* Generate at most **2 new images** per reel (`creative_generate_image`, 9:16, 2K, generations_count 1,
-  photorealistic cinematic, "No text, no logos, no watermark"). Prompts must not show real identifiable people,
-  real brands or logos. Download the PNG (`content_url`), convert to JPG q90 into `assets/img/<descriptive_name>.jpg`
-  so the library grows.
-* ElevenLabs budget: **≤ 1,500 credits per reel** (speech ≈ 600, image ≈ 150–300 each).
+A viewer who saw yesterday's reel must not recognise today's backgrounds. The news changes every day, so the
+pictures must change with it and match today's story. Bright, colourful, cinematic — never grey and samey.
+
+1. **Check what was used recently.** `tail -n 8 log/visuals.csv` (columns: date, episode, cover_bg, backgrounds).
+   Every `img:`/`vid:` used in the **last 4 reels** is banned for this reel. Never reuse the previous reel's
+   cover image or hook background, in any slot.
+2. **Make 3 new images for today's story** (`creative_generate_image`, model above, 9:16, 2K, generations_count 1,
+   one at a time on the same flow). Use them for the cover, the hook scene and the biggest fact beat. Each image
+   must show the *specific* place and condition in today's news — e.g. "Keylong houses buried in fresh snow at
+   dawn", "queue of 4×4 vehicles at Atal Tunnel south portal", "Narkanda apple orchards under first snow" — not a
+   generic snowy mountain. Vary every prompt across the three images and against recent ones:
+   * time of day: dawn / bright noon / golden hour / blue hour / night lights;
+   * camera: drone aerial, wide valley, low angle, street level, close-up detail (icicles, chains on tyres, a
+     closed-road barrier, steaming chai at a dhaba);
+   * a colour pop: red bus, yellow road sign, prayer flags, colourful houses, orange alert lights, blue sky.
+   Always add: "photorealistic, cinematic, vivid colours, sharp, no text, no logos, no watermark". No real
+   identifiable people, real brands or logos. Download the PNG (`content_url`), convert to JPG q90 into
+   `assets/img/<descriptive_name>.jpg` so the library keeps growing.
+3. **Fill the other scenes from the library** (`ls assets/img assets/vid`): only images that match the story,
+   none from the banned list, each used once per reel, preferring ones not used for the longest time. If nothing
+   fits a scene, re-use one of today's new images with a different crop/motion rather than an old repeat.
+4. **Make the motion different too** (per-scene `bg_opts`, see `engine/render.py`): set `z0`/`z1` and `f0`/`f1`
+   so neighbouring scenes alternate push-in, pull-out, left→right, right→left and bottom→top pans; `dim`
+   0.30–0.40 for photos (brighter than before), `blur` only behind dense panels; `snow: true` only when the story
+   is snowfall.
+5. **Vary the layout**: don't copy the previous reel's scene order. Use at least 2 scene kinds that the last reel
+   of the same slot did not use, and change the hook (different badge, counter or pill wording/colour).
+6. After publishing, append one row to `log/visuals.csv` (Step 9).
+
+* ElevenLabs budget: **≤ 1,500 credits per reel** (speech ≈ 600, image ≈ 150–300 each). Call `account_get_usage`
+  once per run: if (remaining credits ÷ reels left until the reset, at 2 per day) is below 1,300, make 2 new images
+  instead of 3 and note it in the run log. Never exceed the budget to add images.
 
 ## Step 6 — episode.json
 
@@ -164,15 +190,15 @@ middle and end and look at them; open `cover.jpg` — it must be bright, readabl
    hook + ` #Shorts`, `description` = caption with `https://suzutravels.com`, `tags` 8–12 relevant (English
    + Hindi place names, last one "Suzu Travels"), `category_id` "19", `privacy_status` "public",
    `made_for_kids` "false", `notify_subscribers` "true", `default_language` / `default_audio_language` "hi".
-   Then set the AI disclosure with action `_zap_raw_request`: PUT `https://www.googleapis.com/youtube/v3/videos`,
-   querystring `{"part":"status"}`, header Content-Type application/json, body
-   `{"id":"<video id>","status":{"privacyStatus":"public","selfDeclaredMadeForKids":false,"embeddable":true,"publicStatsViewable":true,"license":"youtube","containsSyntheticMedia":true}}`
-   and confirm the response shows `containsSyntheticMedia: true`.
+   Do **not** run any extra YouTube request for the AI/altered-content disclosure — the owner dropped that step on
+   2026-12-11 (one upload call per reel only).
 
 ## Step 9 — log, commit, notify
 
 * Append a row to `log/runs.csv`: date, slot, episode, topic, ig_media_id, ig_permalink, fb_video_id, yt_video_id, ad_id,
   el_credits (sum of generation costs), status (`published` / `failed` / `partial`), notes.
+* Append a row to `log/visuals.csv`: date, episode, cover_bg, and all scene backgrounds separated by `;`
+  (e.g. `img:keylong_snow_dawn;vid:snow_mountain_storm;…`). Step 5 reads this to avoid repeats.
 * `git add -A && git commit -m "Reel <ep>: <topic>" && git push` (no co-author or tool attribution lines).
 * Send the owner one short message (Hindi/Hinglish): topic, Instagram + Facebook + YouTube links, anything that failed.
 
