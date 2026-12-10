@@ -100,7 +100,7 @@ a surprise or a question ("183 सड़कें बंद", "समुद्�
 dramatic, bright, colourful image of the episode (a new generated image is fine if nothing fits); never a dark,
 blurred or empty frame; text must not cover the main subject's face/focal point. Make 2 variants
 (`python3 engine/thumb.py BG out.jpg --kicker .. --title .. .. --highlight ..`), look at both side by side, keep the
-stronger one as `episodes/<ep>/cover.jpg`.
+stronger one as `episodes/<ep>/cover.jpg` **before** `render.py all` — the cover is also burned in as the reel's first 0.4 s (silent pre-roll), so Facebook, which picks its own thumbnail frame, shows it too.
 
 Each scene: `{"t": <VO sec it starts>, "kind": ..., "bg": "img:<name>" | "vid:<name>", "bg_opts": {"dim": .3–.6, "blur": 0–6, "rate": for video}, "snow": true|false, "params": {...}}`.
 Take every `t` / `at` from `words.json` start times of the word where that beat begins. Scene kinds (params are

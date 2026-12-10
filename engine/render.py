@@ -79,7 +79,11 @@ def bg_frames(i):
         if dim: fr = ImageEnhance.Brightness(fr).enhance(1 - dim)
         yield fr
 
+_COVER = {}
 def compose(bg, i, t):
+    if t < PRE and os.path.isfile(f"{EP}/cover.jpg"):   # silent pre-roll shows the thumbnail -> platforms that pick their own frame (Facebook) get the cover
+        if "im" not in _COVER: _COVER["im"] = Image.open(f"{EP}/cover.jpg").convert("RGB").resize((W, H))
+        return _COVER["im"]
     s = SC[i]; fr = bg.convert("RGBA")
     L.vignette(fr)
     if s.get("snow"): L.snow(fr, t)
@@ -159,6 +163,7 @@ if __name__ == "__main__":
         for s, (a, b) in zip(SC, WIN): print(f"{s['kind']:11s} {a:6.2f}-{b:6.2f}")
     elif cmd == "all":
         os.makedirs(f"{EP}/seg", exist_ok=True)
+        if not os.path.isfile(f"{EP}/cover.jpg"): cover()   # make/choose the thumbnail first; it is also the video's opening frame
         with Pool(min(6, os.cpu_count() or 2)) as pool:
             for i, n in pool.imap_unordered(render_seg, range(len(SC))): print("seg", i, n, flush=True)
-        mix(); cover(); print("done", f"{EP}/reel.mp4", TOTAL)
+        mix(); print("done", f"{EP}/reel.mp4", TOTAL)
