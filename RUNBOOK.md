@@ -1,0 +1,167 @@
+# Suzu Travels — automated travel-news reels: runbook
+
+This runbook is executed by scheduled tasks. Each run starts in a fresh cloud session with no memory of earlier
+runs, so everything the run needs is in this repo. Follow it step by step. Publishing is fully automatic (the
+owner approved this on 2026-12-11), so the quality gates below replace human review: never publish a reel that
+fails a gate.
+
+## Fixed facts (never change)
+
+| Item | Value |
+|---|---|
+| Brand | Suzu Travels — Himachal-based DMC ("DMC of India", 7+ years) |
+| Only phone number | +91 70874 88961 · website suzutravels.com |
+| Instagram account | @suzutravels — `instagram_user_id` 17841452423207372 |
+| Facebook Page | Suzu Travels — `page_id` 102371355018489 |
+| Ad account | act_206984245998270 (INR, budgets in paise) |
+| Always-on boost | campaign 52619801881795 (₹200/day, set by owner), ad set 52619801900595 |
+| Collaborator invite | `sushil.suzu` on every Instagram reel |
+| Voice | ElevenLabs voice_id `cNM4k58MTssBgQ6BHNt7` ("Sushil Hindi Punjabi"), model `eleven_v4`, `generations_count` 1 |
+| Image model | `gemini-nano-banana-2.1`, aspect 9:16, resolution 2K, `generations_count` 1 |
+
+**Never:** publish to SuzuCart / Suzu Technology accounts (FB 644865482585764, IG 17841461758889387) or the page
+named "Suzu Travel" (1034132319777064); create campaigns; change any budget; spend on video generation
+(Kling etc.); use any other phone number; use more than 5 hashtags; post without the AI label.
+
+## Slots
+
+| Slot | Time (IST) | Content |
+|---|---|---|
+| `am` | 07:40 | **Weather & roads bulletin.** Overnight snow/rain, closed roads & passes, alerts for today, what tourists should do. Himachal by default; switch to Uttarakhand / J&K / Ladakh when the bigger news is there. Brand header: `["हिमाचल", "स्नो बुलेटिन"]` (or e.g. `["उत्तराखंड", "मौसम बुलेटिन"]`). |
+| `pm` | 18:40 | **Travel news / planner.** Rotate: travel-industry or rule news (permits, fees, trains/flights, new roads/tunnels, festivals & events), tomorrow's forecast + where to go, or a "hidden fact about a famous place" explainer (our best performers: Kanyakumari 485k views, Shrikhand 270k views). Brand header: `["सुज़ू", "ट्रैवल अपडेट"]`. |
+
+If the slot's main angle has nothing new since the last run (check `log/runs.csv`), use the other angle — never
+repeat a story already covered unless there is a real update, and say what changed.
+
+## Step 1 — set up and read history
+
+```bash
+cd suzu-reels && git pull
+date "+%Y-%m-%d %H:%M %Z"; TZ=Asia/Kolkata date "+IST %Y-%m-%d %H:%M"
+tail -n 15 log/runs.csv; cat log/strategy.md; ls log/ | tail -n 5
+python3 -c "import PIL; print(PIL.__version__)"; ffmpeg -version | head -1
+```
+Episode folder: `episodes/YYYY-MM-DD-<slot>/` (IST date).
+
+## Step 2 — research (facts only)
+
+* Use WebSearch (mode "standard"; "extended" when results are thin or stale) and WebFetch. Search several angles in one turn.
+* Allowed sources: IMD / Meteorological Centre Shimla, state disaster-management / police / district administration,
+  PTI, IANS, ANI, The Tribune, Hindustan Times, Times of India, Indian Express, Amar Ujala, Dainik Bhaskar,
+  Free Press Journal, official tourism / railway / airline notices. Forecast numbers may come from the met.no
+  Locationforecast API (`curl -A "SuzuTravelsReels/1.0 suzutravels.com" "https://api.met.no/weatherapi/locationforecast/2.0/compact?lat=..&lon=.."`).
+* Every number on screen must appear in a source dated within the last 48 hours (or be clearly labelled
+  "अनुमान" when it is a model forecast). When two sources disagree, use IMD / official, else the more
+  conservative figure, and do not show the conflicting one.
+* Write `episodes/<ep>/research.md`: each fact with its source title, URL and date.
+* If there is no reliable fresh material at all, make an evergreen explainer (hidden fact about a place) instead.
+
+## Step 3 — script (Hindi, 60–90 s spoken, 150–210 words)
+
+Structure: **hook (0–5 s, a number or surprise, never "नमस्कार")** → title line ("ये है सुज़ू ट्रैवल्स का …") →
+3–5 fact beats → "Suzu plan" for tourists (practical advice + soft booking line) → CTA ("फ़ॉलो कीजिए — और
+… दोस्त को ये भेजिए"). Anchor style with ElevenLabs audio tags `[urgent]`, `[confidently]`, `[warmly]` at
+paragraph starts. Write numbers as digits. No English words that the Devanagari font cannot draw on screen
+(no Latin letters inside on-screen Hindi strings — write "फ़ोर-बाय-फ़ोर" / "4×4", "राष्ट्रीय राजमार्ग 5", not "NH-5").
+Save as `episodes/<ep>/script.txt`.
+
+## Step 4 — voice + transcript (ElevenLabs)
+
+1. `creative_create_flow` (name `Suzu reels <ep>`), keep the `flow_id`.
+2. `creative_generate_speech` with the script, voice/model above, `generations_count` 1, same `flow_id`.
+3. Poll `creative_get_flow_run_status` (every ~10 s) until complete; download the audio from the returned
+   `url` with `curl -s "<url>" -o episodes/<ep>/vo.mp3` (use the exact signed URL).
+4. `creative_transcribe_audio` with `model_id` eleven_scribe_v1, `connect_from` = the TTS node id; poll; download
+   `words_download_url` to `episodes/<ep>/words.json`.
+5. Check duration 55–95 s (`ffprobe`). If outside, shorten/lengthen the script once and regenerate.
+
+## Step 5 — visuals
+
+* Reuse `assets/img/*.jpg` and `assets/vid/*.mp4` where they fit (`ls assets/img`). Names describe the content.
+* Generate at most **2 new images** per reel (`creative_generate_image`, 9:16, 2K, generations_count 1,
+  photorealistic cinematic, "No text, no logos, no watermark"). Prompts must not show real identifiable people,
+  real brands or logos. Download the PNG (`content_url`), convert to JPG q90 into `assets/img/<descriptive_name>.jpg`
+  so the library grows.
+* ElevenLabs budget: **≤ 1,500 credits per reel** (speech ≈ 600, image ≈ 150–300 each).
+
+## Step 6 — episode.json
+
+Write `episodes/<ep>/episode.json` (see `episodes/2026-12-10-test/episode.json` for a complete example).
+Top level: `date_label` ("11 दिसंबर 2026"), `brand` (2 strings), `ticker` (4–6 short Hindi headlines),
+`no_captions_from` (VO second where the CTA starts), `impacts` (VO seconds of big number reveals),
+`cover` {`bg`, `kicker`, `title` [2 short lines, ≤ 16 chars each], `highlight`}, `scenes` [...].
+
+Each scene: `{"t": <VO sec it starts>, "kind": ..., "bg": "img:<name>" | "vid:<name>", "bg_opts": {"dim": .3–.6, "blur": 0–6, "rate": for video}, "snow": true|false, "params": {...}}`.
+Take every `t` / `at` from `words.json` start times of the word where that beat begins. Scene kinds (params are
+documented in `engine/scenes.py` docstrings):
+
+| kind | use for |
+|---|---|
+| `hook` | first scene: badge, 2 lines, counter, pill |
+| `title` | "Suzu … बुलेटिन" title card |
+| `bars` | ranked numbers (snowfall cm, temperatures, rainfall) |
+| `big_number` | one big count + breakdown rows or a warning card |
+| `fact` | "मज़ेदार बात" surprising fact |
+| `map_alert` | **Himachal only** district alert map (districts: lahaul-spiti chamba kangra kullu mandi kinnaur shimla una solan sirmaur hamirpur bilaspur) |
+| `temp_map` | Himachal map with temperature pins (lon/lat) |
+| `cards` | 1–3 place/forecast cards (any state) |
+| `duo` | two big numbers side by side |
+| `plan` | "सुज़ू का प्लान" with a big date box and 2 chips |
+| `list` | up to 5 checklist tips |
+| `promo` | booking push with the phone number |
+| `statement` | generic timed headline lines |
+| `cta` | follow + share (last VO scene) |
+
+An `end` card is appended automatically. Scenes should be 4–11 s long; vary backgrounds (no image twice in a row).
+
+## Step 7 — render and check (quality gates)
+
+```bash
+python3 engine/render.py episodes/<ep> windows
+python3 engine/render.py episodes/<ep> preview /tmp/p1.jpg <one time inside every scene, output seconds = VO+0.4>
+```
+Open the preview with Read and check every tile: no overlapping or cut-off text, no tofu boxes (□), numbers match
+research.md, captions readable, no empty-looking scene. Fix episode.json and re-preview until clean. Then:
+
+```bash
+python3 engine/render.py episodes/<ep> all      # -> reel.mp4 + cover.jpg
+```
+Check: duration 60–100 s; `ffmpeg -i reel.mp4 -af ebur128 -f null -` integrated ≈ −14 LUFS; extract frames at 1 s,
+middle and end and look at them; open `cover.jpg` — it must be bright, readable, headline inside the middle
+(3:4 grid crop), no black frame. **If any gate fails after two fix attempts, do not publish**: log status
+`failed` with the reason and notify the owner.
+
+## Step 8 — publish (Pipeboard Meta tools)
+
+1. `URL=$(tools/host.sh episodes/<ep>/reel.mp4)` and `COVER=$(tools/host.sh episodes/<ep>/cover.jpg)` — links
+   expire in 15 min, so create them right before publishing.
+2. Caption (Hindi, write to `caption.txt`): headline line with emoji, 4–6 fact lines, Suzu plan line, booking line
+   `📞 +91 70874 88961 | suzutravels.com`, share/follow line, sources line, "दृश्य सांकेतिक हैं, एआई द्वारा बनाए गए।",
+   then **exactly ≤ 5 hashtags** (topic-specific trending ones + `#SuzuTravels`).
+3. `publish_instagram_media`: instagram_user_id 17841452423207372, media_type REELS, video_url, cover_url,
+   caption, collaborators ["sushil.suzu"], is_ai_generated true, share_to_feed true, skip_if_recently_published true.
+4. `publish_facebook_page_post`: page_id 102371355018489, post_type VIDEO, video_url (fresh link if >10 min),
+   video_title (short headline), message (same caption), account_id act_206984245998270.
+5. Boost: `create_existing_post_ad_creative` (account act_206984245998270, page_id 102371355018489,
+   source_instagram_media_id = new media id, instagram_user_id 17841452423207372), then `create_ad`
+   (adset_id 52619801900595, status ACTIVE, name `Auto <ep>`). Then list ads in that ad set and **pause ads whose
+   reel is older than 48 h** (keep at most the 4 newest active). Never touch budgets or other campaigns.
+
+## Step 9 — log, commit, notify
+
+* Append a row to `log/runs.csv`: date, slot, episode, topic, ig_media_id, ig_permalink, fb_video_id, ad_id,
+  el_credits (sum of generation costs), status (`published` / `failed` / `partial`), notes.
+* `git add -A && git commit -m "Reel <ep>: <topic>" && git push` (no co-author or tool attribution lines).
+* Send the owner one short message (Hindi/Hinglish): topic, Instagram + Facebook links, anything that failed.
+
+## Nightly report (separate task, 22:10 IST)
+
+1. Read `log/runs.csv`; for reels of the last 7 days collect metrics with `get_instagram_posts`
+   (include_insights), `get_facebook_posts` and `get_insights` for campaign 52619801881795 (spend, reach).
+2. Pause ads in ad set 52619801900595 for reels older than 48 h.
+3. Write `log/report-YYYY-MM-DD.md`: per reel views, reach, likes, comments, shares, saves; spend and cost per
+   engagement; best and worst topic/slot; followers change. Commit and push.
+4. Sundays: add a weekly analysis — which slot/topic types win, what to do more/less next week (write it into
+   `log/strategy.md` so the reel runs read it in Step 1), and whether organic reach is strong enough to suggest
+   lowering the ₹200/day budget (only *suggest*; the owner changes budgets).
+5. Send the owner a short summary message. If a Meta or ElevenLabs connection is failing, say exactly what to reconnect.

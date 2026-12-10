@@ -1,0 +1,6 @@
+episodes/*/seg/
+episodes/*/video_only.mp4
+episodes/*/reel.mp4
+episodes/*/*.mp3
+__pycache__/
+*.tmp.mp4
