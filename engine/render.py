@@ -118,28 +118,10 @@ def preview(path, times):
 
 # ---------------------------------------------------------------- cover / thumbnail
 def cover():
+    from thumb import make_thumb
     cv = ep.get("cover", {})
     kind, path = resolve(cv.get("bg") or next(s["bg"] for s in SC if s["bg"].startswith("img:")))
-    im = Image.open(path).convert("RGB")
-    s = max(W / im.width, H / im.height); im = im.resize((int(im.width * s) + 1, int(im.height * s) + 1), Image.LANCZOS)
-    im = im.crop(((im.width - W) // 2, (im.height - H) // 2, (im.width - W) // 2 + W, (im.height - H) // 2 + H))
-    im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(1.15)).enhance(1.08)
-    fr = im.convert("RGBA")
-    g = Image.new("RGBA", (W, H), (0, 0, 0, 0)); d = ImageDraw.Draw(g)
-    for y in range(H):   # darken the middle band where the headline sits, keep the photo readable top and bottom
-        k = max(0.0, 1 - abs(y - 900) / 700); d.line((0, y, W, y), fill=(0, 0, 0, int(40 + 150 * k)))
-    fr.alpha_composite(g)
-    L.header(fr)
-    y = 520   # everything important stays inside the 3:4 grid crop (y 240..1680)
-    if cv.get("kicker"): put(fr, pill(cv["kicker"], 54, RED, r=12, padx=34), W / 2, y); y += 130
-    for k, ln in enumerate(cv.get("title", [])):
-        put(fr, T(ln, 120, fill=ICE if k % 2 else WHITE, stroke=0), W / 2, y + 70); y += 155
-    if cv.get("highlight"):
-        put(fr, pill(cv["highlight"], 72, YELLOW, (20, 10, 0), r=18, padx=44, pady=20), W / 2, y + 70); y += 170
-    br = txt("SUZU TRAVELS", ("cinzel", 64, None), GOLD)
-    put(fr, rrect(br.width + 40, br.height - 8, 40, (0, 0, 0), 170, outline=GOLD, ow=2), W / 2, 1560)
-    put(fr, br, W / 2, 1560)
-    fr.convert("RGB").save(f"{EP}/cover.jpg", quality=92)
+    make_thumb(path, f"{EP}/cover.jpg", cv.get("kicker"), cv.get("title", []), cv.get("highlight"), cv.get("date", ep["date_label"].rsplit(" ", 1)[0]))
 
 # ---------------------------------------------------------------- mix
 def mix():

@@ -15,6 +15,7 @@ fails a gate.
 | Facebook Page | Suzu Travels — `page_id` 102371355018489 |
 | Ad account | act_206984245998270 (INR, budgets in paise) |
 | Always-on boost | campaign 52619801881795 (₹200/day, set by owner), ad set 52619801900595 |
+| YouTube channel | Suzu Travels `UCXJG81FqAOrT3tm18ka3yaA` via Zapier app `YouTubeV4CLIAPI` |
 | Collaborator invite | `sushil.suzu` on every Instagram reel |
 | Voice | ElevenLabs voice_id `cNM4k58MTssBgQ6BHNt7` ("Sushil Hindi Punjabi"), model `eleven_v4`, `generations_count` 1 |
 | Image model | `gemini-nano-banana-2.1`, aspect 9:16, resolution 2K, `generations_count` 1 |
@@ -90,7 +91,16 @@ Save as `episodes/<ep>/script.txt`.
 Write `episodes/<ep>/episode.json` (see `episodes/2026-12-10-test/episode.json` for a complete example).
 Top level: `date_label` ("11 दिसंबर 2026"), `brand` (2 strings), `ticker` (4–6 short Hindi headlines),
 `no_captions_from` (VO second where the CTA starts), `impacts` (VO seconds of big number reveals),
-`cover` {`bg`, `kicker`, `title` [2 short lines, ≤ 16 chars each], `highlight`}, `scenes` [...].
+`cover` {`bg`, `kicker`, `title` [2 lines], `highlight`}, `scenes` [...].
+
+**The cover/thumbnail decides whether people tap — treat it as the most important frame** (owner's rule).
+It is drawn by `engine/thumb.py`: bright photo, brand chip, red kicker, two huge outlined lines (white + yellow),
+yellow highlight pill. Rules: title lines ≤ 14 characters each, ≤ 6 words of text in total; lead with a number,
+a surprise or a question ("183 सड़कें बंद", "समुद्र निगल गया पूरा मंदिर!", "कहाँ मिलेगी बर्फ़?"); pick the most
+dramatic, bright, colourful image of the episode (a new generated image is fine if nothing fits); never a dark,
+blurred or empty frame; text must not cover the main subject's face/focal point. Make 2 variants
+(`python3 engine/thumb.py BG out.jpg --kicker .. --title .. .. --highlight ..`), look at both side by side, keep the
+stronger one as `episodes/<ep>/cover.jpg`.
 
 Each scene: `{"t": <VO sec it starts>, "kind": ..., "bg": "img:<name>" | "vid:<name>", "bg_opts": {"dim": .3–.6, "blur": 0–6, "rate": for video}, "snow": true|false, "params": {...}}`.
 Take every `t` / `at` from `words.json` start times of the word where that beat begins. Scene kinds (params are
@@ -148,12 +158,23 @@ middle and end and look at them; open `cover.jpg` — it must be bright, readabl
    (adset_id 52619801900595, status ACTIVE, name `Auto <ep>`). Then list ads in that ad set and **pause ads whose
    reel is older than 48 h** (keep at most the 4 newest active). Never touch budgets or other campaigns.
 
+6. YouTube Shorts (Zapier tools, app `YouTubeV4CLIAPI`, channel Suzu Travels UCXJG81FqAOrT3tm18ka3yaA):
+   `execute_zapier_write_action` action `upload_video` (tool_name `youtube_upload_video`) with `video` = fresh
+   host.sh link of reel.mp4, `thumbnail` = fresh host.sh link of cover.jpg (≤ 2 MB), `title` ≤ 95 chars Hindi
+   hook + ` #Shorts`, `description` = caption with `https://suzutravels.com`, `tags` 8–12 relevant (English
+   + Hindi place names, last one "Suzu Travels"), `category_id` "19", `privacy_status` "public",
+   `made_for_kids` "false", `notify_subscribers` "true", `default_language` / `default_audio_language` "hi".
+   Then set the AI disclosure with action `_zap_raw_request`: PUT `https://www.googleapis.com/youtube/v3/videos`,
+   querystring `{"part":"status"}`, header Content-Type application/json, body
+   `{"id":"<video id>","status":{"privacyStatus":"public","selfDeclaredMadeForKids":false,"embeddable":true,"publicStatsViewable":true,"license":"youtube","containsSyntheticMedia":true}}`
+   and confirm the response shows `containsSyntheticMedia: true`.
+
 ## Step 9 — log, commit, notify
 
-* Append a row to `log/runs.csv`: date, slot, episode, topic, ig_media_id, ig_permalink, fb_video_id, ad_id,
+* Append a row to `log/runs.csv`: date, slot, episode, topic, ig_media_id, ig_permalink, fb_video_id, yt_video_id, ad_id,
   el_credits (sum of generation costs), status (`published` / `failed` / `partial`), notes.
 * `git add -A && git commit -m "Reel <ep>: <topic>" && git push` (no co-author or tool attribution lines).
-* Send the owner one short message (Hindi/Hinglish): topic, Instagram + Facebook links, anything that failed.
+* Send the owner one short message (Hindi/Hinglish): topic, Instagram + Facebook + YouTube links, anything that failed.
 
 ## Nightly report (separate task, 22:10 IST)
 
