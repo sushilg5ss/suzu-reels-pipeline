@@ -1,0 +1,21 @@
+{
+ "bg": [
+  "img:kasol_parvati_river_cafe",
+  "img:kasol_parvati_river_cafe"
+ ],
+ "kicker": "कसोल पार्वती वैली",
+ "title": [
+  "कसोल",
+  "नदी किनारे सुकून"
+ ],
+ "chips": [
+  "पार्वती नदी के कैफ़े",
+  "मणिकर्ण साहिब",
+  "तोष गाँव की सैर"
+ ],
+ "route": "भुंतर • कसोल • मणिकर्ण",
+ "days": "3 रात / 4 दिन",
+ "end_line": "पहाड़ों में वीकेंड प्लान करें",
+ "music": "/root/suzu-reels/assets/music/travel_upbeat.mp3",
+ "date_label": "सुज़ू ट्रैवल्स"
+}

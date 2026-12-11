@@ -1,0 +1,21 @@
+{
+ "bg": [
+  "img:kufri_tourists_snow",
+  "img:manali_market_evening"
+ ],
+ "kicker": "शिमला मनाली पैकेज",
+ "title": [
+  "शिमला + मनाली",
+  "फ़ैमिली और हनीमून स्पेशल"
+ ],
+ "chips": [
+  "कुफ़री में बर्फ़ का मज़ा",
+  "सोलंग वैली की सैर",
+  "मॉल रोड की शाम"
+ ],
+ "route": "चंडीगढ़ • शिमला • मनाली",
+ "days": "5 रात / 6 दिन",
+ "end_line": "बर्फ़ वाली छुट्टी प्लान करें",
+ "music": "/root/suzu-reels/assets/music/travel_upbeat.mp3",
+ "date_label": "सुज़ू ट्रैवल्स"
+}

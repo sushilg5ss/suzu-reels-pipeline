@@ -1,0 +1,21 @@
+{
+ "bg": [
+  "img:khajjiar_dalhousie_meadow",
+  "img:khajjiar_dalhousie_meadow"
+ ],
+ "kicker": "धर्मशाला डलहौज़ी",
+ "title": [
+  "खज्जियार",
+  "भारत का मिनी स्विट्ज़रलैंड"
+ ],
+ "chips": [
+  "मैक्लोडगंज की शांति",
+  "खज्जियार के हरे मैदान",
+  "डलहौज़ी की ठंडी हवा"
+ ],
+ "route": "धर्मशाला • मैक्लोडगंज • डलहौज़ी",
+ "days": "4 रात / 5 दिन",
+ "end_line": "सुकून वाली ट्रिप चाहिए?",
+ "music": "/root/suzu-reels/assets/music/travel_upbeat.mp3",
+ "date_label": "सुज़ू ट्रैवल्स"
+}

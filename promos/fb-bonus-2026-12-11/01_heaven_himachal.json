@@ -1,0 +1,21 @@
+{
+ "bg": [
+  "img:sunny_snow_peaks",
+  "img:kalpa_kinnaur"
+ ],
+ "kicker": "हेवन हिमाचल",
+ "title": [
+  "धरती का स्वर्ग",
+  "एक ट्रिप, कई रंग"
+ ],
+ "chips": [
+  "बर्फ़ से ढकी चोटियाँ",
+  "सेब के बाग़ और नदियाँ",
+  "पुराने मंदिर, नई यादें"
+ ],
+ "route": "शिमला • मनाली • किन्नौर",
+ "days": "6 रात / 7 दिन",
+ "end_line": "हिमाचल बुला रहा है",
+ "music": "/root/suzu-reels/assets/music/travel_upbeat.mp3",
+ "date_label": "सुज़ू ट्रैवल्स"
+}

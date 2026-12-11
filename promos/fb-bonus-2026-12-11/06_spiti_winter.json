@@ -1,0 +1,21 @@
+{
+ "bg": [
+  "img:spiti_monastery_village",
+  "img:lahaul_frozen_village"
+ ],
+ "kicker": "स्पीति विंटर",
+ "title": [
+  "बर्फ़ का रेगिस्तान",
+  "स्पीति घाटी"
+ ],
+ "chips": [
+  "की मठ",
+  "चिचम पुल",
+  "माइनस डिग्री का रोमांच"
+ ],
+ "route": "शिमला • किन्नौर • काज़ा",
+ "days": "6 रात / 7 दिन",
+ "end_line": "रोमांच के शौक़ीन हैं?",
+ "music": "/root/suzu-reels/assets/music/travel_upbeat.mp3",
+ "date_label": "सुज़ू ट्रैवल्स"
+}

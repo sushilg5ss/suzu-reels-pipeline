@@ -1,0 +1,21 @@
+{
+ "bg": [
+  "img:amritsar_golden_temple",
+  "img:amritsar_golden_temple"
+ ],
+ "kicker": "अमृतसर दर्शन",
+ "title": [
+  "स्वर्ण मंदिर",
+  "आस्था और स्वाद का शहर"
+ ],
+ "chips": [
+  "हरमंदिर साहिब के दर्शन",
+  "वाघा बॉर्डर सेरेमनी",
+  "जलियाँवाला बाग़"
+ ],
+ "route": "हिमाचल ट्रिप के साथ जोड़िए",
+ "days": "2 रात / 3 दिन",
+ "end_line": "अमृतसर + हिमाचल एक साथ",
+ "music": "/root/suzu-reels/assets/music/travel_upbeat.mp3",
+ "date_label": "सुज़ू ट्रैवल्स"
+}
