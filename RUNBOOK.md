@@ -170,14 +170,22 @@ middle and end and look at them; open `cover.jpg` — it must be bright, readabl
 
 ## Step 8 — publish (Pipeboard Meta tools)
 
-1. `URL=$(tools/host.sh episodes/<ep>/reel.mp4)` and `COVER=$(tools/host.sh episodes/<ep>/cover.jpg)` — links
-   expire in 15 min, so create them right before publishing.
+1. Hosting (owner's setup, 14 Dec 2026): media go to the public repo **sushilg5ss/suzu-reels-media**, served by
+   GitHub Pages. At the start of the run attach it too (add_repo owner `sushilg5ss`, repo `suzu-reels-media`,
+   access `push`) and clone it to `~/suzu-reels-media` (`git clone --depth 1`). Then
+   `COVER=$(tools/host.sh episodes/<ep>/cover.jpg <ep>)` and `URL=$(tools/host.sh episodes/<ep>/reel.mp4 <ep>)`.
+   The script puts the file at `https://sushilg5ss.github.io/suzu-reels-media/reels/<ep>/<file>`, waits until the
+   page is live (30–90 s), re-encodes a hosting copy under 45 MB if needed, keeps only the last 7 days of files in
+   one force-pushed commit (the owner approved force-push **for suzu-reels-media only** — never force-push the
+   pipeline repo), and falls back to filebin.net (15-min link) only if Pages is not live after 6 min.
+   The same two URLs are used for Instagram, Facebook and YouTube; GitHub links do not expire, so no fresh links
+   are needed between platforms. If a URL is a filebin fallback, publish right away and note it in the log.
 2. Caption (Hindi, write to `caption.txt`): headline line with emoji, 4–6 fact lines, Suzu plan line, booking line
    `📞 +91 70874 88961 | suzutravels.com`, share/follow line, sources line, "दृश्य सांकेतिक हैं, एआई द्वारा बनाए गए।",
    then **exactly ≤ 5 hashtags** (topic-specific trending ones + `#SuzuTravels`).
 3. `publish_instagram_media`: instagram_user_id 17841452423207372, media_type REELS, video_url, cover_url,
    caption, collaborators ["sushil.suzu"], is_ai_generated true, share_to_feed true, skip_if_recently_published true.
-4. `publish_facebook_page_post`: page_id 102371355018489, post_type VIDEO, video_url (fresh link if >10 min),
+4. `publish_facebook_page_post`: page_id 102371355018489, post_type VIDEO, video_url (same URL; only a filebin fallback needs a fresh link after 10 min),
    video_title (short headline), message (same caption), account_id act_206984245998270.
 5. Boost: `create_existing_post_ad_creative` (account act_206984245998270, page_id 102371355018489,
    source_instagram_media_id = new media id, instagram_user_id 17841452423207372), then `create_ad`
@@ -185,8 +193,8 @@ middle and end and look at them; open `cover.jpg` — it must be bright, readabl
    reel is older than 48 h** (keep at most the 4 newest active). Never touch budgets or other campaigns.
 
 6. YouTube Shorts (Zapier tools, app `YouTubeV4CLIAPI`, channel Suzu Travels UCXJG81FqAOrT3tm18ka3yaA):
-   `execute_zapier_write_action` action `upload_video` (tool_name `youtube_upload_video`) with `video` = fresh
-   host.sh link of reel.mp4, `thumbnail` = fresh host.sh link of cover.jpg (≤ 2 MB), `title` ≤ 95 chars Hindi
+   `execute_zapier_write_action` action `upload_video` (tool_name `youtube_upload_video`) with `video` = URL
+   (the host.sh link of reel.mp4), `thumbnail` = COVER (cover.jpg, ≤ 2 MB), `title` ≤ 95 chars Hindi
    hook + ` #Shorts`, `description` = caption with `https://suzutravels.com`, `tags` 8–12 relevant (English
    + Hindi place names, last one "Suzu Travels"), `category_id` "19", `privacy_status` "public",
    `made_for_kids` "false", `notify_subscribers` "true", `default_language` / `default_audio_language` "hi".
