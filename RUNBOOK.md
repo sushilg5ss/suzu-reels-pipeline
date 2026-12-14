@@ -31,8 +31,44 @@ named "Suzu Travel" (1034132319777064); create campaigns; change any budget; spe
 | `am` | 07:40 | **Weather & roads bulletin.** Overnight snow/rain, closed roads & passes, alerts for today, what tourists should do. Himachal by default; switch to Uttarakhand / J&K / Ladakh when the bigger news is there. Brand header: `["हिमाचल", "स्नो बुलेटिन"]` (or e.g. `["उत्तराखंड", "मौसम बुलेटिन"]`). |
 | `pm` | 18:40 | **Travel news / planner.** Rotate: travel-industry or rule news (permits, fees, trains/flights, new roads/tunnels, festivals & events), tomorrow's forecast + where to go, or a "hidden fact about a famous place" explainer (our best performers: Kanyakumari 485k views, Shrikhand 270k views). Brand header: `["सुज़ू", "ट्रैवल अपडेट"]`. |
 
+| `gyaan` | 21:10 | **घुमक्कड़ ज्ञान** — the fun-facts series (started 15 Dec 2026). One surprising, true, shareable fact-story about travel in India, 40–60 s. Follow **"Slot gyaan"** below instead of Steps 2–6 where they differ. |
+
 If the slot's main angle has nothing new since the last run (check `log/runs.csv`), use the other angle — never
 repeat a story already covered unless there is a real update, and say what changed.
+
+## Slot gyaan — घुमक्कड़ ज्ञान (rules that override Steps 2–6)
+
+Goal: viewers say "अरे, ये तो पता ही नहीं था" and send it to a friend. Shares per reach are the main score.
+Audience: Gujarat, Delhi-NCR, Rajasthan, MP, Maharashtra; 18–44; families. Favour topics from those states often.
+
+* **Pillar by IST weekday** (pick the topic from `log/gyaan_topics.md`, or a better one you research; never repeat a
+  topic already in `log/runs.csv`):
+  Mon नियम जो कोई नहीं बताता (permits, train/flight/ticket rules — useful for travel agents too; add one caption line
+  "ट्रैवल एजेंट हैं? हिमाचल की ग्राउंड हैंडलिंग के लिए WhatsApp करें: +91 70874 88961") · Tue मज़ेदार भारत (quirky
+  places, names, stations) · Wed असली खर्च (real trip cost from Delhi/Ahmedabad/Mumbai — only prices from sources
+  dated within 30 days, labelled "लगभग") · Thu 40 सेकंड में इतिहास (a famous place's little-known fact with proof) ·
+  Fri इस वीकेंड कहाँ? (2-day trip from Delhi / Ahmedabad / Mumbai, rotate) · Sat पहचानो कहाँ है? (clues, answer in the
+  caption's last line) · Sun मिथ बनाम सच (a travel myth checked against facts).
+* **Facts**: every claim from at least one reliable source you opened (Wikipedia + a news or official page is the
+  minimum for "evergreen" facts; no 48-hour rule for this slot, but no outdated prices/rules). If a fact is disputed
+  or unsure, leave it out. No jokes about any religion, caste, state, community or person.
+* **Script** (Hindi, 120–150 words → 45–58 s): hook in the first line (a surprise or question, never "नमस्कार") →
+  3–4 fast beats, one per place/fact, each with one number or vivid detail → a light funny line is welcome →
+  end: one question for comments + "ये वीडियो उस दोस्त को भेजिए जो …" (a playful, harmless type of friend).
+  Audio tags `[excited]` `[curious]` `[playful]` `[laughs]` `[warmly]`. No CTA to book in the voice-over.
+* **Look** (different from the bulletins): `"series": "ghumakkad-gyaan"`, `"brand": ["घुमक्कड़", "ज्ञान"]`,
+  `"ticker": []`, `"music": "travel_upbeat.mp3"`, `"end": {"line": "रोज़ नया घुमक्कड़ ज्ञान"}`, cover `"date": ""` and
+  cover kicker `"घुमक्कड़ ज्ञान"`. Prefer the drawn graphics: `board` (yellow Indian-Railways style board — `board`
+  or `boards[{at,text,label,y,scale}]`, `stamp`, `ticket`, `line`), `split` (two states/sides with a dashed border,
+  `items` per side), plus `cards`, `fact`, `duo`, `list`, `cta`. 6–8 scenes; no `map_alert`/`temp_map`/`title`.
+  Make 2–3 new images (Step 5 rules) that show the specific places; crop the cover image so the subject sits in the
+  middle (`cover` bg can be a pre-cropped `img/cover_*.jpg`).
+* **Caption**: line 1 = the hook + ` | घुमक्कड़ ज्ञान #<n>` (n = count of gyaan rows in runs.csv + 1), 3–5 fact lines
+  with emoji bullets, the comment question, the share line, "घुमक्कड़ ज्ञान — रोज़ एक नई मज़ेदार बात भारत के सफ़र की।
+  फ़ॉलो कीजिए।", "📞 ट्रिप प्लान करनी है? +91 70874 88961 | suzutravels.com", sources line + AI note, then ≤ 5 hashtags
+  (topic tags + `#GhumakkadGyaan #SuzuTravels`). YouTube title: hook + ` | घुमक्कड़ ज्ञान #Shorts`.
+* Publishing, boost (always-on ad set), logging: same as Steps 8–9 (slot `gyaan`). After using a topic, mark it
+  `DONE <date>` in `log/gyaan_topics.md` and add 2 fresh researched ideas to the bank so it never runs dry.
 
 ## Step 1 — set up and read history
 

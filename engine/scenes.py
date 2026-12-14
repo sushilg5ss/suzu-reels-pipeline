@@ -1,7 +1,7 @@
 """Scene kinds. Each scene draws its graphics for VO time `v` from a params dict `p`.
 All `at` values are VO seconds (from the transcript). See README for the params of each kind."""
 import math
-from PIL import ImageDraw
+from PIL import ImageDraw, Image
 from core import *
 
 def tag(fr, text, v, a, y=300, col="orange"):
@@ -264,13 +264,71 @@ def k_cta(fr, v, p, s0):
 
 def k_end(fr, v, p, s0):
     pp = eo(prog(v, s0, .6))
-    put(fr, snowflake(120, ICE), W / 2, 520, alpha=pp)
+    put(fr, pin(90, YELLOW) if P(p, "series") else snowflake(120, ICE), W / 2, 520, alpha=pp)
     put(fr, T(p.get("line", "हिमाचल की बर्फ़ देखनी है?"), 68), W / 2, 680, alpha=pp)
     put(fr, txt("SUZU TRAVELS", ("cinzel", 96, None), GOLD), W / 2, 850, alpha=pp, scale=0.9 + 0.1 * pp)
     put(fr, txt("DMC OF INDIA  |  7+ YEARS", I(34, "SemiBold"), WHITE), W / 2, 940, alpha=pp)
     put(fr, pill("+91 70874 88961   |   suzutravels.com", 40, DARK, GOLD, r=40, outline=GOLD, alpha=230, w="SemiBold"), W / 2, 1060, alpha=pp)
     put(fr, T("जानकारी के लिए। यात्रा से पहले प्रशासन की एडवाइज़री देखें।", 30, "Medium", (210, 220, 235)), W / 2, 1180, alpha=pp)
 
+# ---------------------------------------------------------------- series kinds (घुमक्कड़ ज्ञान)
+def _board(text, w=860, h=230):
+    """Indian Railways style yellow station board (blank when text is empty)."""
+    im = Image.new("RGBA", (w, h + 150), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    for x in (110, w - 130): d.rectangle((x, h - 10, x + 20, h + 150), fill=(60, 60, 60, 255))
+    d.rectangle((0, 0, w - 1, h - 1), fill=(255, 205, 0, 255), outline=(20, 20, 20, 255), width=10)
+    if text:
+        t = T(text, 120, fill=(15, 15, 15)) if any("\u0900" <= ch <= "\u097f" for ch in text) else txt(text, I(130, "Black"), (15, 15, 15), shadow=False)
+        im.alpha_composite(t, ((w - t.width) // 2, (h - t.height) // 2))
+    return im
+
+def k_board(fr, v, p, s0):
+    """Railway station board. tag, board{at,text ('' = blank)}, stamp{at,text}, line{at,text}, ticket{at,top,text}, source"""
+    if P(p, "tag"): tag(fr, p["tag"], v, s0, col=P(p, "tag_color", "orange"))
+    boards = P(p, "boards") or [dict(P(p, "board", {"at": s0, "text": ""}), y=640)]
+    for b in boards:          # boards[{at,text,label,y,scale}]
+        if v < b["at"]: continue
+        pp = eback(prog(v, b["at"], .45)); y = b.get("y", 640); sc = b.get("scale", 1.0)
+        put(fr, _board(b.get("text", "")), W / 2, y, scale=pp * sc)
+        if b.get("label"): put(fr, pill(b["label"], 44, DARK, WHITE, r=14, alpha=220, outline=YELLOW), W / 2, y - 235 * sc, alpha=prog(v, b["at"] + .3, .3))
+    st = P(p, "stamp")
+    if st and v >= st["at"]:
+        k = prog(v, st["at"], .25)
+        put(fr, pill(st["text"], 64, RED, WHITE, r=12, padx=36, pady=18, outline=WHITE).rotate(-8, expand=True, resample=Image.BICUBIC),
+            W / 2 + 60, 600, scale=1 + 1.2 * (1 - eo(k)), alpha=k)
+    ln = P(p, "line")
+    if ln and v >= ln["at"]: put(fr, T(ln["text"], ln.get("size", 64), fill=C(ln.get("color", "white"))), W / 2, ln.get("y", 920), scale=eback(prog(v, ln["at"], .35)))
+    tk = P(p, "ticket")
+    if tk and v >= tk["at"]:
+        pp = eback(prog(v, tk["at"], .4))
+        card = rrect(720, 230, 18, (236, 222, 190), 255, outline=(120, 90, 50), ow=5).copy()
+        card.alpha_composite(T(tk.get("top", "टिकट पर आज भी"), 40, "Bold", (90, 60, 20)), (40, 6))
+        nm = T(tk["text"], 92, fill=(150, 20, 20)); card.alpha_composite(nm, ((720 - nm.width) // 2, 70))
+        put(fr, card.rotate(4, expand=True, resample=Image.BICUBIC), W / 2, 1150, scale=pp)
+    src(fr, P(p, "source"), v, s0 + 1.5)
+
+def k_split(fr, v, p, s0):
+    """Two states side by side. tag, left{name,color}, right{name,color}, line_at, items[{at,side:l|r|both,text}], title{at,text}, source"""
+    if P(p, "tag"): tag(fr, p["tag"], v, s0, col=P(p, "tag_color", "orange"))
+    if P(p, "title") and v >= p["title"]["at"]:
+        put(fr, T(p["title"]["text"], 76, fill=YELLOW), W / 2, 420, scale=eback(prog(v, p["title"]["at"], .35)))
+    la = P(p, "line_at", s0 + .3); k = eo(prog(v, la, .6))
+    for side, x in (("left", W / 4), ("right", 3 * W / 4)):
+        sd = p[side]
+        put(fr, rrect(W // 2 - 30, 760, 26, C(sd.get("color", "navy")), 120), x, 860, alpha=k)
+        put(fr, pill(sd["name"], 54, C(sd.get("color", "navy")), WHITE, r=14), x, 540, scale=eback(prog(v, la + .2, .35)))
+    if k > 0:
+        d = ImageDraw.Draw(fr); y1 = 480 + 780 * k
+        for y in range(480, int(y1), 46): d.line((W / 2, y, W / 2, min(y + 28, y1)), fill=(255, 255, 255, 255), width=10)
+    rows = {"l": 0, "r": 0, "both": 0}
+    for it in P(p, "items", []):
+        if v < it["at"]: continue
+        sd = it.get("side", "both"); n = rows[sd]; rows[sd] += 1
+        x = {"l": W / 4, "r": 3 * W / 4, "both": W / 2}[sd]; y = 680 + n * 170 if sd != "both" else 1040 + n * 120
+        im = pill(it["text"], 44 if sd != "both" else 50, DARK, WHITE, r=16, alpha=225, outline=YELLOW)
+        put(fr, im, x, y, scale=eback(prog(v, it["at"], .35)))
+    src(fr, P(p, "source"), v, s0 + 1.5)
+
 KINDS = {"hook": k_hook, "title": k_title, "bars": k_bars, "big_number": k_big_number, "fact": k_fact,
          "map_alert": k_map_alert, "temp_map": k_temp_map, "cards": k_cards, "duo": k_duo, "plan": k_plan,
-         "list": k_list, "promo": k_promo, "statement": k_statement, "cta": k_cta, "end": k_end}
+         "list": k_list, "promo": k_promo, "statement": k_statement, "cta": k_cta, "end": k_end, "board": k_board, "split": k_split}

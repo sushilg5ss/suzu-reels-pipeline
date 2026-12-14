@@ -10,7 +10,7 @@
 # Prints the URL on stdout. Videos over 45 MB are re-encoded to a hosting copy under 45 MB first.
 # Several files of one episode: call once per file (cover first, reel last is fine).
 set -euo pipefail
-F="$1"; EP="${2:?episode id required, e.g. 2026-12-15-am}"; N="$(basename "$F")"
+F="$(realpath "$1")"; EP="${2:?episode id required, e.g. 2026-12-15-am}"; N="$(basename "$F")"
 MEDIA="${MEDIA_REPO:-$HOME/suzu-reels-media}"
 BASE="https://sushilg5ss.github.io/suzu-reels-media"
 log(){ echo "host.sh: $*" >&2; }
@@ -33,7 +33,7 @@ primary(){
   mkdir -p "reels/$EP"; cp "$SRC" "reels/$EP/$N"; touch .nojekyll
   # keep only episode folders from the last 7 days (folder names start with YYYY-MM-DD)
   CUT=$(date -u -d '7 days ago' +%Y-%m-%d)
-  for d in reels/*/; do b=$(basename "$d"); [[ "${b:0:10}" < "$CUT" ]] && rm -rf "$d" && log "pruned $b"; done
+  for d in reels/*/; do [ -d "$d" ] || continue; b=$(basename "$d"); [[ "${b:0:10}" < "$CUT" ]] && rm -rf "$d" && log "pruned $b"; done
   rm -rf test
   # one fresh commit holding only the current files, so history never grows
   git checkout -q --orphan tmp-media

@@ -23,7 +23,7 @@ VO_LEN = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries
 TOTAL = round(PRE + VO_LEN + TAIL, 3)
 SC = ep["scenes"]
 if SC[-1]["kind"] != "end":
-    SC.append({"t": round(VO_LEN + 0.05, 2), "kind": "end", "bg": SC[0]["bg"], "bg_opts": {"dim": .55, "blur": 3}, "params": {}})
+    SC.append({"t": round(VO_LEN + 0.05, 2), "kind": "end", "bg": SC[0]["bg"], "bg_opts": {"dim": .55, "blur": 3}, "params": dict(ep.get("end", {}), series=bool(ep.get("series")))})
 L = Layers(ep, words, PRE)
 
 def windows():

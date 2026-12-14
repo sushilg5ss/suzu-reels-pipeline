@@ -228,9 +228,13 @@ class Layers:
 
     def _mk_header(self):
         im = Image.new("RGBA", (W, 150), (0, 0, 0, 0))
-        a = pill(self.brand[0], 40, RED, r=12, padx=22, pady=10)
-        b = pill(self.brand[1], 40, NAVY, ICE, r=12, padx=22, pady=10, alpha=225)
+        sr = bool(self.ep.get("series"))
+        a = pill(self.brand[0], 40, ORANGE if sr else RED, r=12, padx=22, pady=10)
+        b = pill(self.brand[1], 40, NAVY, YELLOW if sr else ICE, r=12, padx=22, pady=10, alpha=225)
         x = 40; im.alpha_composite(a, (x, 40)); x += a.width; im.alpha_composite(b, (x - 6, 40)); x += b.width
+        if self.ep.get("series"):      # series style (e.g. घुमक्कड़ ज्ञान): compass pin instead of snowflake, no date pill
+            pn = pin(38, YELLOW); im.alpha_composite(pn, (x + 8, 40 + (a.height - pn.height) // 2))
+            return im
         im.alpha_composite(snowflake(46, ICE), (x + 4, 40 + (a.height - 46) // 2))
         dt = pill(self.date, 32, (0, 0, 0), WHITE, r=12, padx=18, pady=10, alpha=150, w="Bold")
         im.alpha_composite(dt, (W - 40 - dt.width, 40 + (a.height - dt.height) // 2))
