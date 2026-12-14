@@ -256,4 +256,10 @@ middle and end and look at them; open `cover.jpg` — it must be bright, readabl
 4. Sundays: add a weekly analysis — which slot/topic types win, what to do more/less next week (write it into
    `log/strategy.md` so the reel runs read it in Step 1), and whether organic reach is strong enough to suggest
    lowering the ₹200/day budget (only *suggest*; the owner changes budgets).
-5. Send the owner a short summary message. If a Meta or ElevenLabs connection is failing, say exactly what to reconnect.
+5. Growth checks (owner's goal, 14 Dec 2026: grow @suzutravels, the FB page and YouTube with useful + fun content):
+   per slot (am / pm / gyaan) and per gyaan pillar, shares per 1,000 reach and saves per 1,000 reach; follower
+   change; name any reel that got 3,000+ views and 50+ shares in its first 6 h as a candidate for an extra boost
+   (suggest only). List comments that ask a question (trip, price, booking, travel agents) so the team can reply —
+   never reply automatically. Sundays: a gyaan pillar weak for 4 weeks (under half the series' average shares) →
+   replace it in RUNBOOK "Slot gyaan" with a new pillar and say so.
+6. Send the owner a short summary message. If a Meta or ElevenLabs connection is failing, say exactly what to reconnect.
