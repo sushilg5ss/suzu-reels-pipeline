@@ -1,0 +1,33 @@
+Access test result - 2026-12-15 (scheduled run, fired 04:55 UTC)
+
+STEP 1: add_repo
+Tool mcp__claude-code-remote__add_repo available: NO (not in the loaded tools; two exact-name tool searches found nothing)
+add_repo result: not called, tool absent
+
+STEP 2: suzu-reels-media without add_repo
+Clone: OK
+Push of new branch access-test: OK (exit 0)
+Delete of remote branch access-test: FAILED (exit 1, HTTP 403)
+Leftover: branch access-test (93b7cb8, empty commit) still exists on the remote, confirmed with git ls-remote. main is unchanged.
+Note: push to main of suzu-reels-media was not tested.
+
+Exact output ("exit:" lines added by the test run):
+----
+Cloning into '/tmp/m'...
+Switched to a new branch 'access-test'
+[access-test 93b7cb8] access test
+remote: 
+remote: Create a pull request for 'access-test' on GitHub by visiting:        
+remote:      https://github.com/sushilg5ss/suzu-reels-media/pull/new/access-test        
+remote: 
+To https://github.com/sushilg5ss/suzu-reels-media
+ * [new branch]      access-test -> access-test
+push chain exit: 0
+fatal: --negotiate-only needs one or more --negotiation-tip=*
+warning: push negotiation failed; proceeding anyway with push
+error: RPC failed; HTTP 403 curl 22 The requested URL returned error: 403
+send-pack: unexpected disconnect while reading sideband packet
+fatal: the remote end hung up unexpectedly
+Everything up-to-date
+delete exit: 1
+----
