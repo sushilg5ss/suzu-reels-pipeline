@@ -283,7 +283,7 @@ def _board(text, w=860, h=230):
     return im
 
 def k_board(fr, v, p, s0):
-    """Railway station board. tag, board{at,text ('' = blank)}, stamp{at,text}, line{at,text}, ticket{at,top,text}, source"""
+    """Railway station board. tag, board{at,text ('' = blank)}, stamp{at,text,y}, line{at,text}, ticket{at,top,text}, source"""
     if P(p, "tag"): tag(fr, p["tag"], v, s0, col=P(p, "tag_color", "orange"))
     boards = P(p, "boards") or [dict(P(p, "board", {"at": s0, "text": ""}), y=640)]
     for b in boards:          # boards[{at,text,label,y,scale}]
@@ -295,7 +295,7 @@ def k_board(fr, v, p, s0):
     if st and v >= st["at"]:
         k = prog(v, st["at"], .25)
         put(fr, pill(st["text"], 64, RED, WHITE, r=12, padx=36, pady=18, outline=WHITE).rotate(-8, expand=True, resample=Image.BICUBIC),
-            W / 2 + 60, 600, scale=1 + 1.2 * (1 - eo(k)), alpha=k)
+            W / 2 + 60, st.get("y", 600), scale=1 + 1.2 * (1 - eo(k)), alpha=k)
     ln = P(p, "line")
     if ln and v >= ln["at"]: put(fr, T(ln["text"], ln.get("size", 64), fill=C(ln.get("color", "white"))), W / 2, ln.get("y", 920), scale=eback(prog(v, ln["at"], .35)))
     tk = P(p, "ticket")
