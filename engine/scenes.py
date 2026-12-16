@@ -180,7 +180,7 @@ def k_cards(fr, v, p, s0):
     src(fr, P(p, "source"), v, s0 + 1.5)
 
 def k_duo(fr, v, p, s0):
-    """head{text,icon}, pill{at,text}, items[{at,name,value,suffix,label}] (2), source"""
+    """head{text,icon}, pill{at,text}, items[{at,name,value,suffix,decimals,label}] (2), source"""
     put(fr, icon(P(p, "head_icon", "sun"), 160), W / 2, 420, scale=eback(prog(v, s0, .4)))
     put(fr, T(p["head"], 86, fill=GOLD), W / 2, 590, scale=eback(prog(v, s0 + .15, .4)))
     q = P(p, "pill")
@@ -189,7 +189,7 @@ def k_duo(fr, v, p, s0):
         if v < it["at"]: continue
         put(fr, rrect(470, 360, 26, DARK, 215, outline=COLD), x, 1010, scale=eback(prog(v, it["at"], .35)))
         put(fr, T(it["name"], 56), x, 890, alpha=prog(v, it["at"], .3))
-        counter(fr, v, it["at"], it["value"], it.get("suffix", "°"), x, 1015, size=130, col=C(it.get("color", "cold")), dur=1.0)
+        counter(fr, v, it["at"], it["value"], it.get("suffix", "°"), x, 1015, size=130, col=C(it.get("color", "cold")), dur=1.0, decimals=it.get("decimals", 0))
         put(fr, T(it.get("label", ""), 34, "Bold", ICE), x, 1130, alpha=prog(v, it["at"] + .3, .3))
     src(fr, P(p, "source"), v, s0 + 2)
 
