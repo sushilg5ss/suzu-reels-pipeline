@@ -1,0 +1,463 @@
+{
+ "date_label": "16 दिसंबर 2026",
+ "brand": [
+  "हिमाचल",
+  "स्नो बुलेटिन"
+ ],
+ "ticker": [
+  "आज 6 ज़िलों में बारिश-बर्फ़ का अनुमान",
+  "20-21 दिसंबर: बारिश-बर्फ़ (अनुमान)",
+  "केलांग -16.4, ताबो -15.2 डिग्री",
+  "कल तक 121 सड़कें बंद, लाहौल-स्पीति में 76",
+  "सोलंग से आगे सिर्फ़ 4×4"
+ ],
+ "no_captions_from": 68.5,
+ "impacts": [
+  1.4,
+  4.72,
+  28.12,
+  46.88,
+  52.48,
+  59.12
+ ],
+ "cover": {
+  "bg": "img:manali_town_aerial_bluehour_snow_roofs",
+  "kicker": "मौसम विभाग का अनुमान",
+  "title": [
+   "असली बर्फ़ कब?",
+   "20-21 दिसंबर"
+  ],
+  "highlight": "आज से 6 ज़िलों में शुरू"
+ },
+ "end": {
+  "line": "बर्फ़ देखने कब चलें?"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:manali_town_aerial_bluehour_snow_roofs",
+   "bg_opts": {
+    "dim": 0.22,
+    "z0": 1.05,
+    "z1": 1.28,
+    "f0": [
+     0.5,
+     0.4
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ],
+    "blur": 0
+   },
+   "snow": false,
+   "params": {
+    "badge": "मौसम विभाग का अनुमान",
+    "line1": "आज से फिर बर्फ़!",
+    "line2": "पर बड़ा दौर आज नहीं",
+    "line2_at": 2.92,
+    "counter": {
+     "at": 4.72,
+     "value": 4,
+     "suffix": "",
+     "label": "दिन बाद, 20 दिसंबर से"
+    }
+   }
+  },
+  {
+   "t": 6.08,
+   "kind": "title",
+   "bg": "img:old_manali_sun_storm_front_dawn",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.2,
+    "z1": 1.2,
+    "f0": [
+     0.3,
+     0.5
+    ],
+    "f1": [
+     0.7,
+     0.5
+    ],
+    "blur": 0
+   },
+   "snow": false,
+   "params": {
+    "title": "हिमाचल",
+    "subtitle": "स्नो बुलेटिन",
+    "date_line": "16 दिसंबर 2026 की सुबह  |  सुज़ू ट्रैवल्स"
+   }
+  },
+  {
+   "t": 9.88,
+   "kind": "map_alert",
+   "bg": "img:lahaul_frozen_village",
+   "bg_opts": {
+    "dim": 0.45,
+    "z0": 1.2,
+    "z1": 1.05,
+    "f0": [
+     0.5,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ],
+    "blur": 3
+   },
+   "snow": true,
+   "params": {
+    "tag": "आज: 6 ज़िले",
+    "date_pill": "16 दिसंबर",
+    "items": [
+     {
+      "at": 15.97,
+      "district": "lahaul-spiti",
+      "level": "blue"
+     },
+     {
+      "at": 16.91,
+      "district": "kullu",
+      "level": "blue"
+     },
+     {
+      "at": 17.57,
+      "district": "kinnaur",
+      "level": "blue"
+     },
+     {
+      "at": 18.28,
+      "district": "chamba",
+      "level": "blue"
+     },
+     {
+      "at": 18.91,
+      "district": "kangra",
+      "level": "blue"
+     },
+     {
+      "at": 19.68,
+      "district": "shimla",
+      "level": "blue"
+     }
+    ],
+    "legend": {
+     "blue": "कुछ जगहों पर बारिश-बर्फ़ (अनुमान)"
+    },
+    "source": "स्रोत: मौसम विज्ञान केंद्र शिमला — 15 दिसंबर"
+   }
+  },
+  {
+   "t": 20.4,
+   "kind": "cards",
+   "bg": "img:kalpa_balcony_icicles_golden",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.05,
+    "z1": 1.22,
+    "f0": [
+     0.45,
+     0.35
+    ],
+    "f1": [
+     0.6,
+     0.5
+    ],
+    "blur": 0
+   },
+   "snow": false,
+   "params": {
+    "tag": "तारीख़ें नोट कीजिए",
+    "tag_color": "red",
+    "corner": "अनुमान",
+    "items": [
+     {
+      "at": 22.0,
+      "title": "17-18 दिसंबर",
+      "sub": "बहुत कम जगहों पर हल्की",
+      "icon": "cloud",
+      "color": "ice"
+     },
+     {
+      "at": 26.1,
+      "title": "19 दिसंबर",
+      "sub": "कुछ जगहों पर बारिश-बर्फ़",
+      "icon": "mix",
+      "color": "ice"
+     },
+     {
+      "at": 28.12,
+      "title": "20-21 दिसंबर",
+      "sub": "कई जगहों पर बारिश-बर्फ़",
+      "icon": "snow",
+      "color": "yellow"
+     }
+    ],
+    "source": "स्रोत: मौसम विज्ञान केंद्र शिमला — 15 दिसंबर"
+   }
+  },
+  {
+   "t": 33.6,
+   "kind": "split",
+   "bg": "img:solang_snowfall_yellow_chai_stall_morning",
+   "bg_opts": {
+    "dim": 0.28,
+    "z0": 1.28,
+    "z1": 1.06,
+    "f0": [
+     0.35,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ],
+    "blur": 0
+   },
+   "snow": true,
+   "params": {
+    "tag": "मौसम मॉडल का अनुमान",
+    "title": {
+     "at": 33.76,
+     "text": "आज बर्फ़ कहाँ?"
+    },
+    "left": {
+     "name": "बर्फ़",
+     "color": "blue"
+    },
+    "right": {
+     "name": "बारिश",
+     "color": "orange"
+    },
+    "line_at": 35.6,
+    "items": [
+     {
+      "at": 37.2,
+      "side": "l",
+      "text": "सोलंग"
+     },
+     {
+      "at": 37.84,
+      "side": "l",
+      "text": "सिस्सू"
+     },
+     {
+      "at": 39.8,
+      "side": "r",
+      "text": "मनाली: दिन में"
+     },
+     {
+      "at": 40.88,
+      "side": "l",
+      "text": "मनाली: देर रात"
+     },
+     {
+      "at": 42.27,
+      "side": "r",
+      "text": "शिमला: हल्की"
+     }
+    ],
+    "source": "स्रोत: मेट नॉर्वे मौसम मॉडल — 16 दिसंबर सुबह"
+   }
+  },
+  {
+   "t": 44.08,
+   "kind": "fact",
+   "bg": "img:spiti_monastery_village",
+   "bg_opts": {
+    "dim": 0.18,
+    "z0": 1.15,
+    "z1": 1.15,
+    "f0": [
+     0.65,
+     0.5
+    ],
+    "f1": [
+     0.35,
+     0.5
+    ],
+    "blur": 0
+   },
+   "snow": false,
+   "params": {
+    "badge": "कड़ाके की ठंड",
+    "line": {
+     "at": 45.36,
+     "text": "कल केलांग में पारा"
+    },
+    "big": {
+     "at": 46.88,
+     "text": "-16.4",
+     "color": "cold"
+    },
+    "sub": {
+     "at": 47.12,
+     "text": "डिग्री सेल्सियस"
+    },
+    "card": {
+     "at": 48.72,
+     "icon": "flake",
+     "title": "ताबो भी जमा",
+     "text": "-15.2 डिग्री"
+    },
+    "source": "स्रोत: मौसम विज्ञान केंद्र, अमर उजाला — 15 दिसंबर"
+   }
+  },
+  {
+   "t": 51.17,
+   "kind": "big_number",
+   "bg": "img:traffic_jam_snow",
+   "bg_opts": {
+    "dim": 0.25,
+    "z0": 1.05,
+    "z1": 1.25,
+    "f0": [
+     0.5,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ],
+    "blur": 0
+   },
+   "snow": false,
+   "params": {
+    "tag": "सड़कों का हाल",
+    "tag_color": "red",
+    "at": 52.48,
+    "value": 121,
+    "label": "सड़कें बंद (कल तक)",
+    "rows": {
+     "at": 54.4,
+     "items": [
+      {
+       "at": 54.5,
+       "label": "लाहौल-स्पीति",
+       "value": 76,
+       "color": "red"
+      },
+      {
+       "at": 55.3,
+       "label": "कुल्लू",
+       "value": 35,
+       "color": "orange"
+      }
+     ]
+    },
+    "source": "स्रोत: पीटीआई, अमर उजाला — 15 दिसंबर"
+   }
+  },
+  {
+   "t": 56.96,
+   "kind": "plan",
+   "bg": "img:sissu_tourists_snow_noon_aerial",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.25,
+    "z1": 1.08,
+    "f0": [
+     0.6,
+     0.6
+    ],
+    "f1": [
+     0.45,
+     0.45
+    ],
+    "blur": 0
+   },
+   "snow": false,
+   "params": {
+    "question": {
+     "at": 57.97,
+     "text": "ताज़ा बर्फ़ चाहिए?"
+    },
+    "box": {
+     "at": 59.12,
+     "top": "मनाली पहुँचिए",
+     "big": "19",
+     "bottom": "दिसंबर तक"
+    },
+    "chips": [
+     {
+      "at": 60.96,
+      "icon": "snow",
+      "text": "22 तक रुकिए"
+     },
+     {
+      "at": 61.6,
+      "icon": "check",
+      "text": "4 दिन रखें"
+     }
+    ]
+   }
+  },
+  {
+   "t": 62.4,
+   "kind": "promo",
+   "bg": "img:narkanda_bazaar_first_snow_dusk",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.12,
+    "z1": 1.12,
+    "f0": [
+     0.35,
+     0.5
+    ],
+    "f1": [
+     0.65,
+     0.5
+    ],
+    "blur": 0
+   },
+   "snow": false,
+   "params": {
+    "head": "सोलंग से आगे?",
+    "pill": {
+     "at": 63.78,
+     "text": "4×4 गाड़ी पहले से बुक करें"
+    },
+    "card": {
+     "at": 66.05,
+     "text": "होटल + गाड़ी, सब हम"
+    }
+   }
+  },
+  {
+   "t": 68.56,
+   "kind": "cta",
+   "bg": "img:kalpa_balcony_icicles_golden",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.3,
+    "z1": 1.1,
+    "f0": [
+     0.7,
+     0.45
+    ],
+    "f1": [
+     0.45,
+     0.35
+    ],
+    "blur": 0
+   },
+   "snow": false,
+   "params": {
+    "line1": "रोज़ सुबह स्नो बुलेटिन",
+    "follow_at": 68.56,
+    "line2": {
+     "at": 69.0,
+     "text": "सुज़ू ट्रैवल्स पर"
+    },
+    "share": {
+     "at": 69.68,
+     "top": "बर्फ़ का इंतज़ार करने वाले दोस्त को",
+     "bottom": "ये तारीख़ें भेजिए"
+    }
+   }
+  }
+ ]
+}
