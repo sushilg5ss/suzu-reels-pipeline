@@ -1,0 +1,359 @@
+{
+ "date_label": "17 दिसंबर 2026",
+ "series": "ghumakkad-gyaan",
+ "brand": [
+  "घुमक्कड़",
+  "ज्ञान"
+ ],
+ "ticker": [],
+ "music": "travel_upbeat.mp3",
+ "impacts": [
+  3.28,
+  13.28,
+  19.88,
+  24.52,
+  30.76
+ ],
+ "end": {
+  "line": "रोज़ नया घुमक्कड़ ज्ञान"
+ },
+ "cover": {
+  "bg": "img:cover_samrat",
+  "kicker": "घुमक्कड़ ज्ञान",
+  "title": [
+   "ना सेल, ना सुई",
+   "फिर भी घड़ी!"
+  ],
+  "highlight": "जयपुर में, 290 साल से",
+  "date": ""
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:samrat_yantra_jaipur_golden_hour",
+   "bg_opts": {
+    "dim": 0.12,
+    "z0": 1.5,
+    "z1": 1.62,
+    "f0": [
+     0.5,
+     0.335
+    ],
+    "f1": [
+     0.48,
+     0.31
+    ]
+   },
+   "params": {
+    "badge": "जयपुर की अनोखी घड़ी",
+    "line1": "ना सेल है,",
+    "line2": "ना सुई!",
+    "line2_at": 3.12,
+    "pill": {
+     "at": 4.8,
+     "text": "290 साल बाद भी टाइम बताती है!",
+     "color": "yellow"
+    }
+   }
+  },
+  {
+   "t": 8.2,
+   "kind": "fact",
+   "bg": "img:jantar_mantar_jaipur_aerial_dawn",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.9,
+    "z1": 1.25,
+    "f0": [
+     0.66,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.5
+    ]
+   },
+   "params": {
+    "badge": "सम्राट यंत्र",
+    "line": {
+     "at": 11.72,
+     "text": "दुनिया की सबसे बड़ी"
+    },
+    "big": {
+     "at": 13.28,
+     "text": "पत्थर की धूपघड़ी",
+     "color": "yellow"
+    },
+    "sub": {
+     "at": 13.9,
+     "text": "जंतर मंतर, जयपुर",
+     "color": "white"
+    },
+    "card": {
+     "at": 15.32,
+     "icon": "sun",
+     "title": "ऊँचाई 27 मीटर",
+     "text": "करीब 9 मंज़िल जितनी"
+    },
+    "source": "स्रोत: विकिपीडिया, बीबीसी स्काई एट नाइट"
+   }
+  },
+  {
+   "t": 18.35,
+   "kind": "statement",
+   "bg": "img:jantar_mantar_marble_scale_hand_shadow",
+   "bg_opts": {
+    "dim": 0.22,
+    "z0": 1.5,
+    "z1": 1.15,
+    "f0": [
+     0.3,
+     0.3
+    ],
+    "f1": [
+     0.5,
+     0.45
+    ]
+   },
+   "params": {
+    "lines": [
+     {
+      "at": 18.5,
+      "text": "इसकी सुई कहाँ है?",
+      "size": 96,
+      "y": 420
+     },
+     {
+      "at": 19.88,
+      "text": "परछाईं!",
+      "size": 170,
+      "color": "yellow",
+      "y": 620
+     },
+     {
+      "at": 21.88,
+      "text": "आँखों के सामने चलती है",
+      "size": 56,
+      "pill": "red",
+      "y": 1200
+     }
+    ]
+   }
+  },
+  {
+   "t": 23.7,
+   "kind": "duo",
+   "bg": "img:samrat_yantra_jaipur_golden_hour",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.7,
+    "z1": 1.9,
+    "f0": [
+     0.2,
+     0.5
+    ],
+    "f1": [
+     0.75,
+     0.5
+    ]
+   },
+   "params": {
+    "head": "परछाईं की रफ़्तार",
+    "pill": {
+     "at": 27.8,
+     "text": "यानी आपकी हथेली जितनी"
+    },
+    "items": [
+     {
+      "at": 23.75,
+      "name": "हर सेकंड",
+      "value": 1,
+      "suffix": "",
+      "label": "मिलीमीटर"
+     },
+     {
+      "at": 25.7,
+      "name": "हर मिनट",
+      "value": 6,
+      "suffix": "",
+      "label": "सेंटीमीटर (करीब)",
+      "color": "yellow"
+     }
+    ],
+    "source": "स्रोत: विकिपीडिया"
+   }
+  },
+  {
+   "t": 29.5,
+   "kind": "fact",
+   "bg": "img:jantar_mantar_marble_scale_hand_shadow",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 2.4,
+    "z1": 2.1,
+    "f0": [
+     0.35,
+     0.55
+    ],
+    "f1": [
+     0.4,
+     0.4
+    ]
+   },
+   "params": {
+    "badge": "संगमरमर पर निशान",
+    "line": {
+     "at": 29.68,
+     "text": "हर निशान के बीच सिर्फ़"
+    },
+    "big": {
+     "at": 30.76,
+     "text": "2 सेकंड",
+     "color": "yellow"
+    },
+    "source": "स्रोत: जंतर मंतर डॉट ऑर्ग"
+   }
+  },
+  {
+   "t": 32.1,
+   "kind": "split",
+   "bg": "img:jantar_mantar_jaipur_aerial_dawn",
+   "bg_opts": {
+    "dim": 0.25,
+    "z0": 1.2,
+    "z1": 1.5,
+    "f0": [
+     0.4,
+     0.4
+    ],
+    "f1": [
+     0.6,
+     0.35
+    ]
+   },
+   "params": {
+    "title": {
+     "at": 32.3,
+     "text": "मोबाइल से टाइम मिलाया?"
+    },
+    "line_at": 34.0,
+    "left": {
+     "name": "सम्राट यंत्र",
+     "color": "orange"
+    },
+    "right": {
+     "name": "मोबाइल",
+     "color": [
+      30,
+      110,
+      200
+     ]
+    },
+    "items": [
+     {
+      "at": 35.84,
+      "side": "both",
+      "text": "घड़ी ख़राब नहीं है!"
+     },
+     {
+      "at": 37.52,
+      "side": "l",
+      "text": "जयपुर के"
+     },
+     {
+      "at": 38.16,
+      "side": "l",
+      "text": "सूरज का टाइम"
+     },
+     {
+      "at": 39.92,
+      "side": "r",
+      "text": "पूरे भारत का"
+     },
+     {
+      "at": 40.88,
+      "side": "r",
+      "text": "एक टाइम"
+     },
+     {
+      "at": 43.2,
+      "side": "both",
+      "text": "फ़र्क़ हर दिन बदलता है"
+     }
+    ]
+   }
+  },
+  {
+   "t": 44.52,
+   "kind": "cards",
+   "bg": "img:samrat_yantra_jaipur_golden_hour",
+   "bg_opts": {
+    "dim": 0.12,
+    "z0": 1.9,
+    "z1": 2.3,
+    "f0": [
+     0.42,
+     0.375
+    ],
+    "f1": [
+     0.39,
+     0.352
+    ]
+   },
+   "params": {
+    "tag": "ऊपर की छतरी",
+    "tag_color": "orange",
+    "items": [
+     {
+      "at": 47.0,
+      "title": "ग्रहण",
+      "sub": "यहाँ से ऐलान होता था",
+      "icon": "sun",
+      "color": "yellow"
+     },
+     {
+      "at": 47.84,
+      "title": "मानसून",
+      "sub": "आने की ख़बर भी यहीं से",
+      "icon": "rain",
+      "color": "ice"
+     }
+    ],
+    "source": "स्रोत: विकिपीडिया"
+   }
+  },
+  {
+   "t": 49.72,
+   "kind": "cta",
+   "bg": "img:jantar_mantar_jaipur_aerial_dawn",
+   "bg_opts": {
+    "dim": 0.35,
+    "z0": 1.5,
+    "z1": 1.15,
+    "f0": [
+     0.6,
+     0.45
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ],
+    "blur": 1
+   },
+   "params": {
+    "line1": "जंतर मंतर",
+    "line2": {
+     "at": 50.76,
+     "text": "आपने देखा है?"
+    },
+    "follow_at": 51.6,
+    "share": {
+     "at": 52.9,
+     "top": "“बस, 2 मिनट में पहुँच रहा हूँ!” —",
+     "bottom": "उस दोस्त को भेजिए"
+    }
+   }
+  }
+ ]
+}
