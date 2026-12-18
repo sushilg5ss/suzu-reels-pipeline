@@ -1,0 +1,9 @@
+# Research — 2026-12-18-pm (fog: 49 trains late, when you get the full refund)
+
+1. NavBharat Live, 18 Dec 2026 15:38 IST — https://navbharatlive.com/india/dense-fog-49-trains-running-late-delhi-railway-update-kns18 — 49 trains late in Delhi division; Padmavat Express 14207 about 5 h 44 min; check NTES.
+2. Amrit Vichar, 17 Dec 2026 10:46 IST — https://www.amritvichar.com/top-news/dense-fog-delays-flights-trains-status-check/article-602505 — Delhi airport 17 Dec 07:00 (Flightradar24): 103 delayed, 33 cancelled; check status on 139 / NTES. Daily Jagran (17 Dec 23:37) also has 33 cancelled (184 delayed by 11:00) — only 33 shown.
+3. The India Daily, 17 Dec 2026 12:37 IST — https://www.theindiadaily.com/utility/fog-delayed-train-how-to-claim-full-ticket-refund-under-indian-railways-rules-news-138369 — train 3 h+ late at boarding station and passenger does not travel = full refund; TDR before actual departure. Confirmed by Republic World 7 Apr 2026 (the April 2026 cancellation rules did not change this), Goodreturns 6 Dec 2026, UPUKLive 13 Dec 2026 (claim after departure "may be weak").
+4. NewsDrum, 17 Dec 2026 21:28 IST — https://www.newsdrum.in/national/flight-delayed-fog-dgca-rules-refund-meals-compensation-2026-12919490 — DGCA CAR: domestic delay over 6 h = alternate flight within 6 h or full refund; in fog no cash compensation and airline may skip meals. Business Standard 14 Dec 2026 gives the same 6-hour rule and weather exemption from compensation.
+5. Down To Earth (IMD), 18 Dec 2026 06:10 — https://www.downtoearth.org.in/climate-change/daily-weather-tracker-fresh-himalayan-snowfall-likely-from-december-19 — Himachal rain/snow from 19 Dec; dense fog in Delhi-NCR continues. ETV Bharat 17 Dec 2026: widespread rain/snow in Himachal 20-21 Dec.
+Suzu advice (not news): afternoon departures, 1 buffer day.
+Left out: Tatkal / RAC detail (single source), refund timelines, meal thresholds for trains.
