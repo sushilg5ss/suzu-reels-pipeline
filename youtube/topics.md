@@ -1,0 +1,42 @@
+# YouTube topic bank
+
+Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 2026; average, and peak month). Verify every fact again.
+
+## Long guides (Tue, Thu, Sat)
+- DONE 2026-12-19 i4mwIzi62pA: Manali in January
+- todo: Shimla + Kufri in January (kufri 135,000, Jan 246,000; shimla snowfall Jan 90,500), page shimla-in-january, kufri-tourist-places, shimla-trip-cost
+- todo: Kashmir in January: Gulmarg, Srinagar, train from Jammu, cost (gulmarg snowfall), page kashmir-in-january, kashmir-trip-cost, gulmarg
+- todo: Sissu + Atal Tunnel day trip from Manali (atal tunnel 110,000, sissu 110,000), page sissu, atal-tunnel
+- todo: 7 snow places near Delhi, distance and cost, page snowfall-near-delhi
+- todo: Kasol, Manikaran, Tosh complete guide (kasol 368,000), page kasol
+- todo: Haridwar Ardh Kumbh 2027: dates, snan, how to go, where to stay (ardh kumbh 2027 rising: 18,100 in Nov), official dates only
+- todo: Winter Spiti: is it possible, route via Kinnaur, cost, risk (spiti valley 368,000), page spiti-in-winter, spiti-valley-trip-cost
+- todo: Manali complete guide, all seasons, 25 places (manali tourist places), page manali-ghumne-ki-jagah
+- todo: Jibhi, Shoja, Jalori Pass (jibhi 33,100), page jibhi-in-winter
+- todo: Dharamshala, McLeod Ganj, Triund (18,100, May 40,500), page dharamshala-tourist-places
+- todo: Dalhousie, Khajjiar, Chamba, page dalhousie
+- todo: Kedarnath 2027: opening date, registration, route, cost (60,500 in Nov and rising), only after the official date
+- todo: Chitkul and Kinnaur (chitkul 110,000), page chitkul
+- todo: Delhi to Manali: bus, car, train + cab, which is best (90,500 + 40,500), page delhi-to-manali-route
+- todo: Kalka to Shimla toy train: ticket, timing, best seat (33,100, Dec 49,500)
+- todo (April): Rohtang Pass 2027: opening, permit, cost (201,000, June 550,000), our strongest search term
+- todo (April): Himachal 7 to 10 day plan for families (himachal pradesh tourist places 60,500)
+
+## Story Shorts (Mon, Wed, Fri)
+- todo: Malana: the village where you may not touch anything, and its own language (malana village is our no. 2 search term)
+- todo: Rohtang: what the name means and why the pass was feared (our no. 1 search term)
+- todo: Kuldhara: the village that emptied (27,100, Dec 74,000), legend vs what historians say
+- todo: Hidimba temple: why a demoness is worshipped, the footprint shrine (165,000)
+- todo: Himachal's sulphur village and hot water springs (a search term that already brings us views; find the exact place first)
+- todo: Atal Tunnel: how it was cut under a river of water (110,000)
+- todo: Roopkund: the lake of skeletons and what DNA showed (27,100)
+- todo: Key Monastery or Giu mummy, Spiti (368,000)
+- todo: Bhangarh: the board that forbids night entry (135,000)
+- todo: Kalka to Shimla: Barog tunnel 33 and Baba Bhalku
+- todo: Haridwar: why the Kumbh comes back, the planets behind the dates
+- todo: Chanderkhani / Naggar castle: the stone carried by bees (legend)
+
+Already told on this channel, do not repeat: Shrikhand Mahadev, Kanyakumari, Baijnath (Ravana), Panch Kedar, Bijli Mahadev,
+Kamrunag, Alha, Pushkar, Stambheshwar, Naina Devi, Tanot / Longewala, Nain Singh Rawat, Jaswant Singh Rawat, Baba Harbhajan
+Singh, Major Somnath Sharma, Lakshagriha, Gangasagar, Dhanushkodi, Unakoti, Loktak, Barren Island, Shipki La, Prashar Lake,
+Ghoghar Dhar, 12 Jyotirlinga.

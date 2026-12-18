@@ -228,7 +228,10 @@ middle and end and look at them; open `cover.jpg` — it must be bright, readabl
    (adset_id 52619801900595, status ACTIVE, name `Auto <ep>`). Then list ads in that ad set and **pause ads whose
    reel is older than 48 h** (keep at most the 4 newest active). Never touch budgets or other campaigns.
 
-6. YouTube Shorts (Zapier tools, app `YouTubeV4CLIAPI`, channel Suzu Travels UCXJG81FqAOrT3tm18ka3yaA):
+6. YouTube: **only slot `gyaan`** goes to YouTube. The `am` and `pm` bulletins are not uploaded there since 19 Dec 2026
+   (they got 4 to 160 views each, and repeated templates put the channel's monetisation at risk). YouTube has its own plan
+   and task: `youtube/YOUTUBE.md`. After a gyaan upload, add the video to playlist `PLH1GlmAF1Pt8`.
+   YouTube Shorts (Zapier tools, app `YouTubeV4CLIAPI`, channel Suzu Travels UCXJG81FqAOrT3tm18ka3yaA):
    `execute_zapier_write_action` action `upload_video` (tool_name `youtube_upload_video`) with `video` = URL
    (the host.sh link of reel.mp4), `thumbnail` = COVER (cover.jpg, ≤ 2 MB), `title` ≤ 95 chars Hindi
    hook + ` #Shorts`, `description` = caption with `https://suzutravels.com`, `tags` 8–12 relevant (English

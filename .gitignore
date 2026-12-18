@@ -5,3 +5,9 @@ episodes/*/*.mp3
 __pycache__/
 *.tmp.mp4
 promos/*/*.mp4
+youtube/*/seg/
+youtube/*/img/
+youtube/*/parts/*.mp3
+youtube/*/long.mp4
+youtube/*/sheet_*.jpg
+youtube/*/thumb_*.jpg
