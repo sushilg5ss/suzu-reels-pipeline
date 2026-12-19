@@ -32,7 +32,8 @@ Every run also does **Old-video SEO** (below) after its main job.
 
 ## Start of every run
 
-1. `git pull`; set the git user to Sushil Kumar <sushil@suzutravels.com>. Read this file, `youtube/strategy.md`,
+1. If `add_repo` is missing, clone `https://github.com/sushilg5ss/suzu-reels-pipeline` directly (this works), and
+   `suzu-reels-media` to `~/suzu-reels-media` the same way. `git pull`; set the git user to Sushil Kumar <sushil@suzutravels.com>. Read this file, `youtube/strategy.md`,
    `youtube/topics.md`, the last 15 rows of `youtube/runs.csv`. If today's main video is already in runs.csv, do not
    make another one.
 2. ElevenLabs `account_get_usage`. Free credits = limit − used − 4,300 × days until the reset (the reels need that).
@@ -70,7 +71,8 @@ Every run also does **Old-video SEO** (below) after its main job.
    true to the video. Keep the strongest as `thumb.jpg`.
 9. **Render**: `python3 engine/long.py EP all` (about 5 min; run in the foreground with a 600000 ms timeout). Gates:
    1920×1080, 7 to 11 min, loudness −16 to −13 LUFS, 10 sampled frames look right.
-10. **Publish**: `tools/host_big.sh` for thumb.jpg and long.mp4 (links live 15 min, so upload at once), then Zapier
+10. **Publish**: `tools/host_big.sh FILE <episode>` for thumb.jpg and long.mp4 (filebin links live 15 min, so upload at once; if filebin
+    is down it uses GitHub Pages by itself), then Zapier
     `youtube_upload_video`: public, category 19, made_for_kids false, languages hi, notify true.
     * Title ≤ 95 characters: the searched keyword in English first, then the Hindi promise
       ("Shimla in January 2027: बर्फ़, 4 दिन का प्लान और ख़र्च | Shimla Tour Guide").

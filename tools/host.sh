@@ -8,6 +8,7 @@
 #
 # usage: tools/host.sh FILE EP        e.g. tools/host.sh episodes/2026-12-15-am/reel.mp4 2026-12-15-am
 # Prints the URL on stdout. Videos over 45 MB are re-encoded to a hosting copy under 45 MB first.
+# MAX_MB=90 raises that limit (used by host_big.sh for long YouTube videos; GitHub refuses files over 100 MB).
 # Several files of one episode: call once per file (cover first, reel last is fine).
 set -euo pipefail
 F="$(realpath "$1")"; EP="${2:?episode id required, e.g. 2026-12-15-am}"; N="$(basename "$F")"
@@ -15,12 +16,12 @@ MEDIA="${MEDIA_REPO:-$HOME/suzu-reels-media}"
 BASE="https://sushilg5ss.github.io/suzu-reels-media"
 log(){ echo "host.sh: $*" >&2; }
 
-SRC="$F"
-if [[ "$N" == *.mp4 ]] && [ "$(stat -c%s "$F")" -gt $((45*1024*1024)) ]; then
+SRC="$F"; MAX_MB="${MAX_MB:-45}"
+if [[ "$N" == *.mp4 ]] && [ "$(stat -c%s "$F")" -gt $((MAX_MB*1024*1024)) ]; then
   D=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$F")
-  VB=$(python3 -c "print(int((44*8*1024*1024/$D - 192000)/1000))")   # kbit/s video, leaves room for 192k audio
+  VB=$(python3 -c "print(int((($MAX_MB-1)*8*1024*1024/$D - 192000)/1000))")   # kbit/s video, leaves room for 192k audio
   SRC="$(mktemp --suffix=.mp4)"
-  log "re-encoding $N to ${VB}k for hosting (original is over 45 MB)"
+  log "re-encoding $N to ${VB}k for hosting (original is over $MAX_MB MB)"
   ffmpeg -loglevel error -y -i "$F" -c:v libx264 -preset medium -b:v ${VB}k -maxrate $((VB*2))k -bufsize $((VB*4))k \
     -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart "$SRC"
 fi
