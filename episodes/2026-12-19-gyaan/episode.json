@@ -1,0 +1,355 @@
+{
+ "date_label": "19 दिसंबर 2026",
+ "series": "ghumakkad-gyaan",
+ "brand": [
+  "घुमक्कड़",
+  "ज्ञान"
+ ],
+ "ticker": [],
+ "music": "travel_upbeat.mp3",
+ "impacts": [
+  4.4,
+  13.36,
+  16.08,
+  36.08,
+  42.48
+ ],
+ "end": {
+  "line": "रोज़ नया घुमक्कड़ ज्ञान"
+ },
+ "cover": {
+  "bg": "img:cover_lonar_pink",
+  "kicker": "घुमक्कड़ ज्ञान",
+  "title": [
+   "गुलाबी झील!",
+   "कहाँ है ये?"
+  ],
+  "highlight": "जवाब कैप्शन में",
+  "date": ""
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:lonar_green_crater_lake_golden_aerial",
+   "bg_opts": {
+    "dim": 0.12,
+    "z0": 1.0,
+    "z1": 1.08,
+    "f0": [
+     0.5,
+     0.5
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "params": {
+    "badge": "2020 की सच्ची बात",
+    "line1": "भारत की एक",
+    "line2": "हरी झील...",
+    "line2_at": 2.3
+   }
+  },
+  {
+   "t": 4.3,
+   "kind": "statement",
+   "bg": "img:lonar_pink_crater_lake_golden_aerial",
+   "bg_opts": {
+    "dim": 0.08,
+    "z0": 1.08,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.5
+    ],
+    "f1": [
+     0.5,
+     0.48
+    ]
+   },
+   "params": {
+    "lines": [
+     {
+      "at": 4.4,
+      "text": "गुलाबी हो गई!",
+      "size": 124,
+      "y": 430,
+      "color": "yellow"
+     },
+     {
+      "at": 5.66,
+      "text": "पहचानो, कहाँ है?",
+      "size": 66,
+      "pill": "red",
+      "y": 1180
+     }
+    ],
+    "source": "स्रोत: नासा अर्थ ऑब्ज़र्वेटरी"
+   }
+  },
+  {
+   "t": 7.12,
+   "kind": "fact",
+   "bg": "img:meteor_basalt_plateau_night",
+   "bg_opts": {
+    "dim": 0.15,
+    "z0": 1.02,
+    "z1": 1.3,
+    "f0": [
+     0.5,
+     0.45
+    ],
+    "f1": [
+     0.45,
+     0.42
+    ]
+   },
+   "params": {
+    "badge": "सुराग 1",
+    "line": {
+     "at": 9.36,
+     "text": "आसमान से गिरा पत्थर"
+    },
+    "big": {
+     "at": 13.36,
+     "text": "उल्कापिंड!",
+     "color": "yellow"
+    },
+    "source": "स्रोत: नासा, विकिपीडिया",
+    "card": {
+     "at": 11.6,
+     "icon": "pin",
+     "title": "हज़ारों साल पहले",
+     "text": "यहीं आकर टकराया"
+    }
+   }
+  },
+  {
+   "t": 14.64,
+   "kind": "big_number",
+   "bg": "img:lonar_green_crater_lake_golden_aerial",
+   "bg_opts": {
+    "dim": 0.18,
+    "z0": 1.35,
+    "z1": 1.1,
+    "f0": [
+     0.6,
+     0.42
+    ],
+    "f1": [
+     0.5,
+     0.48
+    ]
+   },
+   "params": {
+    "tag": "सुराग 1",
+    "at": 15.9,
+    "value": 1.8,
+    "decimals": 1,
+    "color": "white",
+    "label": "किलोमीटर चौड़ा गड्ढा",
+    "card": {
+     "at": 17.2,
+     "icon": "pin",
+     "top": "गहराई करीब",
+     "bottom": "150 मीटर",
+     "color": "yellow"
+    },
+    "source": "स्रोत: नासा"
+   }
+  },
+  {
+   "t": 18.9,
+   "kind": "split",
+   "bg": "img:meteor_basalt_plateau_night",
+   "bg_opts": {
+    "dim": 0.15,
+    "z0": 1.5,
+    "z1": 1.8,
+    "f0": [
+     0.3,
+     0.8
+    ],
+    "f1": [
+     0.6,
+     0.85
+    ]
+   },
+   "params": {
+    "title": {
+     "at": 18.96,
+     "text": "सुराग 2"
+    },
+    "line_at": 20.1,
+    "left": {
+     "name": "यहाँ की मिट्टी",
+     "color": [
+      150,
+      80,
+      30
+     ]
+    },
+    "right": {
+     "name": "चाँद के पत्थर",
+     "color": [
+      70,
+      90,
+      140
+     ]
+    },
+    "items": [
+     {
+      "at": 21.1,
+      "side": "l",
+      "text": "कुछ खनिज"
+     },
+     {
+      "at": 23.04,
+      "side": "r",
+      "text": "वैसे ही निकले!"
+     },
+     {
+      "at": 26.16,
+      "side": "both",
+      "text": "बिना रॉकेट के!"
+     }
+    ],
+    "source": "स्रोत: आईआईटी बॉम्बे का अध्ययन, 2019"
+   }
+  },
+  {
+   "t": 27.25,
+   "kind": "cards",
+   "bg": "img:lonar_pink_water_beaker_salt_shore_noon",
+   "bg_opts": {
+    "dim": 0.18,
+    "z0": 1.05,
+    "z1": 1.25,
+    "f0": [
+     0.5,
+     0.5
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ]
+   },
+   "params": {
+    "tag": "सुराग 3",
+    "items": [
+     {
+      "at": 28.4,
+      "title": "पानी खारा है",
+      "sub": "और खूब क्षारीय भी",
+      "icon": "check",
+      "color": "ice"
+     },
+     {
+      "at": 30.24,
+      "title": "गुलाबी रंग?",
+      "sub": "किसी ने नहीं घोला!",
+      "icon": "warn",
+      "color": "yellow"
+     }
+    ],
+    "source": "स्रोत: महाराष्ट्र पर्यटन"
+   }
+  },
+  {
+   "t": 32.6,
+   "kind": "fact",
+   "bg": "img:lonar_pink_crater_lake_golden_aerial",
+   "bg_opts": {
+    "dim": 0.28,
+    "z0": 1.9,
+    "z1": 2.3,
+    "f0": [
+     0.45,
+     0.46
+    ],
+    "f1": [
+     0.6,
+     0.46
+    ]
+   },
+   "params": {
+    "badge": "राज़ खुल गया",
+    "line": {
+     "at": 33.76,
+     "text": "नमक पसंद करने वाले नन्हे जीव"
+    },
+    "big": {
+     "at": 36.08,
+     "text": "हैलोआर्किया",
+     "color": "yellow"
+    },
+    "card": {
+     "at": 37.48,
+     "icon": "check",
+     "title": "बारिश का पानी मिला",
+     "text": "तो गुलाबी रंग उतरने लगा"
+    },
+    "source": "स्रोत: आघारकर संस्थान, पुणे (पीटीआई)"
+   }
+  },
+  {
+   "t": 40.4,
+   "kind": "board",
+   "bg": "img:lonar_pink_crater_lake_golden_aerial",
+   "bg_opts": {
+    "dim": 0.12,
+    "z0": 1.3,
+    "z1": 1.12,
+    "f0": [
+     0.4,
+     0.2
+    ],
+    "f1": [
+     0.55,
+     0.3
+    ]
+   },
+   "params": {
+    "tag": "आख़िरी सुराग",
+    "board": {
+     "at": 42.0,
+     "text": "महाराष्ट्र"
+    }
+   }
+  },
+  {
+   "t": 43.4,
+   "kind": "cta",
+   "bg": "img:lonar_pink_water_beaker_salt_shore_noon",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.3,
+    "z1": 1.1,
+    "f0": [
+     0.6,
+     0.4
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ],
+    "blur": 1
+   },
+   "params": {
+    "line1": "पहचान लिया?",
+    "line2": {
+     "at": 44.4,
+     "text": "नाम कमेंट में लिखिए"
+    },
+    "follow_at": 46.4,
+    "share": {
+     "at": 48.9,
+     "top": "\"मुझे तो पता था!\" वाले",
+     "bottom": "दोस्त को भेजिए"
+    }
+   }
+  }
+ ]
+}
