@@ -1,0 +1,455 @@
+{
+ "date_label": "19 दिसंबर 2026",
+ "brand": [
+  "सुज़ू",
+  "ट्रैवल अपडेट"
+ ],
+ "ticker": [
+  "शिमला विंटर कार्निवल: 25 से 31 दिसंबर",
+  "स्टार नाइट: कुलविंदर बिल्ला, अमृत मान",
+  "रिज मैदान पर 7 दिन",
+  "अनुमान: 25-26 को शिमला में बर्फ़ की 50% संभावना",
+  "कुफ़री, नारकंडा: 24 से बर्फ़ संभव"
+ ],
+ "no_captions_from": 66.5,
+ "impacts": [
+  1.28,
+  15.79,
+  17.01,
+  34.48,
+  38.4,
+  49.12,
+  54.04
+ ],
+ "cover": {
+  "bg": "img:cover_shimla_carnival",
+  "kicker": "25 से 31 दिसंबर",
+  "title": [
+   "शिमला में",
+   "7 दिन जश्न!"
+  ],
+  "highlight": "और बर्फ़? 50% चांस"
+ },
+ "end": {
+  "line": "रिज पर मिलते हैं!"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:shimla_ridge_carnival_stage_night_confetti",
+   "bg_opts": {
+    "dim": 0.2,
+    "z0": 1.05,
+    "z1": 1.3,
+    "f0": [
+     0.5,
+     0.45
+    ],
+    "f1": [
+     0.7,
+     0.6
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "विंटर कार्निवल",
+    "line1": "शिमला में जश्न!",
+    "line2": "रिज मैदान पर",
+    "line2_at": 4.72,
+    "counter": {
+     "at": 1.28,
+     "value": 7,
+     "suffix": "",
+     "label": "दिन: 25 से 31 दिसंबर"
+    },
+    "pill": {
+     "at": 7.2,
+     "text": "स्टार नाइट के नाम तय",
+     "color": "yellow"
+    }
+   }
+  },
+  {
+   "t": 9.96,
+   "kind": "title",
+   "bg": "img:himachali_narsingha_horns_ridge_noon_lowangle",
+   "bg_opts": {
+    "dim": 0.22,
+    "z0": 1.3,
+    "z1": 1.08,
+    "f0": [
+     0.6,
+     0.2
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "title": "सुज़ू",
+    "subtitle": "ट्रैवल अपडेट",
+    "date_line": "19 दिसंबर 2026 की शाम  |  सुज़ू ट्रैवल्स"
+   }
+  },
+  {
+   "t": 13.88,
+   "kind": "statement",
+   "bg": "img:shimla_ridge_carnival_stage_night_confetti",
+   "bg_opts": {
+    "dim": 0.38,
+    "z0": 1.45,
+    "z1": 1.45,
+    "f0": [
+     0.95,
+     0.6
+    ],
+    "f1": [
+     0.25,
+     0.6
+    ]
+   },
+   "snow": false,
+   "params": {
+    "lines": [
+     {
+      "at": 13.9,
+      "text": "स्टार नाइट में कौन?",
+      "size": 56,
+      "pill": "red",
+      "y": 370
+     },
+     {
+      "at": 15.79,
+      "text": "कुलविंदर बिल्ला",
+      "size": 100,
+      "color": "yellow",
+      "y": 530
+     },
+     {
+      "at": 17.01,
+      "text": "अमृत मान",
+      "size": 100,
+      "color": "yellow",
+      "y": 670
+     },
+     {
+      "at": 18.0,
+      "text": "साथ में",
+      "size": 48,
+      "color": "ice",
+      "y": 800
+     },
+     {
+      "at": 18.52,
+      "text": "अखिल  |  सिमर कौर",
+      "size": 66,
+      "y": 900
+     },
+     {
+      "at": 20.0,
+      "text": "शाहिद माल्या",
+      "size": 66,
+      "y": 1010
+     },
+     {
+      "at": 21.12,
+      "text": "बाबर मुद्दसर",
+      "size": 66,
+      "y": 1120
+     }
+    ],
+    "source": "स्रोत: अमर उजाला — 18 दिसंबर"
+   }
+  },
+  {
+   "t": 22.36,
+   "kind": "cards",
+   "bg": "img:himachali_narsingha_horns_ridge_noon_lowangle",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.15,
+    "z1": 1.4,
+    "f0": [
+     0.4,
+     0.85
+    ],
+    "f1": [
+     0.55,
+     0.9
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "और क्या-क्या?",
+    "tag_color": "orange",
+    "corner": "रिज, शिमला",
+    "items": [
+     {
+      "at": 22.5,
+      "title": "3 बैंड",
+      "sub": "स्टार नाइट में",
+      "icon": "check",
+      "color": "yellow"
+     },
+     {
+      "at": 23.92,
+      "title": "लोक कलाकार",
+      "sub": "हिमाचल के अपने सुर",
+      "icon": "check",
+      "color": "ice"
+     },
+     {
+      "at": 26.37,
+      "title": "कौन, किस दिन?",
+      "sub": "अभी सामने नहीं आया",
+      "icon": "warn",
+      "color": "orange"
+     }
+    ],
+    "source": "स्रोत: अमर उजाला — 18 दिसंबर"
+   }
+  },
+  {
+   "t": 29.44,
+   "kind": "statement",
+   "bg": "img:narkanda_red_car_snowfall_golden_aerial",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.4,
+    "z1": 1.1,
+    "f0": [
+     0.5,
+     0.1
+    ],
+    "f1": [
+     0.5,
+     0.3
+    ]
+   },
+   "snow": true,
+   "params": {
+    "lines": [
+     {
+      "at": 29.6,
+      "text": "जश्न के बीच",
+      "size": 88,
+      "y": 430
+     },
+     {
+      "at": 31.24,
+      "text": "बर्फ़ भी गिरेगी?",
+      "size": 100,
+      "color": "ice",
+      "y": 570
+     },
+     {
+      "at": 32.52,
+      "text": "मौसम केंद्र का अनुमान",
+      "size": 54,
+      "pill": "red",
+      "y": 740
+     },
+     {
+      "at": 34.48,
+      "text": "25 और 26 दिसंबर",
+      "size": 92,
+      "color": "yellow",
+      "y": 900
+     },
+     {
+      "at": 36.36,
+      "text": "शिमला शहर",
+      "size": 76,
+      "y": 1040
+     }
+    ]
+   }
+  },
+  {
+   "t": 38.3,
+   "kind": "big_number",
+   "bg": "img:kufri_tourists_snow",
+   "bg_opts": {
+    "dim": 0.42,
+    "z0": 1.1,
+    "z1": 1.28,
+    "f0": [
+     0.3,
+     0.6
+    ],
+    "f1": [
+     0.7,
+     0.6
+    ]
+   },
+   "snow": true,
+   "params": {
+    "tag": "अनुमान",
+    "tag_color": "red",
+    "at": 38.4,
+    "value": 50,
+    "suffix": "%",
+    "color": "white",
+    "label": "बर्फ़ की संभावना",
+    "sub": "25-26 दिसंबर, शिमला शहर",
+    "card": {
+     "at": 41.97,
+     "icon": "snow",
+     "top": "कुफ़री और नारकंडा",
+     "bottom": "24 से बर्फ़ संभव",
+     "color": "ice"
+    },
+    "source": "स्रोत: आईएएनएस — 18 दिसंबर (अनुमान बदल सकता है)"
+   }
+  },
+  {
+   "t": 45.32,
+   "kind": "fact",
+   "bg": "img:shimla_ridge_carnival_stage_night_confetti",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.7,
+    "z1": 1.45,
+    "f0": [
+     0.3,
+     0.5
+    ],
+    "f1": [
+     0.3,
+     0.42
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "मज़ेदार बात",
+    "line": {
+     "at": 46.44,
+     "text": "शिमला में क्रिसमस के दिन बर्फ़"
+    },
+    "big": {
+     "at": 49.12,
+     "text": "2016"
+    },
+    "sub": {
+     "at": 50.2,
+     "text": "में आख़िरी बार गिरी थी"
+    },
+    "card": {
+     "at": 51.0,
+     "icon": "flake",
+     "title": "10 साल हो गए!",
+     "text": "क्या इस बार गिरेगी?"
+    },
+    "source": "स्रोत: अमर उजाला — 19 दिसंबर"
+   }
+  },
+  {
+   "t": 52.88,
+   "kind": "plan",
+   "bg": "img:narkanda_red_car_snowfall_golden_aerial",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.1,
+    "z1": 1.5,
+    "f0": [
+     0.5,
+     0.5
+    ],
+    "f1": [
+     0.55,
+     0.8
+    ]
+   },
+   "snow": false,
+   "params": {
+    "question": {
+     "at": 53.2,
+     "text": "शिमला कब पहुँचें?"
+    },
+    "box": {
+     "at": 54.04,
+     "top": "दोपहर तक पहुँचिए",
+     "big": "24",
+     "bottom": "और 27 तक रुकिए"
+    },
+    "chips": [
+     {
+      "at": 57.68,
+      "icon": "pin",
+      "text": "दिन: कुफ़री"
+     },
+     {
+      "at": 59.6,
+      "icon": "check",
+      "text": "शाम: रिज"
+     }
+    ]
+   }
+  },
+  {
+   "t": 60.88,
+   "kind": "promo",
+   "bg": "img:himachali_narsingha_horns_ridge_noon_lowangle",
+   "bg_opts": {
+    "dim": 0.28,
+    "z0": 1.35,
+    "z1": 1.15,
+    "f0": [
+     0.8,
+     0.45
+    ],
+    "f1": [
+     0.4,
+     0.35
+    ]
+   },
+   "snow": false,
+   "params": {
+    "head": "माल रोड पैदल घूमिए",
+    "pill": {
+     "at": 61.3,
+     "text": "गाड़ी होटल में छोड़िए"
+    },
+    "card": {
+     "at": 63.92,
+     "text": "होटल + गाड़ी: हम हैं"
+    }
+   }
+  },
+  {
+   "t": 66.5,
+   "kind": "cta",
+   "bg": "img:shimla_ridge_carnival_stage_night_confetti",
+   "bg_opts": {
+    "dim": 0.28,
+    "z0": 1.25,
+    "z1": 1.05,
+    "f0": [
+     0.5,
+     0.75
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "line1": "सफ़र की हर ख़बर",
+    "line2": {
+     "at": 67.0,
+     "text": "सुज़ू ट्रैवल्स पर"
+    },
+    "follow_at": 66.7,
+    "share": {
+     "at": 67.72,
+     "top": "जिसके साथ रिज पर नाचना है —",
+     "bottom": "उसे अभी भेजिए"
+    }
+   }
+  }
+ ]
+}
