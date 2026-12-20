@@ -1,0 +1,474 @@
+{
+ "date_label": "20 दिसंबर 2026",
+ "brand": [
+  "सुज़ू",
+  "ट्रैवल अपडेट"
+ ],
+ "ticker": [
+  "अटल टनल: अब आम गाड़ियाँ भी, स्नो चेन ज़रूरी",
+  "टनल के पार स्टंट पर 2500 रुपये का चालान",
+  "शिमला में आइस स्केटिंग शुरू, सुबह 8 से 10",
+  "अनुमान: 25-26 दिसंबर को कई जगह बारिश, बर्फ़"
+ ],
+ "no_captions_from": 72.18,
+ "impacts": [
+  2.12,
+  12.92,
+  25.76,
+  30.4,
+  34.52,
+  54.08,
+  59.0
+ ],
+ "cover": {
+  "bg": "img:atal_tunnel_blue_hatchback_chains_morning_lowangle",
+  "kicker": "15 दिन बाद",
+  "title": [
+   "अटल टनल",
+   "खुल गई!"
+  ],
+  "highlight": "पर 1 चीज़ ज़रूरी है"
+ },
+ "end": {
+  "line": "सिस्सू की बर्फ़ देखनी है?"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:atal_tunnel_blue_hatchback_chains_morning_lowangle",
+   "bg_opts": {
+    "dim": 0.14,
+    "z0": 1.02,
+    "z1": 1.22,
+    "f0": [
+     0.5,
+     0.5
+    ],
+    "f1": [
+     0.5,
+     0.7
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "आज की बड़ी ख़बर",
+    "line1": "अटल टनल खुल गई!",
+    "line2": "आम गाड़ियों के लिए भी",
+    "line2_at": 3.92,
+    "counter": {
+     "at": 2.12,
+     "value": 15,
+     "suffix": "",
+     "label": "दिन बाद (करीब)"
+    },
+    "pill": {
+     "at": 6.08,
+     "text": "पर 1 चीज़ ज़रूरी है!",
+     "color": "yellow"
+    }
+   }
+  },
+  {
+   "t": 9.05,
+   "kind": "statement",
+   "bg": "img:sissu_tourists_snow_noon_aerial",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.3,
+    "z1": 1.1,
+    "f0": [
+     0.6,
+     0.7
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ]
+   },
+   "snow": false,
+   "params": {
+    "lines": [
+     {
+      "at": 9.68,
+      "text": "सुज़ू ट्रैवल अपडेट",
+      "size": 58,
+      "pill": "red",
+      "y": 400
+     },
+     {
+      "at": 11.72,
+      "text": "हिमाचल से आज",
+      "size": 80,
+      "y": 560
+     },
+     {
+      "at": 12.92,
+      "text": "2 बड़ी ख़बरें",
+      "size": 130,
+      "color": "yellow",
+      "y": 720
+     },
+     {
+      "at": 13.2,
+      "text": "अटल टनल  |  शिमला",
+      "size": 66,
+      "color": "ice",
+      "y": 890
+     }
+    ]
+   }
+  },
+  {
+   "t": 13.88,
+   "kind": "split",
+   "bg": "img:solang_orange_4x4_chains_queue_noon",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.08,
+    "z1": 1.3,
+    "f0": [
+     0.2,
+     0.5
+    ],
+    "f1": [
+     0.9,
+     0.7
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "ख़बर 1: अटल टनल",
+    "left": {
+     "name": "पहले",
+     "color": "red"
+    },
+    "right": {
+     "name": "अब",
+     "color": "green"
+    },
+    "line_at": 14.2,
+    "title": {
+     "at": 13.95,
+     "text": "कौन सी गाड़ी जाएगी?"
+    },
+    "items": [
+     {
+      "at": 14.52,
+      "side": "l",
+      "text": "4 दिसंबर के बाद"
+     },
+     {
+      "at": 18.0,
+      "side": "l",
+      "text": "सिर्फ़ 4×4"
+     },
+     {
+      "at": 19.88,
+      "side": "r",
+      "text": "सब गाड़ियाँ"
+     },
+     {
+      "at": 22.28,
+      "side": "r",
+      "text": "स्नो चेन ज़रूरी"
+     }
+    ],
+    "source": "स्रोत: अमर उजाला, एसडीएम मनाली — 20 दिसंबर"
+   }
+  },
+  {
+   "t": 23.83,
+   "kind": "big_number",
+   "bg": "img:atal_tunnel_blue_hatchback_chains_morning_lowangle",
+   "bg_opts": {
+    "dim": 0.44,
+    "z0": 1.75,
+    "z1": 1.5,
+    "f0": [
+     0.7,
+     0.85
+    ],
+    "f1": [
+     0.6,
+     0.8
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "सावधान",
+    "tag_color": "red",
+    "at": 25.5,
+    "value": 2500,
+    "color": "yellow",
+    "label": "रुपये का चालान",
+    "sub": "टनल के पार स्टंट किया तो",
+    "source": "स्रोत: अमर उजाला — 20 दिसंबर"
+   }
+  },
+  {
+   "t": 27.99,
+   "kind": "board",
+   "bg": "img:shimla_natural_ice_rink_skaters_sunrise",
+   "bg_opts": {
+    "dim": 0.16,
+    "z0": 1.05,
+    "z1": 1.25,
+    "f0": [
+     0.5,
+     0.4
+    ],
+    "f1": [
+     0.55,
+     0.7
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "ख़बर 2",
+    "board": {
+     "at": 28.64,
+     "text": "शिमला"
+    },
+    "stamp": {
+     "at": 30.4,
+     "text": "आइस स्केटिंग शुरू!",
+     "y": 800
+    },
+    "line": {
+     "at": 29.52,
+     "text": "आज से, लक्कड़ बाज़ार रिंक",
+     "size": 60,
+     "y": 1010
+    }
+   }
+  },
+  {
+   "t": 31.4,
+   "kind": "fact",
+   "bg": "img:shimla_1920_frozen_tennis_court_lantern_night",
+   "bg_opts": {
+    "dim": 0.26,
+    "z0": 1.4,
+    "z1": 1.1,
+    "f0": [
+     0.5,
+     0.75
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "line": {
+     "at": 32.72,
+     "text": "ये रिंक इत्तेफ़ाक़ से बना था!"
+    },
+    "big": {
+     "at": 34.52,
+     "text": "1920",
+     "color": "gold"
+    },
+    "sub": {
+     "at": 37.15,
+     "text": "टेनिस कोर्ट पर छिड़का पानी जम गया"
+    },
+    "card": {
+     "at": 40.08,
+     "icon": "flake",
+     "title": "बन गया स्केटिंग रिंक",
+     "text": "106 साल पुराना"
+    },
+    "source": "स्रोत: पीटीआई, अमर उजाला — 20 दिसंबर"
+   }
+  },
+  {
+   "t": 41.44,
+   "kind": "list",
+   "bg": "img:shimla_natural_ice_rink_skaters_sunrise",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.6,
+    "z1": 1.35,
+    "f0": [
+     0.3,
+     0.8
+    ],
+    "f1": [
+     0.75,
+     0.75
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "शिमला आइस रिंक",
+    "items": [
+     {
+      "at": 42.24,
+      "text": "बर्फ़ मशीन से नहीं जमती",
+      "icon": "flake"
+     },
+     {
+      "at": 43.8,
+      "text": "ठंडी रात से जमती है",
+      "icon": "cloud"
+     },
+     {
+      "at": 45.48,
+      "text": "समय: सुबह 8 से 10",
+      "icon": "check"
+     }
+    ],
+    "source": "स्रोत: पीटीआई — 20 दिसंबर। समय बर्फ़ की हालत पर निर्भर"
+   }
+  },
+  {
+   "t": 47.74,
+   "kind": "cards",
+   "bg": "img:sissu_tourists_snow_noon_aerial",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.1,
+    "z1": 1.35,
+    "f0": [
+     0.5,
+     0.1
+    ],
+    "f1": [
+     0.4,
+     0.25
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "मौसम का अनुमान",
+    "tag_color": "orange",
+    "corner": "हिमाचल",
+    "items": [
+     {
+      "at": 49.48,
+      "title": "22-23 दिसंबर",
+      "sub": "बस 1-2 जगह हल्की बारिश, बर्फ़",
+      "icon": "cloud",
+      "color": "yellow"
+     },
+     {
+      "at": 54.08,
+      "title": "25-26 दिसंबर",
+      "sub": "कई जगह बारिश और बर्फ़बारी",
+      "icon": "snow",
+      "color": "ice"
+     }
+    ],
+    "source": "स्रोत: मौसम केंद्र शिमला, अमर उजाला — 20 दिसंबर"
+   }
+  },
+  {
+   "t": 57.67,
+   "kind": "plan",
+   "bg": "img:sissu_snowfall_bluehour_homestays",
+   "bg_opts": {
+    "dim": 0.28,
+    "z0": 1.25,
+    "z1": 1.05,
+    "f0": [
+     0.5,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ]
+   },
+   "snow": false,
+   "params": {
+    "question": {
+     "at": 58.2,
+     "text": "पहले सिस्सू, फिर शिमला"
+    },
+    "box": {
+     "at": 59.0,
+     "top": "सिस्सू घूम आइए",
+     "big": "22-23",
+     "bottom": "दिसंबर, चेन वाली गाड़ी में"
+    },
+    "chips": [
+     {
+      "at": 63.12,
+      "icon": "flake",
+      "text": "सुबह स्केटिंग"
+     },
+     {
+      "at": 64.8,
+      "icon": "pin",
+      "text": "शाम को रिज"
+     }
+    ]
+   }
+  },
+  {
+   "t": 65.8,
+   "kind": "promo",
+   "bg": "img:atal_tunnel_blue_hatchback_chains_morning_lowangle",
+   "bg_opts": {
+    "dim": 0.26,
+    "z0": 1.15,
+    "z1": 1.4,
+    "f0": [
+     0.2,
+     0.3
+    ],
+    "f1": [
+     0.8,
+     0.45
+    ]
+   },
+   "snow": false,
+   "params": {
+    "head": "निकलने से पहले पूछिए",
+    "pill": {
+     "at": 66.72,
+     "text": "टनल का नियम बदल सकता है"
+    },
+    "card": {
+     "at": 70.12,
+     "text": "गाड़ी + होटल: हम हैं"
+    }
+   }
+  },
+  {
+   "t": 72.18,
+   "kind": "cta",
+   "bg": "img:shimla_natural_ice_rink_skaters_sunrise",
+   "bg_opts": {
+    "dim": 0.24,
+    "z0": 1.3,
+    "z1": 1.05,
+    "f0": [
+     0.5,
+     0.2
+    ],
+    "f1": [
+     0.5,
+     0.45
+    ]
+   },
+   "snow": false,
+   "params": {
+    "line1": "हर सफ़र की ख़बर",
+    "line2": {
+     "at": 72.91,
+     "text": "सुज़ू ट्रैवल्स पर"
+    },
+    "follow_at": 72.3,
+    "share": {
+     "at": 74.08,
+     "top": "जो अपनी कार से मनाली जा रहा है —",
+     "bottom": "उसे अभी भेजिए"
+    }
+   }
+  }
+ ]
+}
