@@ -6,9 +6,12 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 - DONE 2026-12-19 i4mwIzi62pA: Manali in January
 - todo: Shimla + Kufri in January (kufri 135,000, Jan 246,000; shimla snowfall Jan 90,500), page shimla-in-january, kufri-tourist-places, shimla-trip-cost
 - todo: Kashmir in January: Gulmarg, Srinagar, train from Jammu, cost (gulmarg snowfall), page kashmir-in-january, kashmir-trip-cost, gulmarg
+- todo: Auli in January: snow, skiing, chairlift, Joshimath, cost (auli 165,000, Dec 368,000; a 15 min Hindi guide got 1.08 lakh views in 16 days), page auli-in-december. Ropeway shut since Jan 2023 and visitors' cars may be stopped at Joshimath: check both again
 - todo: Sissu + Atal Tunnel day trip from Manali (atal tunnel 110,000, sissu 110,000), page sissu, atal-tunnel
 - todo: 7 snow places near Delhi, distance and cost, page snowfall-near-delhi
 - todo: Kasol, Manikaran, Tosh complete guide (kasol 368,000), page kasol
+- todo: Malana complete guide: route from Jari, village rules, Jamlu, day trip (malana 22,200 + malana village 8,100; our no. 2 search term; Shorts by others at 3.5 to 4 million views, no strong Hindi guide), page malana-village. Cannabis only as a legal warning
+- todo (publish by 15 Jan): Manali in March 2027: snow left or not, Holi 23 March, cost (1,600, Jan and Feb 5,400), page best-time-to-visit-manali
 - todo: Haridwar Ardh Kumbh 2027: dates, snan, how to go, where to stay (ardh kumbh 2027 rising: 18,100 in Nov), official dates only
 - todo: Winter Spiti: is it possible, route via Kinnaur, cost, risk (spiti valley 368,000), page spiti-in-winter, spiti-valley-trip-cost
 - todo: Manali complete guide, all seasons, 25 places (manali tourist places), page manali-ghumne-ki-jagah
@@ -18,12 +21,12 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 - todo: Kedarnath 2027: opening date, registration, route, cost (60,500 in Nov and rising), only after the official date
 - todo: Chitkul and Kinnaur (chitkul 110,000), page chitkul
 - todo: Delhi to Manali: bus, car, train + cab, which is best (90,500 + 40,500), page delhi-to-manali-route
-- todo: Kalka to Shimla toy train: ticket, timing, best seat (33,100, Dec 49,500)
+- todo: Kalka to Shimla toy train: ticket, timing, best seat (33,100, Dec 49,500). Wait: Kalka section shut till 20 Jan 2027, check the status page first
 - todo (April): Rohtang Pass 2027: opening, permit, cost (201,000, June 550,000), our strongest search term
 - todo (April): Himachal 7 to 10 day plan for families (himachal pradesh tourist places 60,500)
 
 ## Story Shorts (Mon, Wed, Fri)
-- todo: Malana: the village where you may not touch anything, and its own language (malana village is our no. 2 search term)
+- todo: Malana: the village where you may not touch anything, and its own language (malana village is our no. 2 search term; others' Malana Shorts got 3.5 to 4 million views). Page malana-village; Alexander story only as a legend; tell the rules with respect
 - todo: Rohtang: what the name means and why the pass was feared (our no. 1 search term)
 - todo: Kuldhara: the village that emptied (27,100, Dec 74,000), legend vs what historians say
 - todo: Hidimba temple: why a demoness is worshipped, the footprint shrine (165,000)
