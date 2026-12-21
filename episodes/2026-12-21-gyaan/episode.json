@@ -1,0 +1,365 @@
+{
+ "date_label": "21 दिसंबर 2026",
+ "series": "ghumakkad-gyaan",
+ "brand": [
+  "घुमक्कड़",
+  "ज्ञान"
+ ],
+ "ticker": [],
+ "music": "travel_upbeat.mp3",
+ "impacts": [
+  2.08,
+  7.66,
+  15.52,
+  27.0,
+  38.4,
+  43.88
+ ],
+ "end": {
+  "line": "रोज़ नया घुमक्कड़ ज्ञान"
+ },
+ "cover": {
+  "bg": "img:cover_lakshadweep_island",
+  "kicker": "घुमक्कड़ ज्ञान",
+  "title": [
+   "यहाँ जाने को",
+   "परमिट चाहिए!"
+  ],
+  "highlight": "भारतीयों को भी",
+  "date": ""
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "board",
+   "bg": "img:ne_border_check_gate_barrier_golden_lowangle",
+   "bg_opts": {
+    "dim": 0.22,
+    "z0": 1.25,
+    "z1": 1.05,
+    "f0": [
+     0.6,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.55
+    ]
+   },
+   "params": {
+    "tag": "नियम जो कोई नहीं बताता",
+    "tag_color": "red",
+    "board": {
+     "at": 0.3,
+     "text": "चेक गेट"
+    },
+    "stamp": {
+     "at": 2.08,
+     "text": "परमिट?",
+     "y": 470
+    },
+    "line": {
+     "at": 4.08,
+     "text": "भारतीयों को भी चाहिए!",
+     "color": "yellow",
+     "y": 1000,
+     "size": 70
+    }
+   }
+  },
+  {
+   "t": 7.6,
+   "kind": "big_number",
+   "bg": "img:longwa_longhouse_ridge_aerial_afternoon",
+   "bg_opts": {
+    "dim": 0.4,
+    "blur": 2,
+    "z0": 1.05,
+    "z1": 1.25,
+    "f0": [
+     0.4,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.45
+    ]
+   },
+   "params": {
+    "tag": "इनर लाइन परमिट",
+    "tag_color": [
+     30,
+     110,
+     200
+    ],
+    "at": 7.66,
+    "value": 4,
+    "label": "राज्य",
+    "sub": "भारतीयों को भी परमिट लेना पड़ता है",
+    "card": {
+     "at": 8.64,
+     "icon": "pin",
+     "top": "अरुणाचल, नागालैंड",
+     "bottom": "मिज़ोरम, मणिपुर",
+     "color": "yellow"
+    },
+    "source": "स्रोत: बिज़नेस टुडे (अक्टूबर 2026), विकिपीडिया"
+   }
+  },
+  {
+   "t": 14.24,
+   "kind": "fact",
+   "bg": "img:ne_border_check_gate_barrier_golden_lowangle",
+   "bg_opts": {
+    "dim": 0.42,
+    "blur": 1,
+    "z0": 1.35,
+    "z1": 1.15,
+    "f0": [
+     0.55,
+     0.15
+    ],
+    "f1": [
+     0.45,
+     0.2
+    ]
+   },
+   "params": {
+    "badge": "कब से?",
+    "line": {
+     "at": 14.56,
+     "text": "अंग्रेज़ों के ज़माने का नियम"
+    },
+    "big": {
+     "at": 15.52,
+     "text": "1873",
+     "color": "yellow"
+    },
+    "card": {
+     "at": 18.88,
+     "icon": "check",
+     "title": "मणिपुर भी जुड़ा",
+     "text": "2019 में"
+    },
+    "source": "स्रोत: विकिपीडिया, बिज़नेस टुडे"
+   }
+  },
+  {
+   "t": 21.37,
+   "kind": "cards",
+   "bg": "img:longwa_longhouse_ridge_aerial_afternoon",
+   "bg_opts": {
+    "dim": 0.38,
+    "blur": 2,
+    "z0": 1.3,
+    "z1": 1.1,
+    "f0": [
+     0.7,
+     0.6
+    ],
+    "f1": [
+     0.4,
+     0.55
+    ]
+   },
+   "params": {
+    "tag": "अच्छी बात",
+    "tag_color": [
+     20,
+     140,
+     80
+    ],
+    "items": [
+     {
+      "at": 22.48,
+      "title": "अरुणाचल",
+      "sub": "परमिट अब ऑनलाइन बनता है",
+      "icon": "check",
+      "color": "ice"
+     },
+     {
+      "at": 25.44,
+      "title": "नागालैंड",
+      "sub": "टूरिस्ट परमिट: 30 दिन",
+      "icon": "pin",
+      "color": "yellow"
+     }
+    ],
+    "source": "स्रोत: अरुणाचल पुलिस, नागालैंड पुलिस"
+   }
+  },
+  {
+   "t": 28.34,
+   "kind": "split",
+   "bg": "img:lakshadweep_coral_island_red_boat_noon_aerial",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.0,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.5
+    ],
+    "f1": [
+     0.5,
+     0.45
+    ]
+   },
+   "params": {
+    "title": {
+     "at": 28.46,
+     "text": "लक्षद्वीप"
+    },
+    "line_at": 29.1,
+    "left": {
+     "name": "अब नहीं चाहिए",
+     "color": [
+      170,
+      40,
+      40
+     ]
+    },
+    "right": {
+     "name": "अब भी ज़रूरी",
+     "color": [
+      20,
+      120,
+      70
+     ]
+    },
+    "items": [
+     {
+      "at": 31.08,
+      "side": "r",
+      "text": "परमिट"
+     },
+     {
+      "at": 34.72,
+      "side": "l",
+      "text": "लोकल स्पॉन्सर"
+     },
+     {
+      "at": 36.32,
+      "side": "l",
+      "text": "पुलिस क्लियरेंस"
+     },
+     {
+      "at": 38.4,
+      "side": "both",
+      "text": "कम से कम 14 दिन पहले अर्ज़ी"
+     }
+    ],
+    "source": "स्रोत: आउटलुक ट्रैवलर (मई 2026), लेटेस्टली"
+   }
+  },
+  {
+   "t": 40.33,
+   "kind": "board",
+   "bg": "img:gurudongmar_lake_prayer_flags_dawn",
+   "bg_opts": {
+    "dim": 0.25,
+    "z0": 1.2,
+    "z1": 1.0,
+    "f0": [
+     0.55,
+     0.4
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "params": {
+    "tag": "सिक्किम",
+    "tag_color": "orange",
+    "boards": [
+     {
+      "at": 41.52,
+      "text": "नाथुला",
+      "y": 600,
+      "scale": 0.8
+     },
+     {
+      "at": 42.32,
+      "text": "गुरुडोंगमार",
+      "label": "झील",
+      "y": 1010,
+      "scale": 0.8
+     }
+    ],
+    "line": {
+     "at": 43.88,
+     "text": "अलग परमिट!",
+     "color": "yellow",
+     "y": 1290,
+     "size": 76
+    },
+    "source": ""
+   }
+  },
+  {
+   "t": 45.2,
+   "kind": "plan",
+   "bg": "img:lakshadweep_coral_island_red_boat_noon_aerial",
+   "bg_opts": {
+    "dim": 0.4,
+    "blur": 2,
+    "z0": 1.6,
+    "z1": 1.35,
+    "f0": [
+     0.5,
+     0.42
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "params": {
+    "badge": "घुमक्कड़ टिप",
+    "question": {
+     "at": 45.72,
+     "text": "बैग में कपड़े कम,"
+    },
+    "box": {
+     "at": 47.56,
+     "top": "और",
+     "big": "काग़ज़ ज़्यादा!",
+     "bottom": "परमिट साथ रखिए"
+    }
+   }
+  },
+  {
+   "t": 48.82,
+   "kind": "cta",
+   "bg": "img:gurudongmar_lake_prayer_flags_dawn",
+   "bg_opts": {
+    "dim": 0.4,
+    "blur": 2,
+    "z0": 1.35,
+    "z1": 1.1,
+    "f0": [
+     0.6,
+     0.35
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ]
+   },
+   "params": {
+    "line1": "आप कहाँ जाएँगे?",
+    "line2": {
+     "at": 50.68,
+     "text": "कमेंट में बताइए"
+    },
+    "follow_at": 51.92,
+    "share": {
+     "at": 52.84,
+     "top": "जो आधार कार्ड घर भूल आता है —",
+     "bottom": "उस दोस्त को भेजिए"
+    }
+   }
+  }
+ ]
+}
