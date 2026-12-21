@@ -18,6 +18,7 @@ PRE, TAIL = 0.4, 3.8
 EP = os.path.abspath(sys.argv[1])
 ep = json.load(open(f"{EP}/episode.json"))
 words = json.load(open(f"{EP}/words.json"))
+CRED = json.load(open(f"{EP}/credits.json")) if os.path.isfile(f"{EP}/credits.json") else {}   # real photos (tools/photos.py): show the credit instead of the AI label
 if isinstance(words, dict): words = words["words"]
 VO_LEN = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", f"{EP}/vo.mp3"]))
 TOTAL = round(PRE + VO_LEN + TAIL, 3)
@@ -89,7 +90,9 @@ def compose(bg, i, t):
     if s.get("snow"): L.snow(fr, t)
     KINDS[s["kind"]](fr, t - PRE, s.get("params", {}), s["t"])
     L.header(fr)
-    if ep.get("ai_note", True): put(fr, T("सांकेतिक दृश्य (एआई)", 24, "Medium", (220, 230, 240)), W - 40, 230, anchor="rm")
+    nm = s["bg"].split(":", 1)[1]
+    if nm in CRED: put(fr, T(CRED[nm][:58], 20, "SemiBold", (225, 232, 240)), W - 40, 230, anchor="rm")
+    elif ep.get("ai_note", True): put(fr, T("सांकेतिक दृश्य (एआई)", 24, "Medium", (220, 230, 240)), W - 40, 230, anchor="rm")
     L.captions(fr, t)
     if s["kind"] != "end": L.ticker(fr, t)
     a, b = WIN[i]

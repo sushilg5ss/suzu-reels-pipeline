@@ -11,3 +11,5 @@ youtube/*/parts/*.mp3
 youtube/*/long.mp4
 youtube/*/sheet_*.jpg
 youtube/*/thumb_*.jpg
+episodes/*/img/
+episodes/*/sheet_*.jpg

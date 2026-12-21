@@ -26,7 +26,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 - todo (April): Himachal 7 to 10 day plan for families (himachal pradesh tourist places 60,500)
 
 ## Story Shorts (Mon, Wed, Fri)
-- todo: Malana: the village where you may not touch anything, and its own language (malana village is our no. 2 search term; others' Malana Shorts got 3.5 to 4 million views). Page malana-village; Alexander story only as a legend; tell the rules with respect
+- DONE 2026-12-21 qywlx3fvpvA: Malana: the village where you may not touch anything, and its own language (malana village is our no. 2 search term; others' Malana Shorts got 3.5 to 4 million views). Page malana-village; Alexander story only as a legend; tell the rules with respect
 - todo: Rohtang: what the name means and why the pass was feared (our no. 1 search term)
 - todo: Kuldhara: the village that emptied (27,100, Dec 74,000), legend vs what historians say
 - todo: Hidimba temple: why a demoness is worshipped, the footprint shrine (165,000)
@@ -38,6 +38,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 - todo: Kalka to Shimla: Barog tunnel 33 and Baba Bhalku
 - todo: Haridwar: why the Kumbh comes back, the planets behind the dates
 - todo: Chanderkhani / Naggar castle: the stone carried by bees (legend)
+- todo: Tabo monastery, Spiti: founded in 996 CE, over 1,000 years old, called the 'Ajanta of the Himalayas' for its murals (spiti valley 368,000); check the year and the nickname in 2 sources
 
 Already told on this channel, do not repeat: Shrikhand Mahadev, Kanyakumari, Baijnath (Ravana), Panch Kedar, Bijli Mahadev,
 Kamrunag, Alha, Pushkar, Stambheshwar, Naina Devi, Tanot / Longewala, Nain Singh Rawat, Jaswant Singh Rawat, Baba Harbhajan
