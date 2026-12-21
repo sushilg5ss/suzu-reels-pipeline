@@ -1,0 +1,422 @@
+{
+ "date_label": "21 दिसंबर 2026",
+ "brand": [
+  "सुज़ू",
+  "ट्रैवल अपडेट"
+ ],
+ "ticker": [
+  "मनाली: 24 दिसंबर से मॉल रोड पर रोज़ डीजे नाइट",
+  "क्लब हाउस में न्यू ईयर क्वीन, कपल डांस, तंबोला",
+  "कुल्लू में 3 पुलिस रिज़र्व, 140 होमगार्ड तैनात",
+  "अनुमान: 24-25 दिसंबर हिमाचल में बारिश, बर्फ़"
+ ],
+ "no_captions_from": 70.32,
+ "impacts": [
+  0.08,
+  3.44,
+  29.08,
+  30.44,
+  46.72,
+  53.92,
+  60.12
+ ],
+ "cover": {
+  "bg": "img:manali_mall_road_dj_stage_night_snow",
+  "kicker": "24 दिसंबर से",
+  "title": [
+   "मनाली में",
+   "रोज़ डीजे!"
+  ],
+  "highlight": "न्यू ईयर का प्लान"
+ },
+ "end": {
+  "line": "न्यू ईयर मनाली में?"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:manali_mall_road_dj_stage_night_snow",
+   "bg_opts": {
+    "dim": 0.2,
+    "z0": 1.25,
+    "z1": 1.04,
+    "f0": [
+     0.5,
+     0.62
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "न्यू ईयर स्पेशल",
+    "line1": "मनाली में रोज़ रात",
+    "line2": "डीजे नाइट!",
+    "line2_at": 3.44,
+    "counter": {
+     "at": 0.08,
+     "value": 24,
+     "suffix": "",
+     "label": "दिसंबर से, मॉल रोड पर"
+    },
+    "pill": {
+     "at": 7.76,
+     "text": "ख़ास स्टेज भी लग रहे हैं!",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "t": 9.28,
+   "kind": "title",
+   "bg": "img:old_manali_night_red_umbrella_fairy_lights",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.15,
+    "z1": 1.15,
+    "f0": [
+     0.25,
+     0.5
+    ],
+    "f1": [
+     0.75,
+     0.5
+    ],
+    "blur": 2
+   },
+   "snow": false,
+   "params": {
+    "title": "मनाली",
+    "subtitle": "क्रिसमस + न्यू ईयर",
+    "date_line": "सुज़ू ट्रैवल अपडेट | पूरा प्लान"
+   }
+  },
+  {
+   "t": 15.73,
+   "kind": "cards",
+   "bg": "img:manali_clubhouse_lemon_spoon_race_golden",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.05,
+    "z1": 1.25,
+    "f0": [
+     0.5,
+     0.5
+    ],
+    "f1": [
+     0.35,
+     0.6
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "पहली बात: क्लब हाउस में प्रोग्राम",
+    "tag_color": "orange",
+    "corner": "पर्यटन निगम",
+    "items": [
+     {
+      "at": 20.8,
+      "title": "न्यू ईयर क्वीन",
+      "sub": "कपल डांस भी",
+      "icon": "sun",
+      "color": "gold"
+     },
+     {
+      "at": 22.68,
+      "title": "लेमन डांस",
+      "sub": "और तंबोला",
+      "icon": "check",
+      "color": "yellow"
+     },
+     {
+      "at": 24.48,
+      "title": "बच्चों के खेल",
+      "sub": "हर उम्र के लिए",
+      "icon": "flake",
+      "color": "ice"
+     }
+    ],
+    "source": "स्रोत: द ट्रिब्यून, 20 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 26.32,
+   "kind": "duo",
+   "bg": "img:manali_solang_road_police_barrier_noon_aerial",
+   "bg_opts": {
+    "dim": 0.42,
+    "z0": 1.3,
+    "z1": 1.08,
+    "f0": [
+     0.6,
+     0.75
+    ],
+    "f1": [
+     0.5,
+     0.45
+    ],
+    "blur": 3
+   },
+   "snow": false,
+   "params": {
+    "head": "दूसरी बात: सुरक्षा",
+    "head_icon": "warn",
+    "pill": {
+     "at": 32.93,
+     "text": "कुल्लू | मनाली | कसोल | जीभी"
+    },
+    "items": [
+     {
+      "at": 29.08,
+      "name": "पुलिस रिज़र्व",
+      "value": 3,
+      "suffix": "",
+      "label": "कुल्लू पुलिस"
+     },
+     {
+      "at": 30.44,
+      "name": "होमगार्ड",
+      "value": 140,
+      "suffix": "",
+      "label": "जवान तैनात"
+     }
+    ],
+    "source": "स्रोत: एएनआई / टीएनएम, 21 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 35.8,
+   "kind": "statement",
+   "bg": "img:kasol_parvati_river_cafe",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.1,
+    "z1": 1.1,
+    "f0": [
+     0.8,
+     0.5
+    ],
+    "f1": [
+     0.2,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "lines": [
+     {
+      "at": 35.8,
+      "text": "ट्रैफ़िक + पार्किंग",
+      "size": 90,
+      "y": 480
+     },
+     {
+      "at": 37.28,
+      "text": "प्लान तैयार",
+      "size": 110,
+      "color": "yellow",
+      "y": 620
+     },
+     {
+      "at": 38.32,
+      "text": "टीमें यहाँ भी",
+      "size": 52,
+      "pill": "red",
+      "y": 800
+     },
+     {
+      "at": 38.32,
+      "text": "सोलंग | नग्गर | मणिकर्ण",
+      "size": 68,
+      "color": "ice",
+      "y": 930
+     }
+    ]
+   }
+  },
+  {
+   "t": 41.97,
+   "kind": "big_number",
+   "bg": "img:manali_town_aerial_bluehour_snow_roofs",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.04,
+    "z1": 1.22,
+    "f0": [
+     0.5,
+     0.4
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "तीसरी बात: भीड़",
+    "tag_color": "red",
+    "at": 46.72,
+    "value": 80,
+    "suffix": "%",
+    "color": "yellow",
+    "label": "तक होटल भरे",
+    "sub": "होटल वालों के मुताबिक 70-80%",
+    "card": {
+     "at": 49.36,
+     "icon": "check",
+     "top": "बुकिंग शुरू",
+     "bottom": "क्रिसमस + न्यू ईयर",
+     "color": "green"
+    },
+    "source": "स्रोत: द नॉर्थ न्यूज़, 21 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 52.04,
+   "kind": "fact",
+   "bg": "img:solang_snowfall_yellow_chai_stall_morning",
+   "bg_opts": {
+    "dim": 0.38,
+    "z0": 1.2,
+    "z1": 1.05,
+    "f0": [
+     0.3,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.5
+    ]
+   },
+   "snow": true,
+   "params": {
+    "badge": "मौसम",
+    "line": {
+     "at": 53.04,
+     "text": "अनुमान"
+    },
+    "big": {
+     "at": 53.92,
+     "text": "24-25 दिसंबर",
+     "color": "ice"
+    },
+    "sub": {
+     "at": 56.36,
+     "text": "हिमाचल में कई जगह बारिश, बर्फ़"
+    },
+    "source": "मौसम विभाग के हवाले से, 20 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 58.89,
+   "kind": "plan",
+   "bg": "img:solang_sunny_fresh_snow_noon",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.06,
+    "z1": 1.24,
+    "f0": [
+     0.4,
+     0.6
+    ],
+    "f1": [
+     0.6,
+     0.4
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "सुज़ू का प्लान",
+    "question": {
+     "at": 59.44,
+     "text": "कब पहुँचें?"
+    },
+    "box": {
+     "at": 60.12,
+     "top": "दिसंबर",
+     "big": "23",
+     "bottom": "तक मनाली"
+    },
+    "chips": [
+     {
+      "at": 62.36,
+      "icon": "check",
+      "text": "होटल बुक"
+     },
+     {
+      "at": 64.12,
+      "icon": "warn",
+      "text": "सड़क देखें"
+     }
+    ]
+   }
+  },
+  {
+   "t": 67.12,
+   "kind": "promo",
+   "bg": "img:manali_market_evening",
+   "bg_opts": {
+    "dim": 0.42,
+    "z0": 1.2,
+    "z1": 1.2,
+    "f0": [
+     0.2,
+     0.6
+    ],
+    "f1": [
+     0.8,
+     0.4
+    ],
+    "blur": 3
+   },
+   "snow": false,
+   "params": {
+    "head": "मनाली का पूरा पैकेज",
+    "pill": {
+     "at": 67.72,
+     "text": "होटल | गाड़ी | घूमना"
+    },
+    "card": {
+     "at": 69.04,
+     "text": "हमें कॉल कीजिए"
+    }
+   }
+  },
+  {
+   "t": 70.32,
+   "kind": "cta",
+   "bg": "img:manali_mall_road_dj_stage_night_snow",
+   "bg_opts": {
+    "dim": 0.5,
+    "z0": 1.0,
+    "z1": 1.18,
+    "f0": [
+     0.5,
+     0.3
+    ],
+    "f1": [
+     0.5,
+     0.3
+    ],
+    "blur": 4
+   },
+   "snow": false,
+   "params": {
+    "line1": "फ़ॉलो कीजिए",
+    "line2": {
+     "at": 71.36,
+     "text": "और भेजिए"
+    },
+    "follow_at": 70.64,
+    "share": {
+     "at": 72.4,
+     "top": "जो दोस्त न्यू ईयर मनाली में —",
+     "bottom": "उसे अभी भेजिए"
+    }
+   }
+  }
+ ]
+}
