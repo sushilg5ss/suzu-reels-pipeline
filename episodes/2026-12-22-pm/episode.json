@@ -1,0 +1,426 @@
+{
+ "date_label": "22 दिसंबर 2026",
+ "brand": [
+  "सुज़ू",
+  "ट्रैवल अपडेट"
+ ],
+ "ticker": [
+  "अनुमान: 24 की देर रात से 28 दिसंबर तक बारिश-बर्फ़",
+  "25 दिसंबर: गुलाबा, सोलंग, सिस्सू में बर्फ़ का अनुमान",
+  "नारकंडा-कुफरी: क्रिसमस की रात बर्फ़ संभव",
+  "शिमला शहर: 26-27 दिसंबर को बर्फ़ की 50% संभावना",
+  "चंबा, लाहौल-स्पीति, कुल्लू, कांगड़ा में भारी बर्फ़ की चेतावनी"
+ ],
+ "no_captions_from": 64.32,
+ "impacts": [
+  4.8,
+  9.04,
+  17.23,
+  30.24,
+  38.96,
+  47.28,
+  55.33
+ ],
+ "cover": {
+  "bg": "img:gulaba_christmas_tree_red_jeep_chains_bluehour_lowangle",
+  "kicker": "ताज़ा अनुमान",
+  "title": [
+   "क्रिसमस पर",
+   "बर्फ़ कहाँ?"
+  ],
+  "highlight": "25 से 28 दिसंबर"
+ },
+ "end": {
+  "line": "क्रिसमस पर बर्फ़ देखनी है?"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:gulaba_christmas_tree_red_jeep_chains_bluehour_lowangle",
+   "bg_opts": {
+    "dim": 0.24,
+    "z0": 1.3,
+    "z1": 1.06,
+    "f0": [
+     0.35,
+     0.7
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "snow": true,
+   "params": {
+    "badge": "मौसम विभाग का ताज़ा अनुमान",
+    "line1": "क्रिसमस पर",
+    "line2": "बर्फ़!",
+    "line2_at": 0.8,
+    "counter": {
+     "at": 4.8,
+     "value": 24,
+     "suffix": "",
+     "label": "दिसंबर की देर रात से मौसम बदलेगा"
+    },
+    "pill": {
+     "at": 9.04,
+     "text": "28 दिसंबर तक चलेगा दौर",
+     "color": "blue"
+    }
+   }
+  },
+  {
+   "t": 10.82,
+   "kind": "title",
+   "bg": "img:kufri_red_saddle_yak_snowfall_dusk",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.05,
+    "z1": 1.22,
+    "f0": [
+     0.5,
+     0.4
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ]
+   },
+   "snow": true,
+   "params": {
+    "title": "कहाँ, कब बर्फ़?",
+    "subtitle": "क्रिसमस स्पेशल",
+    "date_line": "सुज़ू ट्रैवल अपडेट | 22 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 15.48,
+   "kind": "cards",
+   "bg": "img:sissu_snowfall_bluehour_homestays",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.18,
+    "z1": 1.18,
+    "f0": [
+     0.75,
+     0.5
+    ],
+    "f1": [
+     0.25,
+     0.5
+    ],
+    "blur": 2
+   },
+   "snow": true,
+   "params": {
+    "tag": "पहली बात: मनाली",
+    "tag_color": "ice",
+    "corner": "25 दिसंबर",
+    "items": [
+     {
+      "at": 18.27,
+      "title": "गुलाबा",
+      "sub": "बर्फ़ का अनुमान",
+      "icon": "snow",
+      "color": "ice"
+     },
+     {
+      "at": 18.92,
+      "title": "सोलंग वैली",
+      "sub": "बर्फ़ का अनुमान",
+      "icon": "flake",
+      "color": "yellow"
+     },
+     {
+      "at": 19.88,
+      "title": "सिस्सू",
+      "sub": "बर्फ़ का अनुमान",
+      "icon": "snow",
+      "color": "orange"
+     }
+    ],
+    "source": "स्रोत: मौसम विभाग हिमाचल (एएनआई), 22 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 21.73,
+   "kind": "map_alert",
+   "bg": "img:dhauladhar_snow_clouds_golden_prayerflags",
+   "bg_opts": {
+    "dim": 0.5,
+    "blur": 5,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "भारी बारिश-बर्फ़ की चेतावनी",
+    "date_pill": "25 दिसंबर",
+    "items": [
+     {
+      "at": 21.73,
+      "district": "chamba",
+      "level": "orange"
+     },
+     {
+      "at": 22.29,
+      "district": "lahaul-spiti",
+      "level": "orange"
+     },
+     {
+      "at": 23.16,
+      "district": "kullu",
+      "level": "orange"
+     },
+     {
+      "at": 23.79,
+      "district": "kangra",
+      "level": "orange"
+     }
+    ],
+    "legend": {
+     "orange": "भारी बारिश और बर्फ़ (अनुमान)"
+    },
+    "source": "स्रोत: मौसम विभाग (एएनआई 22 दिसंबर, पीटीआई 21 दिसंबर)"
+   }
+  },
+  {
+   "t": 27.12,
+   "kind": "fact",
+   "bg": "img:narkanda_orchards_first_snow_golden_aerial",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.06,
+    "z1": 1.3,
+    "f0": [
+     0.45,
+     0.55
+    ],
+    "f1": [
+     0.4,
+     0.4
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "दूसरी बात: शिमला ज़िला",
+    "line": {
+     "at": 28.8,
+     "text": "नारकंडा + कुफरी"
+    },
+    "big": {
+     "at": 30.24,
+     "text": "क्रिसमस की रात",
+     "color": "ice"
+    },
+    "sub": {
+     "at": 31.88,
+     "text": "शाम या रात को बर्फ़ गिर सकती है"
+    },
+    "source": "स्रोत: मौसम विभाग हिमाचल (एएनआई), 22 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 33.12,
+   "kind": "big_number",
+   "bg": "img:shimla_mall_road_lamp_icicles_chai_noon_closeup",
+   "bg_opts": {
+    "dim": 0.48,
+    "z0": 1.25,
+    "z1": 1.05,
+    "f0": [
+     0.7,
+     0.35
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ],
+    "blur": 2
+   },
+   "snow": false,
+   "params": {
+    "tag": "शिमला शहर",
+    "tag_color": "red",
+    "at": 38.96,
+    "value": 50,
+    "suffix": "%",
+    "color": "yellow",
+    "label": "बर्फ़ की संभावना",
+    "sub": "25 को बारिश ज़्यादा संभव",
+    "card": {
+     "at": 36.36,
+     "icon": "snow",
+     "top": "26 और 27 दिसंबर",
+     "bottom": "बर्फ़ के ज़्यादा आसार",
+     "color": "ice"
+    },
+    "source": "स्रोत: मौसम विभाग हिमाचल (एएनआई), 22 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 40.69,
+   "kind": "bars",
+   "bg": "img:kalpa_golden_snow_aerial",
+   "bg_opts": {
+    "dim": 0.42,
+    "blur": 3,
+    "z0": 1.2,
+    "z1": 1.2,
+    "f0": [
+     0.25,
+     0.6
+    ],
+    "f1": [
+     0.75,
+     0.4
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "तीसरी बात: ठंड",
+    "tag_color": "orange",
+    "panel_title": "25 से दिन का पारा इतना गिरेगा",
+    "max": 8,
+    "items": [
+     {
+      "at": 44.32,
+      "label": "चंबा, लाहौल, कुल्लू, किन्नौर",
+      "value": 8,
+      "text": "6-8 डिग्री"
+     },
+     {
+      "at": 47.28,
+      "label": "कांगड़ा, शिमला, मंडी, सिरमौर",
+      "value": 6,
+      "text": "4-6 डिग्री"
+     },
+     {
+      "at": 48.4,
+      "label": "मैदानी इलाके",
+      "value": 4,
+      "text": "करीब 4 डिग्री"
+     }
+    ],
+    "footnote": {
+     "at": 49.68,
+     "text": "26-27: किन्नौर में भी भारी बर्फ़"
+    },
+    "source": "स्रोत: मौसम विभाग हिमाचल (एएनआई), 22 दिसंबर 2026 | अनुमान"
+   }
+  },
+  {
+   "t": 54.18,
+   "kind": "list",
+   "bg": "img:black_ice_sunrise_red_suv_chains",
+   "bg_opts": {
+    "dim": 0.42,
+    "blur": 2,
+    "z0": 1.05,
+    "z1": 1.25,
+    "f0": [
+     0.5,
+     0.7
+    ],
+    "f1": [
+     0.5,
+     0.45
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "सुज़ू का प्लान",
+    "items": [
+     {
+      "at": 55.33,
+      "text": "24 दिसंबर तक पहुँच जाइए",
+      "icon": "check"
+     },
+     {
+      "at": 57.12,
+      "text": "गाड़ी में चेन रखिए",
+      "icon": "snow"
+     },
+     {
+      "at": 58.6,
+      "text": "वही रास्ता, जो पुलिस खुला बताए",
+      "icon": "warn"
+     }
+    ]
+   }
+  },
+  {
+   "t": 61.04,
+   "kind": "promo",
+   "bg": "img:solang_orange_4x4_chains_queue_noon",
+   "bg_opts": {
+    "dim": 0.42,
+    "blur": 3,
+    "z0": 1.22,
+    "z1": 1.22,
+    "f0": [
+     0.8,
+     0.5
+    ],
+    "f1": [
+     0.2,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "head": "बर्फ़ वाला पूरा पैकेज",
+    "pill": {
+     "at": 61.72,
+     "text": "होटल | गाड़ी | घूमना"
+    },
+    "card": {
+     "at": 63.08,
+     "text": "हमें कॉल कीजिए"
+    }
+   }
+  },
+  {
+   "t": 64.32,
+   "kind": "cta",
+   "bg": "img:gulaba_christmas_tree_red_jeep_chains_bluehour_lowangle",
+   "bg_opts": {
+    "dim": 0.48,
+    "blur": 3,
+    "z0": 1.35,
+    "z1": 1.15,
+    "f0": [
+     0.7,
+     0.35
+    ],
+    "f1": [
+     0.6,
+     0.45
+    ]
+   },
+   "snow": true,
+   "params": {
+    "line1": "फ़ॉलो कीजिए",
+    "follow_at": 64.32,
+    "line2": {
+     "at": 65.28,
+     "text": "और भेजिए"
+    },
+    "share": {
+     "at": 66.32,
+     "top": "जो दोस्त बर्फ़ देखना चाहता है —",
+     "bottom": "उसे अभी भेजिए"
+    }
+   }
+  }
+ ]
+}
