@@ -4,7 +4,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 
 ## Long guides (Tue, Thu, Sat)
 - DONE 2026-12-19 i4mwIzi62pA: Manali in January
-- todo: Shimla + Kufri in January (kufri 135,000, Jan 246,000; shimla snowfall Jan 90,500), page shimla-in-january, kufri-tourist-places, shimla-trip-cost
+- DONE 2026-12-22 6lkdVCpEAP0: Shimla + Kufri in January
 - todo: Kashmir in January: Gulmarg, Srinagar, train from Jammu, cost (gulmarg snowfall), page kashmir-in-january, kashmir-trip-cost, gulmarg
 - todo: Auli in January: snow, skiing, chairlift, Joshimath, cost (auli 165,000, Dec 368,000; a 15 min Hindi guide got 1.08 lakh views in 16 days), page auli-in-december. Ropeway shut since Jan 2023 and visitors' cars may be stopped at Joshimath: check both again
 - todo: Sissu + Atal Tunnel day trip from Manali (atal tunnel 110,000, sissu 110,000), page sissu, atal-tunnel
@@ -15,6 +15,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 - todo: Haridwar Ardh Kumbh 2027: dates, snan, how to go, where to stay (ardh kumbh 2027 rising: 18,100 in Nov), official dates only
 - todo: Winter Spiti: is it possible, route via Kinnaur, cost, risk (spiti valley 368,000), page spiti-in-winter, spiti-valley-trip-cost
 - todo: Manali complete guide, all seasons, 25 places (manali tourist places), page manali-ghumne-ki-jagah
+- todo: Narkanda + Hatu Peak in winter: beginners' ski slope, Hatu road (often shut after heavy snow), Tani Jubber lake, day trip vs stay, cost (Narkanda 2,708 m, about 60 km from Shimla, Hatu 8 km: Wikipedia; Shimla guide 22 Dec mentions it as the deeper snow option), page hatu-peak-narkanda, narkanda-ka-mausam
 - todo: Jibhi, Shoja, Jalori Pass (jibhi 33,100), page jibhi-in-winter
 - todo: Dharamshala, McLeod Ganj, Triund (18,100, May 40,500), page dharamshala-tourist-places
 - todo: Dalhousie, Khajjiar, Chamba, page dalhousie
