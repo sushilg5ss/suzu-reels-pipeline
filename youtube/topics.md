@@ -35,7 +35,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 - todo: Himachal's sulphur village and hot water springs (a search term that already brings us views; find the exact place first)
 - todo: Atal Tunnel: how it was cut under a river of water (110,000)
 - todo: Roopkund: the lake of skeletons and what DNA showed (27,100)
-- todo: Key Monastery or Giu mummy, Spiti (368,000)
+- todo: Key Monastery (Giu mummy DONE 23 Dec 2026 as a Spiti reel), Spiti (368,000)
 - todo: Bhangarh: the board that forbids night entry (135,000)
 - todo: Kalka to Shimla: Barog tunnel 33 and Baba Bhalku
 - todo: Haridwar: why the Kumbh comes back, the planets behind the dates
