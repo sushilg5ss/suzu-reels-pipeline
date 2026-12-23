@@ -1,0 +1,1666 @@
+{
+  "words": [
+    {
+      "text": "[excited]",
+      "type": "word",
+      "start": 0,
+      "end": 0.114
+    },
+    {
+      "text": "इस",
+      "type": "word",
+      "start": 0.137,
+      "end": 0.24
+    },
+    {
+      "text": "पहाड़ी",
+      "type": "word",
+      "start": 0.32,
+      "end": 0.64
+    },
+    {
+      "text": "दर्रे",
+      "type": "word",
+      "start": 0.72,
+      "end": 0.96
+    },
+    {
+      "text": "के",
+      "type": "word",
+      "start": 1,
+      "end": 1.12
+    },
+    {
+      "text": "नाम",
+      "type": "word",
+      "start": 1.2,
+      "end": 1.36
+    },
+    {
+      "text": "का",
+      "type": "word",
+      "start": 1.44,
+      "end": 1.52
+    },
+    {
+      "text": "मतलब",
+      "type": "word",
+      "start": 1.6,
+      "end": 1.84
+    },
+    {
+      "text": "है...",
+      "type": "word",
+      "start": 1.92,
+      "end": 2.48
+    },
+    {
+      "text": "\"लाशों",
+      "type": "word",
+      "start": 2.533,
+      "end": 2.92
+    },
+    {
+      "text": "का",
+      "type": "word",
+      "start": 2.96,
+      "end": 3.12
+    },
+    {
+      "text": "ढेर\"!",
+      "type": "word",
+      "start": 3.2,
+      "end": 4.08
+    },
+    {
+      "text": "फिर",
+      "type": "word",
+      "start": 4.12,
+      "end": 4.24
+    },
+    {
+      "text": "भी",
+      "type": "word",
+      "start": 4.28,
+      "end": 4.4
+    },
+    {
+      "text": "गर्मियों",
+      "type": "word",
+      "start": 4.44,
+      "end": 4.8
+    },
+    {
+      "text": "में,",
+      "type": "word",
+      "start": 4.84,
+      "end": 5.2
+    },
+    {
+      "text": "यहाँ",
+      "type": "word",
+      "start": 5.24,
+      "end": 5.52
+    },
+    {
+      "text": "सैलानियों",
+      "type": "word",
+      "start": 5.56,
+      "end": 6.04
+    },
+    {
+      "text": "की",
+      "type": "word",
+      "start": 6.08,
+      "end": 6.24
+    },
+    {
+      "text": "भीड़",
+      "type": "word",
+      "start": 6.28,
+      "end": 6.533
+    },
+    {
+      "text": "लगती",
+      "type": "word",
+      "start": 6.56,
+      "end": 6.84
+    },
+    {
+      "text": "है।",
+      "type": "word",
+      "start": 6.88,
+      "end": 7.52
+    },
+    {
+      "text": "[curious]",
+      "type": "word",
+      "start": 7.533,
+      "end": 7.573
+    },
+    {
+      "text": "ये",
+      "type": "word",
+      "start": 7.587,
+      "end": 7.68
+    },
+    {
+      "text": "है",
+      "type": "word",
+      "start": 7.76,
+      "end": 7.92
+    },
+    {
+      "text": "रोहतांग",
+      "type": "word",
+      "start": 8.08,
+      "end": 8.52
+    },
+    {
+      "text": "दर्रा।",
+      "type": "word",
+      "start": 8.56,
+      "end": 9.28
+    },
+    {
+      "text": "मनाली",
+      "type": "word",
+      "start": 9.32,
+      "end": 9.64
+    },
+    {
+      "text": "से",
+      "type": "word",
+      "start": 9.68,
+      "end": 9.84
+    },
+    {
+      "text": "करीब",
+      "type": "word",
+      "start": 9.88,
+      "end": 10.24
+    },
+    {
+      "text": "51",
+      "type": "word",
+      "start": 10.32,
+      "end": 10.72
+    },
+    {
+      "text": "किलोमीटर",
+      "type": "word",
+      "start": 10.8,
+      "end": 11.28
+    },
+    {
+      "text": "ऊपर,",
+      "type": "word",
+      "start": 11.36,
+      "end": 12
+    },
+    {
+      "text": "3,978",
+      "type": "word",
+      "start": 12.08,
+      "end": 12.68
+    },
+    {
+      "text": "मीटर",
+      "type": "word",
+      "start": 12.8,
+      "end": 13.92
+    },
+    {
+      "text": "की",
+      "type": "word",
+      "start": 14,
+      "end": 14.08
+    },
+    {
+      "text": "ऊँचाई",
+      "type": "word",
+      "start": 14.16,
+      "end": 14.4
+    },
+    {
+      "text": "पर।",
+      "type": "word",
+      "start": 14.56,
+      "end": 15.12
+    },
+    {
+      "text": "पीर",
+      "type": "word",
+      "start": 15.2,
+      "end": 15.36
+    },
+    {
+      "text": "पंजाल",
+      "type": "word",
+      "start": 15.44,
+      "end": 15.76
+    },
+    {
+      "text": "के",
+      "type": "word",
+      "start": 15.84,
+      "end": 16
+    },
+    {
+      "text": "पहाड़ों",
+      "type": "word",
+      "start": 16.04,
+      "end": 16.32
+    },
+    {
+      "text": "के",
+      "type": "word",
+      "start": 16.4,
+      "end": 16.56
+    },
+    {
+      "text": "बीच",
+      "type": "word",
+      "start": 16.6,
+      "end": 16.8
+    },
+    {
+      "text": "से",
+      "type": "word",
+      "start": 16.84,
+      "end": 16.92
+    },
+    {
+      "text": "ये",
+      "type": "word",
+      "start": 16.96,
+      "end": 17.04
+    },
+    {
+      "text": "रास्ता,",
+      "type": "word",
+      "start": 17.12,
+      "end": 17.84
+    },
+    {
+      "text": "कुल्लू",
+      "type": "word",
+      "start": 17.88,
+      "end": 18.16
+    },
+    {
+      "text": "घाटी",
+      "type": "word",
+      "start": 18.24,
+      "end": 18.48
+    },
+    {
+      "text": "को",
+      "type": "word",
+      "start": 18.56,
+      "end": 18.8
+    },
+    {
+      "text": "लाहौल",
+      "type": "word",
+      "start": 18.84,
+      "end": 19.16
+    },
+    {
+      "text": "से",
+      "type": "word",
+      "start": 19.2,
+      "end": 19.36
+    },
+    {
+      "text": "जोड़ता",
+      "type": "word",
+      "start": 19.4,
+      "end": 19.72
+    },
+    {
+      "text": "है।",
+      "type": "word",
+      "start": 19.76,
+      "end": 20.24
+    },
+    {
+      "text": "[curious]",
+      "type": "word",
+      "start": 20.267,
+      "end": 20.347
+    },
+    {
+      "text": "पर",
+      "type": "word",
+      "start": 20.373,
+      "end": 20.72
+    },
+    {
+      "text": "इतना",
+      "type": "word",
+      "start": 20.8,
+      "end": 21.12
+    },
+    {
+      "text": "डरावना",
+      "type": "word",
+      "start": 21.2,
+      "end": 21.68
+    },
+    {
+      "text": "नाम...",
+      "type": "word",
+      "start": 21.72,
+      "end": 22.24
+    },
+    {
+      "text": "क्यों?",
+      "type": "word",
+      "start": 22.26,
+      "end": 22.88
+    },
+    {
+      "text": "[serious]",
+      "type": "word",
+      "start": 22.907,
+      "end": 22.987
+    },
+    {
+      "text": "सदियों",
+      "type": "word",
+      "start": 23.013,
+      "end": 23.307
+    },
+    {
+      "text": "तक",
+      "type": "word",
+      "start": 23.36,
+      "end": 23.6
+    },
+    {
+      "text": "ये",
+      "type": "word",
+      "start": 23.64,
+      "end": 23.76
+    },
+    {
+      "text": "एक",
+      "type": "word",
+      "start": 23.8,
+      "end": 24
+    },
+    {
+      "text": "पुराना",
+      "type": "word",
+      "start": 24.027,
+      "end": 24.4
+    },
+    {
+      "text": "व्यापार",
+      "type": "word",
+      "start": 24.44,
+      "end": 24.8
+    },
+    {
+      "text": "का",
+      "type": "word",
+      "start": 24.88,
+      "end": 24.96
+    },
+    {
+      "text": "रास्ता",
+      "type": "word",
+      "start": 25,
+      "end": 25.32
+    },
+    {
+      "text": "था।",
+      "type": "word",
+      "start": 25.36,
+      "end": 25.92
+    },
+    {
+      "text": "लद्दाख",
+      "type": "word",
+      "start": 26.04,
+      "end": 26.48
+    },
+    {
+      "text": "और",
+      "type": "word",
+      "start": 26.56,
+      "end": 26.64
+    },
+    {
+      "text": "तिब्बत",
+      "type": "word",
+      "start": 26.72,
+      "end": 27.04
+    },
+    {
+      "text": "के",
+      "type": "word",
+      "start": 27.08,
+      "end": 27.16
+    },
+    {
+      "text": "व्यापारी,",
+      "type": "word",
+      "start": 27.2,
+      "end": 28
+    },
+    {
+      "text": "खच्चरों",
+      "type": "word",
+      "start": 28.08,
+      "end": 28.48
+    },
+    {
+      "text": "पर",
+      "type": "word",
+      "start": 28.52,
+      "end": 28.72
+    },
+    {
+      "text": "नमक",
+      "type": "word",
+      "start": 28.76,
+      "end": 29.04
+    },
+    {
+      "text": "और",
+      "type": "word",
+      "start": 29.12,
+      "end": 29.2
+    },
+    {
+      "text": "सुहागा",
+      "type": "word",
+      "start": 29.28,
+      "end": 29.68
+    },
+    {
+      "text": "लादकर,",
+      "type": "word",
+      "start": 29.76,
+      "end": 30.4
+    },
+    {
+      "text": "यहीं",
+      "type": "word",
+      "start": 30.48,
+      "end": 30.72
+    },
+    {
+      "text": "से",
+      "type": "word",
+      "start": 30.8,
+      "end": 30.88
+    },
+    {
+      "text": "गुज़रते",
+      "type": "word",
+      "start": 30.907,
+      "end": 31.28
+    },
+    {
+      "text": "थे।",
+      "type": "word",
+      "start": 31.36,
+      "end": 31.84
+    },
+    {
+      "text": "और",
+      "type": "word",
+      "start": 31.92,
+      "end": 32
+    },
+    {
+      "text": "यहाँ",
+      "type": "word",
+      "start": 32.04,
+      "end": 32.28
+    },
+    {
+      "text": "का",
+      "type": "word",
+      "start": 32.32,
+      "end": 32.44
+    },
+    {
+      "text": "मौसम",
+      "type": "word",
+      "start": 32.48,
+      "end": 32.8
+    },
+    {
+      "text": "पल",
+      "type": "word",
+      "start": 33.04,
+      "end": 33.2
+    },
+    {
+      "text": "में",
+      "type": "word",
+      "start": 33.28,
+      "end": 33.4
+    },
+    {
+      "text": "बदल",
+      "type": "word",
+      "start": 33.44,
+      "end": 33.6
+    },
+    {
+      "text": "जाता",
+      "type": "word",
+      "start": 33.68,
+      "end": 33.973
+    },
+    {
+      "text": "है।",
+      "type": "word",
+      "start": 34.027,
+      "end": 34.4
+    },
+    {
+      "text": "अभी",
+      "type": "word",
+      "start": 34.44,
+      "end": 34.64
+    },
+    {
+      "text": "धूप,",
+      "type": "word",
+      "start": 34.72,
+      "end": 35.28
+    },
+    {
+      "text": "और",
+      "type": "word",
+      "start": 35.32,
+      "end": 35.4
+    },
+    {
+      "text": "अचानक",
+      "type": "word",
+      "start": 35.44,
+      "end": 35.92
+    },
+    {
+      "text": "बर्फ़",
+      "type": "word",
+      "start": 36,
+      "end": 36.213
+    },
+    {
+      "text": "का",
+      "type": "word",
+      "start": 36.24,
+      "end": 36.32
+    },
+    {
+      "text": "तूफ़ान।",
+      "type": "word",
+      "start": 36.4,
+      "end": 37.28
+    },
+    {
+      "text": "दोपहर",
+      "type": "word",
+      "start": 37.32,
+      "end": 37.68
+    },
+    {
+      "text": "होते",
+      "type": "word",
+      "start": 37.72,
+      "end": 37.96
+    },
+    {
+      "text": "ही",
+      "type": "word",
+      "start": 38,
+      "end": 38.24
+    },
+    {
+      "text": "तेज़",
+      "type": "word",
+      "start": 38.28,
+      "end": 38.533
+    },
+    {
+      "text": "हवा,",
+      "type": "word",
+      "start": 38.56,
+      "end": 39.04
+    },
+    {
+      "text": "और",
+      "type": "word",
+      "start": 39.12,
+      "end": 39.2
+    },
+    {
+      "text": "धुंध",
+      "type": "word",
+      "start": 39.28,
+      "end": 39.52
+    },
+    {
+      "text": "में",
+      "type": "word",
+      "start": 39.56,
+      "end": 39.76
+    },
+    {
+      "text": "सामने",
+      "type": "word",
+      "start": 39.8,
+      "end": 40.24
+    },
+    {
+      "text": "कुछ",
+      "type": "word",
+      "start": 40.28,
+      "end": 40.48
+    },
+    {
+      "text": "नहीं",
+      "type": "word",
+      "start": 40.52,
+      "end": 40.68
+    },
+    {
+      "text": "दिखता।",
+      "type": "word",
+      "start": 40.72,
+      "end": 41.44
+    },
+    {
+      "text": "लाहौल-स्पीति",
+      "type": "word",
+      "start": 41.48,
+      "end": 42.12
+    },
+    {
+      "text": "ज़िले",
+      "type": "word",
+      "start": 42.16,
+      "end": 42.4
+    },
+    {
+      "text": "की",
+      "type": "word",
+      "start": 42.44,
+      "end": 42.56
+    },
+    {
+      "text": "सरकारी",
+      "type": "word",
+      "start": 42.64,
+      "end": 43.04
+    },
+    {
+      "text": "साइट",
+      "type": "word",
+      "start": 43.12,
+      "end": 43.36
+    },
+    {
+      "text": "भी",
+      "type": "word",
+      "start": 43.4,
+      "end": 43.52
+    },
+    {
+      "text": "लिखती",
+      "type": "word",
+      "start": 43.547,
+      "end": 43.84
+    },
+    {
+      "text": "है,",
+      "type": "word",
+      "start": 43.92,
+      "end": 44.4
+    },
+    {
+      "text": "ये",
+      "type": "word",
+      "start": 44.44,
+      "end": 44.56
+    },
+    {
+      "text": "दर्रा",
+      "type": "word",
+      "start": 44.64,
+      "end": 45.04
+    },
+    {
+      "text": "अपने",
+      "type": "word",
+      "start": 45.093,
+      "end": 45.36
+    },
+    {
+      "text": "डरावने",
+      "type": "word",
+      "start": 45.44,
+      "end": 45.92
+    },
+    {
+      "text": "नाम",
+      "type": "word",
+      "start": 46,
+      "end": 46.16
+    },
+    {
+      "text": "पर",
+      "type": "word",
+      "start": 46.24,
+      "end": 46.48
+    },
+    {
+      "text": "खरा",
+      "type": "word",
+      "start": 46.52,
+      "end": 46.72
+    },
+    {
+      "text": "उतरता",
+      "type": "word",
+      "start": 46.76,
+      "end": 47.16
+    },
+    {
+      "text": "है।",
+      "type": "word",
+      "start": 47.2,
+      "end": 47.76
+    },
+    {
+      "text": "हर",
+      "type": "word",
+      "start": 47.8,
+      "end": 47.92
+    },
+    {
+      "text": "साल",
+      "type": "word",
+      "start": 48.08,
+      "end": 48.32
+    },
+    {
+      "text": "यहाँ",
+      "type": "word",
+      "start": 48.36,
+      "end": 48.64
+    },
+    {
+      "text": "जान-माल",
+      "type": "word",
+      "start": 48.72,
+      "end": 49.16
+    },
+    {
+      "text": "का",
+      "type": "word",
+      "start": 49.2,
+      "end": 49.28
+    },
+    {
+      "text": "नुकसान",
+      "type": "word",
+      "start": 49.36,
+      "end": 49.72
+    },
+    {
+      "text": "होता",
+      "type": "word",
+      "start": 49.76,
+      "end": 50.04
+    },
+    {
+      "text": "है।",
+      "type": "word",
+      "start": 50.08,
+      "end": 50.56
+    },
+    {
+      "text": "[mysterious]",
+      "type": "word",
+      "start": 50.576,
+      "end": 50.624
+    },
+    {
+      "text": "लाहौल",
+      "type": "word",
+      "start": 50.64,
+      "end": 51.04
+    },
+    {
+      "text": "में",
+      "type": "word",
+      "start": 51.12,
+      "end": 51.36
+    },
+    {
+      "text": "एक",
+      "type": "word",
+      "start": 51.4,
+      "end": 51.6
+    },
+    {
+      "text": "मान्यता",
+      "type": "word",
+      "start": 51.68,
+      "end": 52.08
+    },
+    {
+      "text": "है।",
+      "type": "word",
+      "start": 52.16,
+      "end": 52.72
+    },
+    {
+      "text": "लोगों",
+      "type": "word",
+      "start": 52.8,
+      "end": 53.04
+    },
+    {
+      "text": "ने",
+      "type": "word",
+      "start": 53.08,
+      "end": 53.2
+    },
+    {
+      "text": "भगवान",
+      "type": "word",
+      "start": 53.24,
+      "end": 53.6
+    },
+    {
+      "text": "शिव",
+      "type": "word",
+      "start": 53.76,
+      "end": 53.92
+    },
+    {
+      "text": "से",
+      "type": "word",
+      "start": 54,
+      "end": 54.08
+    },
+    {
+      "text": "रास्ता",
+      "type": "word",
+      "start": 54.12,
+      "end": 54.44
+    },
+    {
+      "text": "माँगा,",
+      "type": "word",
+      "start": 54.48,
+      "end": 55.12
+    },
+    {
+      "text": "तो",
+      "type": "word",
+      "start": 55.173,
+      "end": 55.28
+    },
+    {
+      "text": "शिव",
+      "type": "word",
+      "start": 55.36,
+      "end": 55.52
+    },
+    {
+      "text": "ने",
+      "type": "word",
+      "start": 55.6,
+      "end": 55.84
+    },
+    {
+      "text": "पहाड़",
+      "type": "word",
+      "start": 55.88,
+      "end": 56.213
+    },
+    {
+      "text": "पर",
+      "type": "word",
+      "start": 56.24,
+      "end": 56.48
+    },
+    {
+      "text": "कोड़ा",
+      "type": "word",
+      "start": 56.52,
+      "end": 56.8
+    },
+    {
+      "text": "मारा,",
+      "type": "word",
+      "start": 56.88,
+      "end": 57.36
+    },
+    {
+      "text": "और",
+      "type": "word",
+      "start": 57.44,
+      "end": 57.547
+    },
+    {
+      "text": "दर्रा",
+      "type": "word",
+      "start": 57.6,
+      "end": 57.88
+    },
+    {
+      "text": "बन",
+      "type": "word",
+      "start": 57.92,
+      "end": 58.04
+    },
+    {
+      "text": "गया।",
+      "type": "word",
+      "start": 58.08,
+      "end": 58.72
+    },
+    {
+      "text": "कहते",
+      "type": "word",
+      "start": 58.76,
+      "end": 59.08
+    },
+    {
+      "text": "हैं,",
+      "type": "word",
+      "start": 59.12,
+      "end": 59.36
+    },
+    {
+      "text": "इसीलिए",
+      "type": "word",
+      "start": 59.44,
+      "end": 60.08
+    },
+    {
+      "text": "आज",
+      "type": "word",
+      "start": 60.16,
+      "end": 60.4
+    },
+    {
+      "text": "भी",
+      "type": "word",
+      "start": 60.48,
+      "end": 60.56
+    },
+    {
+      "text": "यहाँ",
+      "type": "word",
+      "start": 60.6,
+      "end": 60.88
+    },
+    {
+      "text": "तूफ़ानी",
+      "type": "word",
+      "start": 60.96,
+      "end": 61.36
+    },
+    {
+      "text": "हवाएँ",
+      "type": "word",
+      "start": 61.44,
+      "end": 61.68
+    },
+    {
+      "text": "चलती",
+      "type": "word",
+      "start": 61.76,
+      "end": 62.04
+    },
+    {
+      "text": "हैं।",
+      "type": "word",
+      "start": 62.08,
+      "end": 62.48
+    },
+    {
+      "text": "[excited]",
+      "type": "word",
+      "start": 62.493,
+      "end": 62.547
+    },
+    {
+      "text": "और",
+      "type": "word",
+      "start": 62.56,
+      "end": 62.68
+    },
+    {
+      "text": "सुनिए!",
+      "type": "word",
+      "start": 62.72,
+      "end": 63.44
+    },
+    {
+      "text": "इसी",
+      "type": "word",
+      "start": 63.52,
+      "end": 63.68
+    },
+    {
+      "text": "दर्रे",
+      "type": "word",
+      "start": 63.76,
+      "end": 64.04
+    },
+    {
+      "text": "के",
+      "type": "word",
+      "start": 64.08,
+      "end": 64.24
+    },
+    {
+      "text": "दक्षिण",
+      "type": "word",
+      "start": 64.28,
+      "end": 64.6
+    },
+    {
+      "text": "में,",
+      "type": "word",
+      "start": 64.64,
+      "end": 65.12
+    },
+    {
+      "text": "ब्यास",
+      "type": "word",
+      "start": 65.2,
+      "end": 65.52
+    },
+    {
+      "text": "नदी",
+      "type": "word",
+      "start": 65.6,
+      "end": 65.92
+    },
+    {
+      "text": "ज़मीन",
+      "type": "word",
+      "start": 65.96,
+      "end": 66.24
+    },
+    {
+      "text": "से",
+      "type": "word",
+      "start": 66.32,
+      "end": 66.4
+    },
+    {
+      "text": "फूटती",
+      "type": "word",
+      "start": 66.48,
+      "end": 66.84
+    },
+    {
+      "text": "है।",
+      "type": "word",
+      "start": 66.88,
+      "end": 67.44
+    },
+    {
+      "text": "शुरू",
+      "type": "word",
+      "start": 67.48,
+      "end": 67.68
+    },
+    {
+      "text": "में",
+      "type": "word",
+      "start": 67.76,
+      "end": 67.92
+    },
+    {
+      "text": "बस",
+      "type": "word",
+      "start": 67.96,
+      "end": 68.08
+    },
+    {
+      "text": "एक",
+      "type": "word",
+      "start": 68.12,
+      "end": 68.32
+    },
+    {
+      "text": "पतली",
+      "type": "word",
+      "start": 68.36,
+      "end": 68.64
+    },
+    {
+      "text": "सी",
+      "type": "word",
+      "start": 68.68,
+      "end": 68.8
+    },
+    {
+      "text": "धार,",
+      "type": "word",
+      "start": 68.88,
+      "end": 69.36
+    },
+    {
+      "text": "जो",
+      "type": "word",
+      "start": 69.4,
+      "end": 69.6
+    },
+    {
+      "text": "आगे",
+      "type": "word",
+      "start": 69.68,
+      "end": 70.08
+    },
+    {
+      "text": "बड़ी",
+      "type": "word",
+      "start": 70.12,
+      "end": 70.32
+    },
+    {
+      "text": "नदी",
+      "type": "word",
+      "start": 70.4,
+      "end": 70.56
+    },
+    {
+      "text": "बन",
+      "type": "word",
+      "start": 70.64,
+      "end": 70.72
+    },
+    {
+      "text": "जाती",
+      "type": "word",
+      "start": 70.8,
+      "end": 71.08
+    },
+    {
+      "text": "है।",
+      "type": "word",
+      "start": 71.12,
+      "end": 71.6
+    },
+    {
+      "text": "वही",
+      "type": "word",
+      "start": 71.64,
+      "end": 71.84
+    },
+    {
+      "text": "ब्यास,",
+      "type": "word",
+      "start": 71.92,
+      "end": 72.4
+    },
+    {
+      "text": "जो",
+      "type": "word",
+      "start": 72.44,
+      "end": 72.56
+    },
+    {
+      "text": "मनाली",
+      "type": "word",
+      "start": 72.6,
+      "end": 72.92
+    },
+    {
+      "text": "से",
+      "type": "word",
+      "start": 72.96,
+      "end": 73.08
+    },
+    {
+      "text": "होकर",
+      "type": "word",
+      "start": 73.12,
+      "end": 73.36
+    },
+    {
+      "text": "बहती",
+      "type": "word",
+      "start": 73.4,
+      "end": 73.68
+    },
+    {
+      "text": "है।",
+      "type": "word",
+      "start": 73.72,
+      "end": 74.08
+    },
+    {
+      "text": "[warmly]",
+      "type": "word",
+      "start": 74.091,
+      "end": 74.137
+    },
+    {
+      "text": "और",
+      "type": "word",
+      "start": 74.149,
+      "end": 74.24
+    },
+    {
+      "text": "आज?",
+      "type": "word",
+      "start": 74.32,
+      "end": 74.88
+    },
+    {
+      "text": "सर्दियों",
+      "type": "word",
+      "start": 74.96,
+      "end": 75.333
+    },
+    {
+      "text": "में,",
+      "type": "word",
+      "start": 75.36,
+      "end": 75.76
+    },
+    {
+      "text": "आम",
+      "type": "word",
+      "start": 75.8,
+      "end": 75.92
+    },
+    {
+      "text": "तौर",
+      "type": "word",
+      "start": 76,
+      "end": 76.16
+    },
+    {
+      "text": "पर",
+      "type": "word",
+      "start": 76.24,
+      "end": 76.4
+    },
+    {
+      "text": "नवंबर",
+      "type": "word",
+      "start": 76.48,
+      "end": 76.84
+    },
+    {
+      "text": "से",
+      "type": "word",
+      "start": 76.88,
+      "end": 77.04
+    },
+    {
+      "text": "मई",
+      "type": "word",
+      "start": 77.12,
+      "end": 77.28
+    },
+    {
+      "text": "तक,",
+      "type": "word",
+      "start": 77.36,
+      "end": 77.76
+    },
+    {
+      "text": "रोहतांग",
+      "type": "word",
+      "start": 77.84,
+      "end": 78.32
+    },
+    {
+      "text": "पर",
+      "type": "word",
+      "start": 78.36,
+      "end": 78.48
+    },
+    {
+      "text": "सैलानियों",
+      "type": "word",
+      "start": 78.56,
+      "end": 79.04
+    },
+    {
+      "text": "की",
+      "type": "word",
+      "start": 79.093,
+      "end": 79.2
+    },
+    {
+      "text": "गाड़ियाँ",
+      "type": "word",
+      "start": 79.24,
+      "end": 79.6
+    },
+    {
+      "text": "नहीं",
+      "type": "word",
+      "start": 79.64,
+      "end": 79.84
+    },
+    {
+      "text": "जातीं।",
+      "type": "word",
+      "start": 79.88,
+      "end": 80.56
+    },
+    {
+      "text": "पर",
+      "type": "word",
+      "start": 80.6,
+      "end": 80.8
+    },
+    {
+      "text": "अब",
+      "type": "word",
+      "start": 80.84,
+      "end": 81.12
+    },
+    {
+      "text": "पहाड़",
+      "type": "word",
+      "start": 81.2,
+      "end": 81.493
+    },
+    {
+      "text": "के",
+      "type": "word",
+      "start": 81.52,
+      "end": 81.6
+    },
+    {
+      "text": "नीचे",
+      "type": "word",
+      "start": 81.68,
+      "end": 81.96
+    },
+    {
+      "text": "है,",
+      "type": "word",
+      "start": 82,
+      "end": 82.48
+    },
+    {
+      "text": "9.02",
+      "type": "word",
+      "start": 82.56,
+      "end": 83.28
+    },
+    {
+      "text": "किलोमीटर",
+      "type": "word",
+      "start": 83.36,
+      "end": 84.36
+    },
+    {
+      "text": "लंबी",
+      "type": "word",
+      "start": 84.4,
+      "end": 84.72
+    },
+    {
+      "text": "अटल",
+      "type": "word",
+      "start": 84.96,
+      "end": 85.2
+    },
+    {
+      "text": "टनल,",
+      "type": "word",
+      "start": 85.28,
+      "end": 85.84
+    },
+    {
+      "text": "अक्टूबर",
+      "type": "word",
+      "start": 85.88,
+      "end": 86.32
+    },
+    {
+      "text": "2020",
+      "type": "word",
+      "start": 86.4,
+      "end": 86.88
+    },
+    {
+      "text": "से।",
+      "type": "word",
+      "start": 86.96,
+      "end": 87.84
+    },
+    {
+      "text": "मनाली",
+      "type": "word",
+      "start": 87.88,
+      "end": 88.24
+    },
+    {
+      "text": "से",
+      "type": "word",
+      "start": 88.28,
+      "end": 88.4
+    },
+    {
+      "text": "लेह",
+      "type": "word",
+      "start": 88.48,
+      "end": 88.64
+    },
+    {
+      "text": "का",
+      "type": "word",
+      "start": 88.72,
+      "end": 88.8
+    },
+    {
+      "text": "रास्ता,",
+      "type": "word",
+      "start": 88.84,
+      "end": 89.52
+    },
+    {
+      "text": "46",
+      "type": "word",
+      "start": 89.6,
+      "end": 89.96
+    },
+    {
+      "text": "किलोमीटर",
+      "type": "word",
+      "start": 90,
+      "end": 90.48
+    },
+    {
+      "text": "छोटा।",
+      "type": "word",
+      "start": 90.56,
+      "end": 91.2
+    },
+    {
+      "text": "[playful]",
+      "type": "word",
+      "start": 91.213,
+      "end": 91.267
+    },
+    {
+      "text": "आप",
+      "type": "word",
+      "start": 91.28,
+      "end": 91.48
+    },
+    {
+      "text": "होते,",
+      "type": "word",
+      "start": 91.52,
+      "end": 92.08
+    },
+    {
+      "text": "तो",
+      "type": "word",
+      "start": 92.107,
+      "end": 92.16
+    },
+    {
+      "text": "दर्रे",
+      "type": "word",
+      "start": 92.32,
+      "end": 92.6
+    },
+    {
+      "text": "से",
+      "type": "word",
+      "start": 92.64,
+      "end": 92.76
+    },
+    {
+      "text": "जाते",
+      "type": "word",
+      "start": 92.8,
+      "end": 93.12
+    },
+    {
+      "text": "या",
+      "type": "word",
+      "start": 93.2,
+      "end": 93.28
+    },
+    {
+      "text": "टनल",
+      "type": "word",
+      "start": 93.36,
+      "end": 93.68
+    },
+    {
+      "text": "से?",
+      "type": "word",
+      "start": 93.76,
+      "end": 94.16
+    },
+    {
+      "text": "कमेंट",
+      "type": "word",
+      "start": 94.2,
+      "end": 94.4
+    },
+    {
+      "text": "में",
+      "type": "word",
+      "start": 94.48,
+      "end": 94.587
+    },
+    {
+      "text": "बताइए!",
+      "type": "word",
+      "start": 94.613,
+      "end": 95.36
+    },
+    {
+      "text": "और",
+      "type": "word",
+      "start": 95.44,
+      "end": 95.52
+    },
+    {
+      "text": "ये",
+      "type": "word",
+      "start": 95.56,
+      "end": 95.68
+    },
+    {
+      "text": "वीडियो",
+      "type": "word",
+      "start": 95.72,
+      "end": 96.16
+    },
+    {
+      "text": "उस",
+      "type": "word",
+      "start": 96.2,
+      "end": 96.32
+    },
+    {
+      "text": "दोस्त",
+      "type": "word",
+      "start": 96.4,
+      "end": 96.613
+    },
+    {
+      "text": "को",
+      "type": "word",
+      "start": 96.64,
+      "end": 96.76
+    },
+    {
+      "text": "भेजिए,",
+      "type": "word",
+      "start": 96.8,
+      "end": 97.36
+    },
+    {
+      "text": "जो",
+      "type": "word",
+      "start": 97.44,
+      "end": 97.6
+    },
+    {
+      "text": "हर",
+      "type": "word",
+      "start": 97.64,
+      "end": 97.76
+    },
+    {
+      "text": "बार",
+      "type": "word",
+      "start": 97.84,
+      "end": 98
+    },
+    {
+      "text": "कहता",
+      "type": "word",
+      "start": 98.08,
+      "end": 98.36
+    },
+    {
+      "text": "है,",
+      "type": "word",
+      "start": 98.4,
+      "end": 98.8
+    },
+    {
+      "text": "\"चलो,",
+      "type": "word",
+      "start": 98.853,
+      "end": 99.28
+    },
+    {
+      "text": "रोहतांग",
+      "type": "word",
+      "start": 99.32,
+      "end": 99.72
+    },
+    {
+      "text": "चलें!\"",
+      "type": "word",
+      "start": 99.76,
+      "end": 100.4
+    }
+  ]
+}
