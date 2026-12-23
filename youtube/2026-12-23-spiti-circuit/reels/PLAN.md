@@ -4,6 +4,6 @@ On 23 Dec evening the owner asked for all reels on Instagram and Facebook the sa
 | Reel | Topic | Instagram | Facebook | YouTube Short |
 |---|---|---|---|---|
 | 1 | Gue mummy | DONE DhScjRHBguZ | DONE 1166441602802645 | 24 Dec 13:36 |
-| 2 | 10-day route | DONE DhSzAzXiMYR | DONE 1717586399848820 | 25 Dec 13:36 |
-| 3 | Chicham rope box | DONE DhSzIFUh02e | DONE 1974565283916509 | 26 Dec 13:36 |
-| 4 | Sea fossils, Langza | DONE DhSzQQ0JjXe | DONE 1211662658091703 | 27 Dec 13:36 |
+| 2 | 10-day route | DONE DhSzAzXiMYR | rescheduled 24 Dec 09:00, id 1717586399848820, confirm it is on the page | 25 Dec 13:36 |
+| 3 | Chicham rope box | DONE DhSzIFUh02e | rescheduled 24 Dec 11:00, id 1974565283916509, confirm it is on the page | 26 Dec 13:36 |
+| 4 | Sea fossils, Langza | DONE DhSzQQ0JjXe | rescheduled 24 Dec 13:00, id 1211662658091703, confirm it is on the page | 27 Dec 13:36 |
