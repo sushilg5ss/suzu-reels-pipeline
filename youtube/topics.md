@@ -5,6 +5,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 ## Long guides (Tue, Thu, Sat)
 - DONE 2026-12-19 i4mwIzi62pA: Manali in January
 - DONE 2026-12-22 6lkdVCpEAP0: Shimla + Kufri in January
+- DONE 2026-12-23 tOTkG9qnBF0: Spiti Valley full circuit from Delhi, 10 days (owner's extra)
 - todo: Kashmir in January: Gulmarg, Srinagar, train from Jammu, cost (gulmarg snowfall), page kashmir-in-january, kashmir-trip-cost, gulmarg
 - todo: Auli in January: snow, skiing, chairlift, Joshimath, cost (auli 165,000, Dec 368,000; a 15 min Hindi guide got 1.08 lakh views in 16 days), page auli-in-december. Ropeway shut since Jan 2023 and visitors' cars may be stopped at Joshimath: check both again
 - todo: Sissu + Atal Tunnel day trip from Manali (atal tunnel 110,000, sissu 110,000), page sissu, atal-tunnel
