@@ -24,6 +24,11 @@ fails a gate.
 named "Suzu Travel" (1034132319777064); create campaigns; change any budget; spend on video generation
 (Kling etc.); use any other phone number; use more than 5 hashtags; post to Instagram without the AI label.
 
+**No other travel companies (owner's rule, 2026-12-23, every slot):** never name, tag, show or link another travel
+agency, tour operator or travel-booking company in a script, screen, caption or sources line, not even as a source
+credit, unless the owner says that company has approved it. Take the fact from a government, news or Wikipedia page
+instead; if only a travel company has it, leave it out.
+
 ## Slots
 
 | Slot | Time (IST) | Content |

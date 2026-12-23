@@ -130,3 +130,8 @@ Do not commit mp4, mp3 or photos of the episode. Final message to the owner: sim
 Post to SuzuCart / Suzu Technology; buy views, subs or ads; reply to or delete comments; use video-generation models; use
 copied footage or music (only `assets/music`); show an AI picture as a real live update; publish two long guides on one
 day; change scheduled tasks; add any Claude or Anthropic attribution anywhere.
+
+**No other travel companies (owner's rule, 2026-12-23):** never name, tag, show or link another travel agency, tour
+operator or travel-booking company in a video, title, description, tags or sources, not even as a source credit, unless
+the owner says that company has approved it. Use government, news or Wikipedia sources instead; if only a travel
+company has a fact, leave it out. Remove such names from old descriptions during old-video SEO.
