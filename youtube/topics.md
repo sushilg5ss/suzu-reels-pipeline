@@ -6,7 +6,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 - DONE 2026-12-19 i4mwIzi62pA: Manali in January
 - DONE 2026-12-22 6lkdVCpEAP0: Shimla + Kufri in January
 - DONE 2026-12-23 tOTkG9qnBF0: Spiti Valley full circuit from Delhi, 10 days (owner's extra)
-- todo: Kashmir in January: Gulmarg, Srinagar, train from Jammu, cost (gulmarg snowfall), page kashmir-in-january, kashmir-trip-cost, gulmarg
+- DONE 2026-12-24 mpBRovlPqL8: Kashmir in January (Gulmarg, Sonamarg, Pahalgam, train, 6-day plan, cost)
 - todo: Auli in January: snow, skiing, chairlift, Joshimath, cost (auli 165,000, Dec 368,000; a 15 min Hindi guide got 1.08 lakh views in 16 days), page auli-in-december. Ropeway shut since Jan 2023 and visitors' cars may be stopped at Joshimath: check both again
 - todo: Sissu + Atal Tunnel day trip from Manali (atal tunnel 110,000, sissu 110,000), page sissu, atal-tunnel
 - todo: 7 snow places near Delhi, distance and cost, page snowfall-near-delhi
@@ -24,6 +24,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 - todo: Chitkul and Kinnaur (chitkul 110,000), page chitkul
 - todo: Delhi to Manali: bus, car, train + cab, which is best (90,500 + 40,500), page delhi-to-manali-route
 - todo: Kalka to Shimla toy train: ticket, timing, best seat (33,100, Dec 49,500). Wait: Kalka section shut till 20 Jan 2027, check the status page first
+- todo: Jammu to Srinagar by Vande Bharat: 26401 Jammu Tawi 06:20 to Srinagar 11:10 (not Tue), 26403/26404 (not Wed), halts Katra, Reasi, Banihal, Chenab bridge, winter delays on Banihal-Budgam (trains cut on 22 Dec 2026 by snow); a 3rd pair 26407/26408 via Udhampur was announced on 16 Dec 2026 (AIR): confirm it runs and check fares on IRCTC first (The Federal 30 Apr 2026, AIR); page kashmir-trip-cost
 - todo (April): Rohtang Pass 2027: opening, permit, cost (201,000, June 550,000), our strongest search term
 - todo (April): Himachal 7 to 10 day plan for families (himachal pradesh tourist places 60,500)
 

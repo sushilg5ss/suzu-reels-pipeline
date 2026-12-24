@@ -1,0 +1,1251 @@
+{
+ "chip": "कश्मीर विंटर गाइड",
+ "music": "travel_upbeat.mp3",
+ "end_bg": "kashmir-ghumne-ki-jagah-hero-1",
+ "chapters": [
+  {
+   "title": "",
+   "shots": [
+    {
+     "bg": "gulmarg-snowfall-g-3",
+     "kind": "photo",
+     "label": {
+      "title": "कश्मीर, जनवरी में"
+     }
+    },
+    {
+     "kind": "stat",
+     "bg": "budgam-weather-g-7",
+     "kicker": "30 जनवरी 2023, श्रीनगर एयरपोर्ट",
+     "big": "68 फ़्लाइटें",
+     "text": "एक ही दिन में सब रद्द",
+     "color": "red",
+     "cue": "30 जनवरी 2023"
+    },
+    {
+     "kind": "stat",
+     "bg": "zojila_yellow_plough_orange_barrier_noon_aerial",
+     "kicker": "22 दिसंबर 2026",
+     "big": "5 सड़कें बंद",
+     "text": "ज़ोजिला और मुग़ल रोड समेत",
+     "color": "red",
+     "cue": "और अभी 22"
+    },
+    {
+     "kind": "stat",
+     "bg": "banihal-weather-g-3",
+     "kicker": "बनिहाल–बडगाम",
+     "big": "ट्रेनें रुकीं",
+     "text": "बर्फ़ की वजह से बीच में रद्द",
+     "color": "ice",
+     "cue": "बनिहाल वाले रूट"
+    },
+    {
+     "kind": "list",
+     "bg": [
+      "gulmarg-gondola-hero-1",
+      "sonmarg-snowfall-hero-1"
+     ],
+     "title": "इस वीडियो में",
+     "icon": "check",
+     "items": [
+      {
+       "cue": "जनवरी का असली",
+       "text": "जनवरी का असली मौसम"
+      },
+      {
+       "cue": "गुलमर्ग का गोंडोला",
+       "text": "गुलमर्ग का गोंडोला"
+      },
+      {
+       "cue": "सोनमर्ग और पहलगाम",
+       "text": "सोनमर्ग, पहलगाम: क्या खुला"
+      },
+      {
+       "cue": "ट्रेन से कैसे",
+       "text": "ट्रेन से कैसे पहुँचें"
+      },
+      {
+       "cue": "6 दिन का",
+       "text": "6 दिन का प्लान + ख़र्च"
+      }
+     ],
+     "cue": "इसलिए इस वीडियो"
+    },
+    {
+     "cue": "मैं हूँ सुशील",
+     "bg": "srinagar-ka-mausam-g-5",
+     "kind": "photo",
+     "label": {
+      "title": "डल झील, श्रीनगर"
+     }
+    },
+    {
+     "cue": "और आख़िर में",
+     "bg": "gulmarg-gondola-g-3",
+     "kind": "photo",
+     "label": {
+      "title": "आख़िर में: जनवरी के 2 सोमवार",
+      "sub": "जिन दिन गुलमर्ग मत जाना"
+     }
+    }
+   ]
+  },
+  {
+   "title": "मौसम: चिल्लई कलां की जनवरी",
+   "card_bg": "chillai-kalan-hero-1",
+   "shots": [
+    {
+     "bg": "chillai-kalan-hero-1",
+     "kind": "photo",
+     "label": {
+      "title": "जामा मस्जिद, श्रीनगर",
+      "sub": "सर्दी में"
+     }
+    },
+    {
+     "kind": "stat",
+     "bg": "budgam-weather-g-7",
+     "kicker": "चिल्लई कलां",
+     "big": "40 दिन",
+     "text": "21 दिसंबर से करीब 30 जनवरी तक",
+     "color": "ice",
+     "cue": "21 दिसंबर से"
+    },
+    {
+     "kind": "quote",
+     "bg": "kashmir-ghumne-ki-jagah-hero-1",
+     "lines": [
+      "पूरी जनवरी",
+      "चिल्लई कलां के अंदर"
+     ],
+     "highlight": 1,
+     "cue": "मतलब पूरी"
+    },
+    {
+     "kind": "stat",
+     "bg": "srinagar-ka-mausam-hero-1",
+     "kicker": "श्रीनगर, जनवरी का औसत (IMD)",
+     "big": "7° / −2°",
+     "text": "दिन करीब 7 डिग्री, रात करीब माइनस 2",
+     "color": "ice",
+     "cue": "मौसम विभाग के"
+    },
+    {
+     "kind": "stat",
+     "bg": "gulmarg-snowfall-g-7",
+     "kicker": "गुलमर्ग, 22 दिसंबर 2026",
+     "big": "−3.8°",
+     "text": "रात का पारा",
+     "color": "ice",
+     "cue": "इसी 22 दिसंबर"
+    },
+    {
+     "cue": "अच्छी बात ये",
+     "bg": "gulmarg-snowfall-g-6",
+     "kind": "photo",
+     "label": {
+      "title": "गुलमर्ग",
+      "sub": "चिल्लई कलां की बर्फ़ टिकती है"
+     }
+    },
+    {
+     "cue": "डल झील के",
+     "bg": "kashmir-ghumne-ki-jagah-hero-1",
+     "kind": "photo",
+     "label": {
+      "title": "डल झील",
+      "sub": "किनारे जमते हैं, पूरी झील बहुत कम"
+     }
+    },
+    {
+     "cue": "और शिकारा जनवरी",
+     "bg": "chillai-kalan-fig-1",
+     "kind": "photo",
+     "label": {
+      "title": "कांगड़ी",
+      "sub": "कश्मीर की पुरानी अंगीठी"
+     }
+    }
+   ]
+  },
+  {
+   "title": "",
+   "shots": [
+    {
+     "kind": "quote",
+     "bg": "budgam-weather-g-7",
+     "lines": [
+      "श्रीनगर की बर्फ़:",
+      "बोनस, वादा नहीं"
+     ],
+     "highlight": 1
+    },
+    {
+     "cue": "लेकिन कुछ साल",
+     "bg": "srinagar-ka-mausam-g-2",
+     "kind": "photo",
+     "label": {
+      "title": "श्रीनगर"
+     }
+    },
+    {
+     "kind": "ladder",
+     "bg": [
+      "gulmarg-snowfall-g-8"
+     ],
+     "title": "बर्फ़ चाहिए? ऊपर जाओ",
+     "steps": [
+      {
+       "name": "श्रीनगर",
+       "value": 1585,
+       "text": "1,585 m",
+       "sub": "बर्फ़ बोनस",
+       "color": "white"
+      },
+      {
+       "cue": "गुलमर्ग, सोनमर्ग",
+       "name": "पहलगाम",
+       "value": 2130,
+       "text": "2,130 m",
+       "sub": "घाटी की सबसे ठंडी जगहों में",
+       "color": "ice"
+      },
+      {
+       "cue": "सोनमर्ग और",
+       "name": "गुलमर्ग",
+       "value": 2650,
+       "text": "2,650 m",
+       "sub": "स्की सीज़न",
+       "color": "ice"
+      },
+      {
+       "cue": "ज़मीन पर बर्फ़",
+       "name": "सोनमर्ग",
+       "value": 2730,
+       "text": "2,730 m",
+       "sub": "गहरी बर्फ़",
+       "color": "gold"
+      }
+     ],
+     "cue": "बर्फ़ चाहिए"
+    },
+    {
+     "kind": "quote",
+     "bg": "pahalgam-snowfall-g-6",
+     "lines": [
+      "बर्फ़ की गारंटी",
+      "कोई नहीं दे सकता"
+     ],
+     "highlight": 0,
+     "cue": "बस कोई भी"
+    },
+    {
+     "kind": "stat",
+     "bg": "pahalgam-snowfall-g-4",
+     "kicker": "मौसम विभाग, श्रीनगर",
+     "big": "25–27 दिसंबर",
+     "text": "कुछ जगहों पर भारी बर्फ़ की चेतावनी",
+     "color": "red",
+     "cue": "25 से 27"
+    },
+    {
+     "cue": "ऐसे दिनों में",
+     "bg": "sonmarg-snowfall-g-5",
+     "kind": "photo",
+     "label": {
+      "title": "सोनमर्ग",
+      "sub": "बर्फ़ के दिन ऊँची सड़कें घंटों बंद"
+     }
+    },
+    {
+     "kind": "quote",
+     "bg": "gulmarg-snowfall-g-5",
+     "lines": [
+      "हर प्लान में",
+      "1 दिन ख़ाली रखो"
+     ],
+     "highlight": 1,
+     "cue": "इसलिए हर प्लान"
+    }
+   ]
+  },
+  {
+   "title": "गुलमर्ग: गोंडोला और स्कीइंग",
+   "card_bg": "gulmarg-gondola-hero-1",
+   "shots": [
+    {
+     "bg": "gulmarg-gondola-g-1",
+     "kind": "photo",
+     "label": {
+      "title": "गुलमर्ग गोंडोला"
+     }
+    },
+    {
+     "kind": "route",
+     "bg": "gulmarg-gondola-g-2",
+     "title": "गुलमर्ग गोंडोला: 2 फ़ेज़",
+     "stops": [
+      {
+       "name": "गुलमर्ग",
+       "sub": "2,650 m"
+      },
+      {
+       "cue": "कोंगडोरी तक",
+       "name": "कोंगडोरी",
+       "sub": "फ़ेज़ 1",
+       "color": "gold"
+      },
+      {
+       "cue": "अफरवट की तरफ़",
+       "name": "अफरवट की ओर",
+       "sub": "करीब 13,000 फ़ीट",
+       "color": "ice"
+      }
+     ],
+     "cue": "यहाँ गोंडोला"
+    },
+    {
+     "cue": "करीब 13,000",
+     "bg": [
+      "gulmarg-gondola-hero-1",
+      "gulmarg-gondola-fig-1"
+     ],
+     "kind": "photo",
+     "label": {
+      "title": "फ़ेज़ 2, अफरवट की ओर"
+     }
+    },
+    {
+     "kind": "table",
+     "bg": [
+      "gulmarg-gondola-g-3",
+      "gulmarg-snowfall-fig-2"
+     ],
+     "title": "गोंडोला टिकट (प्रति व्यक्ति, करीब)",
+     "cols": [
+      "फ़ेज़",
+      "टिकट"
+     ],
+     "widths": [
+      560,
+      580
+     ],
+     "rows": [
+      {
+       "cells": [
+        "फ़ेज़ 1",
+        "करीब ₹800"
+       ],
+       "color": "gold"
+      },
+      {
+       "cue": "और करीब 1,000",
+       "cells": [
+        "फ़ेज़ 2",
+        "करीब ₹1,000"
+       ],
+       "color": "ice"
+      },
+      {
+       "cue": "ये टिकट सिर्फ़",
+       "cells": [
+        "कहाँ से",
+        "सिर्फ़ ऑनलाइन पोर्टल"
+       ],
+       "color": "green"
+      }
+     ],
+     "cue": "टिकट करीब"
+    },
+    {
+     "kind": "stat",
+     "bg": "gulmarg-snowfall-fig-2",
+     "kicker": "गोंडोला गेट पर",
+     "big": "एजेंट से नहीं",
+     "text": "टिकट सिर्फ़ ऑफ़िशियल पोर्टल से",
+     "color": "red",
+     "cue": "गेट पर किसी"
+    },
+    {
+     "kind": "list",
+     "bg": [
+      "gulmarg-gondola-g-5",
+      "gulmarg-gondola-g-6"
+     ],
+     "title": "गोंडोला के नियम",
+     "icon": "cross",
+     "items": [
+      {
+       "cue": "सर्दी में फ़ेज़",
+       "text": "फ़ेज़ 2: हवा और बर्फ़ ठीक हो तभी"
+      },
+      {
+       "cue": "5 साल से",
+       "text": "5 साल से छोटे बच्चे नहीं"
+      },
+      {
+       "cue": "दिल या साँस",
+       "text": "दिल या साँस के मरीज़ नहीं"
+      },
+      {
+       "cue": "दूसरे और चौथे",
+       "text": "दूसरा और चौथा सोमवार: बंद"
+      }
+     ],
+     "cue": "सर्दी में फ़ेज़"
+    }
+   ]
+  },
+  {
+   "title": "",
+   "shots": [
+    {
+     "bg": "gulmarg-snowfall-g-5",
+     "kind": "photo",
+     "label": {
+      "title": "गुलमर्ग",
+      "sub": "जनवरी: स्कीइंग का पीक"
+     }
+    },
+    {
+     "cue": "पहली बार कर",
+     "bg": "gulmarg-snowfall-hero-1",
+     "kind": "photo",
+     "label": {
+      "title": "नए लोगों के लिए",
+      "sub": "1 दिन की क्लास काफ़ी"
+     }
+    },
+    {
+     "cue": "स्की का सामान",
+     "bg": "gulmarg-gondola-g-6",
+     "kind": "photo",
+     "label": {
+      "title": "गुलमर्ग, ऊपर की ढलानें"
+     }
+    },
+    {
+     "kind": "route",
+     "bg": "gulmarg-snowfall-g-6",
+     "title": "श्रीनगर से गुलमर्ग",
+     "stops": [
+      {
+       "name": "श्रीनगर"
+      },
+      {
+       "cue": "तंगमर्ग होकर",
+       "name": "तंगमर्ग"
+      },
+      {
+       "cue": "आमतौर पर",
+       "name": "गुलमर्ग",
+       "sub": "50–56 km, डेढ़–2 घंटे",
+       "color": "gold"
+      }
+     ],
+     "cue": "श्रीनगर से गुलमर्ग"
+    },
+    {
+     "cue": "तंगमर्ग से आख़िरी",
+     "bg": "gulmarg-snowfall-g-6",
+     "kind": "photo",
+     "label": {
+      "title": "आख़िरी 12 km",
+      "sub": "घुमावदार चढ़ाई"
+     }
+    },
+    {
+     "cue": "बर्फ़ के बाद",
+     "bg": "manigam_chained_suv_barrier_snow_noon_streetlevel",
+     "kind": "photo",
+     "label": {
+      "title": "बर्फ़ के बाद",
+      "sub": "चेन वाली गाड़ी, भारी दिन 4×4"
+     }
+    },
+    {
+     "kind": "stat",
+     "bg": "gulmarg-gondola-g-5",
+     "kicker": "ऊपर कितनी देर?",
+     "big": "30–45 मिनट",
+     "text": "सिर दर्द हो तो नीचे आ जाओ",
+     "color": "gold",
+     "cue": "ऊपर 30 से"
+    }
+   ]
+  },
+  {
+   "title": "सोनमर्ग और पहलगाम: क्या खुला है",
+   "card_bg": "sonmarg-snowfall-hero-1",
+   "shots": [
+    {
+     "bg": "sonmarg-snowfall-hero-1",
+     "kind": "photo",
+     "label": {
+      "title": "सोनमर्ग"
+     }
+    },
+    {
+     "kind": "stat",
+     "bg": "sonmarg-snowfall-g-4",
+     "kicker": "ज़ेड-मोड़ सुरंग, 13 जनवरी 2025",
+     "big": "6.5 km",
+     "text": "अब सर्दी में भी सोनमर्ग",
+     "color": "green",
+     "cue": "लेकिन 13 जनवरी"
+    },
+    {
+     "kind": "route",
+     "bg": "sonamarg-ka-mausam-g-1",
+     "title": "श्रीनगर से सोनमर्ग",
+     "stops": [
+      {
+       "name": "श्रीनगर"
+      },
+      {
+       "name": "ज़ेड-मोड़ सुरंग"
+      },
+      {
+       "name": "सोनमर्ग",
+       "sub": "करीब 80 km, ढाई घंटे",
+       "color": "gold"
+      }
+     ],
+     "cue": "श्रीनगर से करीब 80"
+    },
+    {
+     "cue": "डे-ट्रिप में",
+     "bg": [
+      "sonmarg-snowfall-fig-2",
+      "sonmarg-snowfall-g-8"
+     ],
+     "kind": "photo",
+     "label": {
+      "title": "सोनमर्ग: डे-ट्रिप",
+      "sub": "बर्फ़, स्लेज, शाम तक वापसी"
+     }
+    },
+    {
+     "kind": "stat",
+     "bg": "sonmarg-snowfall-g-3",
+     "kicker": "सोनमर्ग से आगे",
+     "big": "ज़ोजिला बंद",
+     "text": "22 दिसंबर को भी बंद था",
+     "color": "red",
+     "cue": "सोनमर्ग से आगे"
+    },
+    {
+     "cue": "पहलगाम, श्रीनगर",
+     "bg": "pahalgam-snowfall-hero-1",
+     "kind": "photo",
+     "label": {
+      "title": "पहलगाम",
+      "sub": "श्रीनगर से करीब 90 km"
+     }
+    },
+    {
+     "kind": "table",
+     "bg": [
+      "pahalgam-snowfall-g-3",
+      "pahalgam-snowfall-fig-2"
+     ],
+     "title": "पहलगाम, जनवरी में",
+     "cols": [
+      "जगह",
+      "हाल"
+     ],
+     "widths": [
+      560,
+      580
+     ],
+     "rows": [
+      {
+       "cells": [
+        "शहर, लिद्दर नदी",
+        "खुला"
+       ],
+       "color": "green"
+      },
+      {
+       "cue": "बेताब घाटी",
+       "cells": [
+        "बेताब घाटी",
+        "खुली"
+       ],
+       "color": "green"
+      },
+      {
+       "cue": "अरु और चंदनवाड़ी",
+       "cells": [
+        "अरु, चंदनवाड़ी",
+        "आमतौर पर बंद"
+       ],
+       "color": "red"
+      }
+     ],
+     "cue": "शहर, लिद्दर"
+    },
+    {
+     "cue": "और पहलगाम अक्सर",
+     "bg": "pahalgam-sunrise-snow-peaks",
+     "kind": "photo",
+     "label": {
+      "title": "पहलगाम",
+      "sub": "घाटी की सबसे ठंडी जगहों में"
+     }
+    }
+   ]
+  },
+  {
+   "title": "श्रीनगर: शिकारा, हरीसा, कहवा",
+   "card_bg": "srinagar-ka-mausam-hero-1",
+   "shots": [
+    {
+     "bg": "srinagar-ka-mausam-g-3",
+     "kind": "photo",
+     "label": {
+      "title": "मुग़ल बाग़",
+      "sub": "सर्दी में सूने"
+     }
+    },
+    {
+     "cue": "इसलिए बेहतर है",
+     "bg": [
+      "srinagar-ka-mausam-g-5",
+      "srinagar-ka-mausam-hero-1"
+     ],
+     "kind": "photo",
+     "label": {
+      "title": "शिकारा",
+      "sub": "आमतौर पर सुबह 10 से शाम 4"
+     }
+    },
+    {
+     "kind": "list",
+     "bg": [
+      "chillai-kalan-hero-1",
+      "kashmir-ghumne-ki-jagah-hero-1"
+     ],
+     "title": "जनवरी में श्रीनगर",
+     "icon": "check",
+     "items": [
+      {
+       "cue": "फिर पुराना शहर",
+       "text": "पुराना शहर"
+      },
+      {
+       "cue": "हज़रतबल",
+       "text": "हज़रतबल"
+      },
+      {
+       "cue": "शंकराचार्य",
+       "text": "शंकराचार्य पहाड़ी"
+      }
+     ],
+     "cue": "फिर पुराना शहर"
+    },
+    {
+     "kind": "quote",
+     "bg": "srinagar-ka-mausam-g-5",
+     "lines": [
+      "जनवरी =",
+      "हरीसा का मौसम"
+     ],
+     "highlight": 1,
+     "cue": "और खाना!"
+    },
+    {
+     "cue": "मटन और चावल",
+     "bg": "chillai-kalan-hero-1",
+     "kind": "photo",
+     "label": {
+      "title": "पुराना शहर, श्रीनगर",
+      "sub": "हरीसा: सुबह-सुबह, दिन चढ़ते ख़त्म"
+     }
+    },
+    {
+     "cue": "ख़त्म। साथ में",
+     "bg": "gulmarg_hut_samovar_snowfall_bluehour_lowangle",
+     "kind": "photo",
+     "label": {
+      "title": "कहवा",
+      "sub": "केसर और बादाम वाली चाय"
+     }
+    },
+    {
+     "kind": "stat",
+     "bg": "srinagar-ka-mausam-g-2",
+     "kicker": "शाकाहारी हैं?",
+     "big": "नदरू",
+     "text": "कमल ककड़ी, और दम आलू",
+     "color": "green",
+     "cue": "शाकाहारी हैं"
+    },
+    {
+     "kind": "stat",
+     "bg": "srinagar-ka-mausam-hero-1",
+     "kicker": "हाउसबोट बुक करने से पहले",
+     "big": "हीटिंग पक्की?",
+     "text": "पहले पूछ लो",
+     "color": "gold",
+     "cue": "हाउसबोट लें"
+    }
+   ]
+  },
+  {
+   "title": "कैसे पहुँचें: फ़्लाइट, ट्रेन, सड़क",
+   "card_bg": "banihal-weather-g-2-scaled",
+   "shots": [
+    {
+     "kind": "stat",
+     "bg": "budgam-weather-g-7",
+     "kicker": "फ़्लाइट",
+     "big": "सबसे तेज़",
+     "text": "लेकिन कोहरा और बर्फ़ लेट या रद्द कर सकते हैं",
+     "color": "ice"
+    },
+    {
+     "kind": "list",
+     "bg": [
+      "kashmir-ghumne-ki-jagah-hero-1"
+     ],
+     "title": "फ़्लाइट का नियम",
+     "icon": "check",
+     "items": [
+      {
+       "cue": "इसलिए देर सुबह",
+       "text": "देर सुबह या दोपहर पहुँचो"
+      },
+      {
+       "cue": "और वापसी वाले",
+       "text": "वापसी के दिन आगे की फ़्लाइट नहीं"
+      }
+     ],
+     "cue": "इसलिए देर सुबह"
+    },
+    {
+     "cue": "दूसरा रास्ता",
+     "bg": "kashmir_snow_station_train_bluehour",
+     "kind": "photo",
+     "label": {
+      "title": "वंदे भारत, श्रीनगर तक"
+     }
+    },
+    {
+     "kind": "route",
+     "bg": "banihal-weather-g-2-scaled",
+     "title": "वंदे भारत: करीब 4 घंटे 50 मिनट",
+     "stops": [
+      {
+       "name": "जम्मू तवी",
+       "sub": "06:20"
+      },
+      {
+       "cue": "कटरा, रियासी",
+       "name": "कटरा"
+      },
+      {
+       "cue": "रियासी और",
+       "name": "रियासी"
+      },
+      {
+       "cue": "बनिहाल रुकती",
+       "name": "बनिहाल"
+      },
+      {
+       "name": "श्रीनगर",
+       "sub": "11:10",
+       "color": "gold"
+      }
+     ],
+     "cue": "सुबह 6:20"
+    },
+    {
+     "kind": "stat",
+     "bg": "banihal-weather-g-3",
+     "kicker": "जम्मू तवी 06:20 वाली ट्रेन",
+     "big": "मंगलवार नहीं",
+     "text": "उस दिन नहीं चलती",
+     "color": "red",
+     "cue": "और मंगलवार को"
+    },
+    {
+     "cue": "सड़क से",
+     "bg": [
+      "banihal-weather-g-4",
+      "banihal-weather-g-5"
+     ],
+     "kind": "photo",
+     "label": {
+      "title": "जम्मू–श्रीनगर हाईवे",
+      "sub": "भूस्खलन और बर्फ़ से बंद होता है"
+     }
+    },
+    {
+     "kind": "quote",
+     "bg": "banihal-weather-hero-1",
+     "lines": [
+      "सड़क =",
+      "बैकअप, प्लान नहीं"
+     ],
+     "highlight": 1,
+     "cue": "जनवरी में इसे"
+    }
+   ]
+  },
+  {
+   "title": "6 दिन का प्लान (श्रीनगर से)",
+   "card_bg": "gulmarg-snowfall-g-4",
+   "shots": [
+    {
+     "bg": "kashmir-ghumne-ki-jagah-hero-1",
+     "kind": "photo",
+     "label": {
+      "title": "6 दिन का प्लान",
+      "sub": "स्क्रीनशॉट ले लीजिए"
+     }
+    },
+    {
+     "cue": "पहला दिन।",
+     "bg": "srinagar-ka-mausam-hero-1",
+     "kind": "photo",
+     "label": {
+      "title": "दिन 1: श्रीनगर",
+      "sub": "शाम को शिकारा, रात हाउसबोट"
+     }
+    },
+    {
+     "cue": "दूसरा दिन।",
+     "bg": [
+      "gulmarg-gondola-g-1",
+      "gulmarg-snowfall-g-3"
+     ],
+     "kind": "photo",
+     "label": {
+      "title": "दिन 2: गुलमर्ग",
+      "sub": "गोंडोला, रात वहीं"
+     }
+    },
+    {
+     "cue": "तीसरा दिन।",
+     "bg": "gulmarg-snowfall-g-4",
+     "kind": "photo",
+     "label": {
+      "title": "दिन 3: बर्फ़ और स्कीइंग",
+      "sub": "शाम को श्रीनगर"
+     }
+    },
+    {
+     "cue": "चौथा दिन।",
+     "bg": "sonmarg-snowfall-fig-2",
+     "kind": "photo",
+     "label": {
+      "title": "दिन 4: सोनमर्ग",
+      "sub": "डे-ट्रिप"
+     }
+    },
+    {
+     "cue": "पाँचवाँ दिन।",
+     "bg": "pahalgam-snowfall-g-7",
+     "kind": "photo",
+     "label": {
+      "title": "दिन 5: पहलगाम, बेताब घाटी",
+      "sub": "शाम तक श्रीनगर"
+     }
+    },
+    {
+     "cue": "छठा दिन।",
+     "bg": "chillai-kalan-hero-1",
+     "kind": "photo",
+     "label": {
+      "title": "दिन 6: पुराना शहर",
+      "sub": "हरीसा का नाश्ता, वापसी"
+     }
+    },
+    {
+     "kind": "list",
+     "bg": "gulmarg-snowfall-g-8",
+     "title": "6 दिन एक नज़र में",
+     "icon": "num",
+     "items": [
+      {
+       "text": "श्रीनगर, शिकारा"
+      },
+      {
+       "text": "गुलमर्ग"
+      },
+      {
+       "text": "गुलमर्ग, फिर श्रीनगर"
+      },
+      {
+       "text": "सोनमर्ग"
+      },
+      {
+       "text": "पहलगाम"
+      },
+      {
+       "cue": "गोंडोला बंद वाले",
+       "text": "पुराना शहर, वापसी",
+       "sub": "गुलमर्ग सोमवार को नहीं"
+      }
+     ],
+     "cue": "अगर किसी दिन"
+    }
+   ]
+  },
+  {
+   "title": "ख़र्च: एक आदमी का हिसाब",
+   "card_bg": "srinagar-ka-mausam-g-5",
+   "shots": [
+    {
+     "bg": "pahalgam-snowfall-hero-1",
+     "kind": "photo",
+     "label": {
+      "title": "दिल्ली से, 6 दिन",
+      "sub": "2 लोग एक कमरे में, ख़र्च एक आदमी का"
+     }
+    },
+    {
+     "kind": "table",
+     "bg": [
+      "srinagar-ka-mausam-hero-1",
+      "gulmarg-gondola-hero-1",
+      "pahalgam-snowfall-g-6"
+     ],
+     "title": "6 दिन का ख़र्च, प्रति व्यक्ति (₹, करीब)",
+     "cols": [
+      "क्या",
+      "कितना"
+     ],
+     "widths": [
+      640,
+      500
+     ],
+     "rows": [
+      {
+       "cells": [
+        "बजट पैकेज (होटल, हाउसबोट, गाड़ी)",
+        "17,000–25,000"
+       ]
+      },
+      {
+       "cue": "दिल्ली से आना-जाना",
+       "cells": [
+        "फ़्लाइट, आना-जाना",
+        "13,000–17,000"
+       ]
+      },
+      {
+       "cue": "और वहाँ का",
+       "cells": [
+        "वहाँ का ऊपरी ख़र्च",
+        "3,000–6,000"
+       ]
+      }
+     ],
+     "cue": "होटल, एक रात"
+    },
+    {
+     "kind": "list",
+     "bg": [
+      "gulmarg-gondola-g-3",
+      "srinagar-ka-mausam-g-5",
+      "pahalgam-pony-ride-snow-valley"
+     ],
+     "title": "ऊपरी ख़र्च में क्या (करीब)",
+     "icon": "num",
+     "items": [
+      {
+       "cue": "इसमें गोंडोला",
+       "text": "गोंडोला, दोनों फ़ेज़: ₹1,800"
+      },
+      {
+       "cue": "शिकारा पहला",
+       "text": "शिकारा, पहला घंटा: ₹700",
+       "sub": "प्रति नाव"
+      },
+      {
+       "cue": "और पहलगाम की",
+       "text": "पहलगाम यूनियन टैक्सी",
+       "sub": "₹1,500–2,200 प्रति गाड़ी"
+      }
+     ],
+     "cue": "इसमें गोंडोला"
+    },
+    {
+     "kind": "table",
+     "bg": [
+      "gulmarg-snowfall-g-4"
+     ],
+     "title": "6 दिन, दिल्ली से: टोटल",
+     "cols": [
+      "",
+      "प्रति व्यक्ति (₹)"
+     ],
+     "widths": [
+      640,
+      500
+     ],
+     "rows": [
+      {
+       "cells": [
+        "टोटल, करीब",
+        "30,000–40,000"
+       ],
+       "total": true
+      }
+     ],
+     "cue": "तो टोटल"
+    },
+    {
+     "kind": "stat",
+     "bg": "kashmir_snow_station_train_bluehour",
+     "kicker": "ट्रेन से जाओ तो",
+     "big": "किराया कम",
+     "text": "जम्मू तक ट्रेन, फिर वंदे भारत",
+     "color": "green",
+     "cue": "ट्रेन से जाओ"
+    },
+    {
+     "kind": "quote",
+     "bg": "gulmarg-snowfall-g-7",
+     "lines": [
+      "ये अंदाज़ा है, बिल नहीं।",
+      "रेट तारीख़ के साथ बदलते हैं।"
+     ],
+     "cue": "और याद रखो"
+    }
+   ]
+  },
+  {
+   "title": "जनवरी की सही तारीख़ें",
+   "card_bg": "gulmarg-snowfall-hero-1",
+   "shots": [
+    {
+     "kind": "stat",
+     "bg": "gulmarg-snowfall-g-5",
+     "kicker": "नया साल",
+     "big": "1–5 जनवरी",
+     "text": "भीड़, और हमारा पीक सरचार्ज 5 जनवरी तक",
+     "color": "red"
+    },
+    {
+     "kind": "stat",
+     "bg": "srinagar-ka-mausam-hero-1",
+     "kicker": "ऑफ़-सीज़न रेट",
+     "big": "6 जनवरी से",
+     "text": "रेट सामान्य, भीड़ कम",
+     "color": "green",
+     "cue": "6 जनवरी से"
+    },
+    {
+     "kind": "table",
+     "bg": [
+      "gulmarg-gondola-g-7",
+      "gulmarg-gondola-fig-1"
+     ],
+     "title": "जनवरी 2027: गोंडोला बंद",
+     "cols": [
+      "सोमवार",
+      "तारीख़"
+     ],
+     "widths": [
+      560,
+      580
+     ],
+     "rows": [
+      {
+       "cue": "11 जनवरी",
+       "cells": [
+        "दूसरा सोमवार",
+        "11 जनवरी"
+       ],
+       "color": "red"
+      },
+      {
+       "cue": "और 25 जनवरी",
+       "cells": [
+        "चौथा सोमवार",
+        "25 जनवरी"
+       ],
+       "color": "red"
+      }
+     ],
+     "cue": "अब वो 2"
+    },
+    {
+     "cue": "तो गुलमर्ग का",
+     "bg": "gulmarg-snowfall-g-8",
+     "kind": "photo",
+     "label": {
+      "title": "गुलमर्ग",
+      "sub": "इन दो दिनों से हटाकर"
+     }
+    },
+    {
+     "kind": "stat",
+     "bg": "pahalgam-snowfall-g-5",
+     "kicker": "रिपब्लिक डे: मंगलवार",
+     "big": "23–26 जनवरी",
+     "text": "लंबा वीकेंड, भीड़ फिर बढ़ेगी",
+     "color": "red",
+     "cue": "26 जनवरी मंगलवार"
+    },
+    {
+     "kind": "stat",
+     "bg": [
+      "gulmarg-gondola-hero-1",
+      "kashmir-ghumne-ki-jagah-hero-1"
+     ],
+     "kicker": "सबसे बढ़िया खिड़की",
+     "big": "6–22 जनवरी",
+     "text": "11 जनवरी को गुलमर्ग नहीं",
+     "color": "green",
+     "cue": "यानी सबसे"
+    }
+   ]
+  },
+  {
+   "title": "5 ग़लतियाँ जो हर साल होती हैं",
+   "card_bg": "manigam_chained_suv_barrier_snow_noon_streetlevel",
+   "shots": [
+    {
+     "bg": "gulmarg-snowfall-g-6",
+     "kind": "photo"
+    },
+    {
+     "kind": "list",
+     "bg": [
+      "budgam-weather-g-7",
+      "gulmarg-snowfall-fig-2",
+      "gulmarg-gondola-g-7",
+      "gulmarg-snowfall-g-6",
+      "pahalgam-snowfall-g-3"
+     ],
+     "title": "ये 5 ग़लतियाँ मत करना",
+     "icon": "cross",
+     "items": [
+      {
+       "cue": "नंबर 1।",
+       "text": "उसी दिन आगे की फ़्लाइट",
+       "sub": "बीच में 1 दिन ख़ाली"
+      },
+      {
+       "cue": "नंबर 2।",
+       "text": "गेट पर एजेंट से टिकट",
+       "sub": "सिर्फ़ ऑफ़िशियल पोर्टल"
+      },
+      {
+       "cue": "नंबर 3।",
+       "text": "सोमवार को गुलमर्ग",
+       "sub": "11 और 25 जनवरी बंद"
+      },
+      {
+       "cue": "नंबर 4।",
+       "text": "बिना चेन, तंगमर्ग से ऊपर"
+      },
+      {
+       "cue": "नंबर 5।",
+       "text": "सादे जूते",
+       "sub": "पकड़ वाले वाटरप्रूफ़ जूते"
+      }
+     ],
+     "cue": "नंबर 1।"
+    },
+    {
+     "kind": "list",
+     "bg": "gulmarg-snowfall-g-5",
+     "title": "साथ रखो",
+     "icon": "check",
+     "items": [
+      {
+       "cue": "और साथ रखो",
+       "text": "थर्मल"
+      },
+      {
+       "cue": "दो जोड़ी",
+       "text": "दो जोड़ी दस्ताने"
+      },
+      {
+       "cue": "धूप का चश्मा",
+       "text": "धूप का चश्मा",
+       "sub": "ऊपर बर्फ़ की चमक तेज़"
+      },
+      {
+       "cue": "और एक पावर",
+       "text": "पावर बैंक"
+      }
+     ],
+     "cue": "और साथ रखो"
+    }
+   ]
+  },
+  {
+   "title": "",
+   "shots": [
+    {
+     "bg": [
+      "gulmarg-gondola-hero-1",
+      "pahalgam-snowfall-hero-1"
+     ],
+     "kind": "photo",
+     "label": {
+      "title": "गुलमर्ग या पहलगाम?",
+      "sub": "कमेंट में लिखिए"
+     }
+    },
+    {
+     "cue": "और अगर आप",
+     "bg": [
+      "kashmir-ghumne-ki-jagah-hero-1",
+      "sonmarg-snowfall-hero-1"
+     ],
+     "kind": "photo",
+     "label": {
+      "title": "सर्दी में कश्मीर का आपका टिप?",
+      "sub": "कमेंट में लिखिए"
+     }
+    },
+    {
+     "kind": "cta",
+     "bg": "gulmarg-snowfall-g-3",
+     "title": "सब्सक्राइब कर लीजिए",
+     "cue": "और चैनल को"
+    }
+   ]
+  }
+ ],
+ "thumbs": [
+  {
+   "bg": "gulmarg-gondola-hero-1",
+   "kicker": "जनवरी 2027",
+   "title": [
+    "कश्मीर में",
+    "बर्फ़ कहाँ?"
+   ],
+   "highlight": "गुलमर्ग + प्लान + ख़र्च",
+   "side": "l"
+  },
+  {
+   "bg": "kashmir-ghumne-ki-jagah-hero-1",
+   "kicker": "KASHMIR IN JANUARY",
+   "title": [
+    "इन 2 दिन",
+    "मत जाना!"
+   ],
+   "highlight": "गोंडोला बंद: 11 और 25 जनवरी",
+   "side": "r"
+  },
+  {
+   "bg": "gulmarg-snowfall-g-7",
+   "kicker": "कश्मीर, 6 दिन",
+   "title": [
+    "₹30,000 में",
+    "कश्मीर?"
+   ],
+   "highlight": "पूरा हिसाब देखो",
+   "side": "l"
+  }
+ ]
+}
