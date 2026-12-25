@@ -1,0 +1,12 @@
+# Shrikhand Mahadev film: facts and sources (checked 25 Dec 2026)
+- 46 devotees dead since the administered yatra began in 2011 (ETV Bharat, June 2026). Amar Ujala July 2025: 42 since 2014, so counts differ.
+- 8 July 2023: three slipped near Parvati Bagh, one body found, two missing (Tribune, ANI); both reported dead next day (Amar Ujala).
+- July 2024: 31-year-old fell about 50 m near Barati Nala (Punjab Kesari). 16 July 2019: part of a glacier collapsed at Nain Sarovar, 3 hurt, about 60 rescued (Tribune).
+- 31 July 2024 night: cloudburst near Shrikhand, 30+ missing in Samej (Outlook and others).
+- 2026: planned 10-23 July; joint team found Bhim Dwar-Parvati Bagh and the alternative unsafe; suspended 28 June (Tribune). 2027 dates not found.
+- Stage km from shrikhandyatra.hp.gov.in: 3 + 12 + 7 + 3.5 + 3 + 6-7 = about 35 one way. Climb 3,909 m and loss 745 m measured on the height data along the OpenStreetMap trail.
+- Rules (2025): registration, Rs 250, 800 a day, age 18-60, medical certificate; 2022: nobody beyond Parvati Bagh after 12 noon.
+- Height: 18,570 ft is the common figure; newer reports 5,227 m / 17,150 ft; height data about 5,150 m.
+- Legend: ETV Bharat 2022, Divya Himachal, Amar Ujala. Sleeping-height rule: CDC Yellow Book 2026.
+- Script: 7,458 characters, 17 parts. 24 AI pictures (labelled on screen), 3 real CC BY-SA photos, terrain flights.
+- Method: AI picture -> x4 super resolution (sr.py) -> MiDaS depth (depth.py) -> moving camera with weather, fire and light (art.py).
