@@ -1,0 +1,11 @@
+python3 geo/tiles.py hingol 65.35 25.33 65.95 25.68 12 14
+python3 geo/tiles.py amar 75.33 34.08 75.70 34.33 12 14
+python3 geo/tiles.py kailash 81.05 30.45 81.75 31.15 11 13
+python3 geo/tiles.py kanya 77.32 7.95 77.72 8.33 12 14
+python3 geo/tiles.py nila 91.50 26.02 91.92 26.32 12 14
+python3 geo/tiles.py hari 77.95 29.80 78.45 30.18 12 14
+python3 geo/tiles.py shri 78.65 15.92 79.08 16.25 12 14
+python3 geo/tiles.py nain 79.62 9.45 80.08 9.80 11 14
+python3 geo/tiles.py kangra 76.10 31.78 76.75 32.35 11 13
+python3 geo/tiles.py naina 76.38 31.20 76.72 31.48 12 14
+python3 geo/tiles.py sharda 74.00 34.65 74.38 34.95 12 14
