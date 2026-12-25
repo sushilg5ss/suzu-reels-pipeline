@@ -10,3 +10,9 @@ Full film YouTube ID: (not live yet)
 | 3 | Bhim Bahi | 4,900 मीटर ऊपर, ये किसने लिखा? भीम बही, श्रीखंड #Shorts | 25 Dec 18:30 | 25 Dec 18:30 | 27 Dec 13:36 |
 | 4 | Full route | भारत की सबसे कठिन यात्रा? पूरा रास्ता 47 सेकंड में, श्रीखंड महादेव #Shorts | 25 Dec 20:15 | 25 Dec 20:15 | 28 Dec 13:36 |
 The YouTube upload limit allows only about 3 uploads a day, so the waiting Spiti Shorts 2, 3, 4 move to 29, 30, 31 Dec 13:36.
+
+
+## Status
+- Film live: https://youtu.be/bXwcc757r8Q (link already put into all fb/yt captions)
+- 25 Dec 12:59: reel 1 posted on Instagram https://www.instagram.com/reel/DhXPgdFK8Zc/ (18117626921350721) and Facebook 1508783731205909
+- YouTube Short 1: 12:59 upload throttled; retry 25 Dec 13:36
