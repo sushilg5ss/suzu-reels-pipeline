@@ -16,3 +16,9 @@ The YouTube upload limit allows only about 3 uploads a day, so the waiting Spiti
 - Film live: https://youtu.be/bXwcc757r8Q (link already put into all fb/yt captions)
 - 25 Dec 12:59: reel 1 posted on Instagram https://www.instagram.com/reel/DhXPgdFK8Zc/ (18117626921350721) and Facebook 1508783731205909
 - YouTube Short 1: 12:59 upload throttled; retry 25 Dec 13:36
+- 25 Dec 13:12-13:16: reels 2, 3, 4 posted on Instagram and Facebook early, at the owner's request (13:11). DO NOT post them again at 16:30, 18:30, 20:15:
+  - 2: https://www.instagram.com/reel/DhXRC22xk8O/ , FB 1217448687438391
+  - 3: https://www.instagram.com/reel/DhXRPHEi6oe/ , FB 1055127290191361
+  - 4: https://www.instagram.com/reel/DhXRVSVhM3F/ , FB 2188782572012225
+- YouTube Shorts: throttled again at 13:37 and 13:41. The 16:30, 18:30 and 20:15 reminders are now only YouTube retries: check the uploads playlist first (the owner may upload from his phone; then only set title, description, tags), else upload the next Short in order 1, 2, 3, 4 until throttled. Whatever is left goes on 26, 27, 28 Dec 13:36.
+- The film stays 720p (owner, 13:11). Do not upload the 1080p file.
