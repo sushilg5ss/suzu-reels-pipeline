@@ -22,3 +22,4 @@ The YouTube upload limit allows only about 3 uploads a day, so the waiting Spiti
   - 4: https://www.instagram.com/reel/DhXRVSVhM3F/ , FB 2188782572012225
 - YouTube Shorts: throttled again at 13:37 and 13:41. The 16:30, 18:30 and 20:15 reminders are now only YouTube retries: check the uploads playlist first (the owner may upload from his phone; then only set title, description, tags), else upload the next Short in order 1, 2, 3, 4 until throttled. Whatever is left goes on 26, 27, 28 Dec 13:36.
 - The film stays 720p (owner, 13:11). Do not upload the 1080p file.
+- YouTube Shorts: also throttled at 13:52 and 16:31. Next tries today 18:30, 20:15, 22:07. Chrome on his computer is signed in to an account without access to the channel, and its upload tool takes files only up to 3.8 MB, so that route does not work.
