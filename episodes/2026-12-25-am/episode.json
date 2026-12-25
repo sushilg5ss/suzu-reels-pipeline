@@ -1,0 +1,455 @@
+{
+ "date_label": "25 दिसंबर 2026",
+ "brand": [
+  "हिमाचल-कश्मीर",
+  "स्नो बुलेटिन"
+ ],
+ "ticker": [
+  "आज चंबा, लाहौल-स्पीति में भारी बर्फ़ का ऑरेंज अलर्ट",
+  "26-27 दिसंबर सबसे भारी दिन, 28 को चंबा-किन्नौर में ऑरेंज अलर्ट",
+  "दिन का तापमान 6 से 10 डिग्री तक गिर सकता है",
+  "कश्मीर: मुग़ल रोड और सोनमर्ग वाली सड़क बंद",
+  "29 दिसंबर से मौसम खुलने के आसार"
+ ],
+ "no_captions_from": 65.23,
+ "impacts": [
+  1.2,
+  10.32,
+  18.72,
+  37.84,
+  48.72,
+  54.32
+ ],
+ "cover": {
+  "bg": "img:chamba_slate_village_heavy_snow_yellow_plough_noon_aerial",
+  "kicker": "आज से ऑरेंज अलर्ट",
+  "title": [
+   "4 दिन",
+   "भारी बर्फ़!"
+  ],
+  "highlight": "हिमाचल + कश्मीर",
+  "date": "25 दिसंबर 2026"
+ },
+ "end": {
+  "line": "कल सुबह फिर ताज़ा बुलेटिन"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:chamba_slate_village_heavy_snow_yellow_plough_noon_aerial",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.05,
+    "z1": 1.25,
+    "f0": [
+     0.5,
+     0.7
+    ],
+    "f1": [
+     0.55,
+     0.45
+    ]
+   },
+   "snow": true,
+   "params": {
+    "badge": "क्रिसमस अलर्ट",
+    "line1": "बर्फ़ का दौर शुरू",
+    "line2": "हिमाचल + कश्मीर",
+    "line2_at": 2.61,
+    "counter": {
+     "at": 1.2,
+     "value": 4,
+     "suffix": "",
+     "label": "दिन: 25 से 28 दिसंबर"
+    },
+    "pill": {
+     "at": 4.0,
+     "text": "दोनों राज्यों में अलर्ट",
+     "color": "orange"
+    }
+   }
+  },
+  {
+   "t": 5.12,
+   "kind": "title",
+   "bg": "img:tabo_monastery_frost_sunrise",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.22,
+    "z1": 1.05,
+    "f0": [
+     0.65,
+     0.5
+    ],
+    "f1": [
+     0.35,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "title": "सुबह का स्नो बुलेटिन",
+    "subtitle": "क्रिसमस स्पेशल",
+    "date_line": "सुज़ू ट्रैवल्स | 25 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 8.24,
+   "kind": "map_alert",
+   "bg": "img:keylong_dawn_aerial_snow",
+   "bg_opts": {
+    "dim": 0.5,
+    "blur": 3,
+    "z0": 1.1,
+    "z1": 1.18,
+    "f0": [
+     0.5,
+     0.65
+    ],
+    "f1": [
+     0.5,
+     0.35
+    ]
+   },
+   "snow": true,
+   "params": {
+    "tag": "आज 25 दिसंबर",
+    "date_pill": "मौसम केंद्र शिमला",
+    "items": [
+     {
+      "at": 10.32,
+      "district": "chamba",
+      "level": "orange"
+     },
+     {
+      "at": 10.96,
+      "district": "lahaul-spiti",
+      "level": "orange"
+     },
+     {
+      "at": 14.88,
+      "district": "kangra",
+      "level": "yellow"
+     },
+     {
+      "at": 15.52,
+      "district": "kullu",
+      "level": "yellow"
+     }
+    ],
+    "legend": {
+     "orange": "ऑरेंज अलर्ट",
+     "yellow": "अच्छी बर्फ़"
+    },
+    "source": "स्रोत: मौसम केंद्र शिमला (अमर उजाला, 23 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 18.72,
+   "kind": "cards",
+   "bg": "img:pangi_village_fresh_snow_sunrise_aerial",
+   "bg_opts": {
+    "dim": 0.42,
+    "blur": 3,
+    "z0": 1.2,
+    "z1": 1.2,
+    "f0": [
+     0.3,
+     0.5
+    ],
+    "f1": [
+     0.7,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "आगे क्या?",
+    "tag_color": "blue",
+    "items": [
+     {
+      "at": 18.72,
+      "title": "26-27 दिसंबर",
+      "sub": "सबसे भारी दिन: चंबा, लाहौल-स्पीति",
+      "icon": "snow",
+      "color": "orange"
+     },
+     {
+      "at": 22.08,
+      "title": "28 दिसंबर",
+      "sub": "चंबा-किन्नौर में फिर ऑरेंज अलर्ट",
+      "icon": "warn",
+      "color": "orange"
+     },
+     {
+      "at": 25.04,
+      "title": "दिन का तापमान",
+      "sub": "6 से 10 डिग्री तक गिर सकता है",
+      "icon": "cloud",
+      "color": "ice"
+     }
+    ],
+    "source": "स्रोत: मौसम केंद्र शिमला (अमर उजाला, द ट्रिब्यून; 23 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 28.27,
+   "kind": "statement",
+   "bg": "img:atal_tunnel_red_suv_golden_hour",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.05,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.4
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ]
+   },
+   "snow": true,
+   "params": {
+    "lines": [
+     {
+      "at": 28.27,
+      "text": "सरकार की चेतावनी",
+      "size": 58,
+      "pill": "red",
+      "y": 420
+     },
+     {
+      "at": 28.27,
+      "text": "मनाली | सिस्सू",
+      "size": 92,
+      "color": "white",
+      "y": 580
+     },
+     {
+      "at": 29.44,
+      "text": "अटल टनल",
+      "size": 104,
+      "color": "yellow",
+      "y": 730
+     },
+     {
+      "at": 30.13,
+      "text": "नारकंडा | कुफ़री",
+      "size": 92,
+      "color": "white",
+      "y": 880
+     },
+     {
+      "at": 32.4,
+      "text": "बर्फ़ हटाने की मशीनें पहले से तैनात",
+      "size": 46,
+      "pill": "blue",
+      "y": 1060
+     }
+    ],
+    "source": "स्रोत: राज्य सरकार की एडवाइज़री (ईटीवी भारत, 24 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 34.48,
+   "kind": "cards",
+   "bg": "img:mughal_road_peer_ki_gali_barrier_snow_walls_golden_lowangle",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.25,
+    "z1": 1.06,
+    "f0": [
+     0.5,
+     0.62
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "कश्मीर",
+    "tag_color": "red",
+    "items": [
+     {
+      "at": 35.15,
+      "title": "मुग़ल रोड बंद",
+      "sub": "पीर की गली पर बर्फ़",
+      "icon": "warn",
+      "color": "orange"
+     },
+     {
+      "at": 35.96,
+      "title": "सोनमर्ग वाली सड़क बंद",
+      "sub": "ज़ोजिला की तरफ़ बर्फ़",
+      "icon": "warn",
+      "color": "orange"
+     },
+     {
+      "at": 40.77,
+      "title": "मैदानों में पहली बर्फ़?",
+      "sub": "मौसम केंद्र: सीज़न की पहली बर्फ़ संभव",
+      "icon": "snow",
+      "color": "ice"
+     }
+    ],
+    "source": "स्रोत: मौसम केंद्र श्रीनगर (ग्रेटर कश्मीर 25 दिसंबर, ईटीवी भारत 24 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 44.08,
+   "kind": "duo",
+   "bg": "img:lahaul_village_blackout_bluehour",
+   "bg_opts": {
+    "dim": 0.45,
+    "blur": 2,
+    "z0": 1.06,
+    "z1": 1.22,
+    "f0": [
+     0.3,
+     0.55
+    ],
+    "f1": [
+     0.65,
+     0.45
+    ]
+   },
+   "snow": false,
+   "params": {
+    "head": "बर्फ़ के बाद असली ठंड",
+    "head_icon": "flake",
+    "pill": {
+     "at": 45.92,
+     "text": "अनुमान"
+    },
+    "items": [
+     {
+      "at": 46.32,
+      "name": "गुलमर्ग",
+      "value": -5.8,
+      "decimals": 1,
+      "suffix": "°",
+      "label": "24 दिसंबर का न्यूनतम"
+     },
+     {
+      "at": 47.8,
+      "name": "सिस्सू",
+      "value": -16,
+      "suffix": "°",
+      "label": "29 दिसंबर (अनुमान)"
+     }
+    ],
+    "source": "स्रोत: ईटीवी भारत (24 दिसंबर 2026); सिस्सू: नॉर्वे मौसम मॉडल का अनुमान"
+   }
+  },
+  {
+   "t": 50.32,
+   "kind": "plan",
+   "bg": "img:solang_sunny_fresh_snow_noon",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.2,
+    "z1": 1.05,
+    "f0": [
+     0.45,
+     0.6
+    ],
+    "f1": [
+     0.55,
+     0.45
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "सुज़ू का प्लान",
+    "question": {
+     "at": 50.83,
+     "text": "बर्फ़ का मज़ा, पर संभलकर"
+    },
+    "box": {
+     "at": 54.32,
+     "top": "इन ऊँची सड़कों से बचिए",
+     "big": "26-27",
+     "bottom": "लाहौल और चंबा"
+    },
+    "chips": [
+     {
+      "at": 58.24,
+      "icon": "check",
+      "text": "गाड़ी में चेन"
+     },
+     {
+      "at": 59.49,
+      "icon": "warn",
+      "text": "रात को रुकिए"
+     }
+    ]
+   }
+  },
+  {
+   "t": 60.88,
+   "kind": "promo",
+   "bg": "img:manali_town_aerial_bluehour_snow_roofs",
+   "bg_opts": {
+    "dim": 0.42,
+    "z0": 1.05,
+    "z1": 1.2,
+    "f0": [
+     0.35,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.5
+    ]
+   },
+   "snow": true,
+   "params": {
+    "head": "29 से मौसम खुलेगा",
+    "pill": {
+     "at": 62.56,
+     "text": "न्यू ईयर ट्रिप?"
+    },
+    "card": {
+     "at": 63.56,
+     "text": "सुज़ू ट्रैवल्स को कॉल कीजिए"
+    }
+   }
+  },
+  {
+   "t": 65.23,
+   "kind": "cta",
+   "bg": "img:gulmarg_stone_church_green_roof_snowfall_red_sledge_bluehour",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.25,
+    "z1": 1.08,
+    "f0": [
+     0.5,
+     0.35
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "snow": true,
+   "params": {
+    "line1": "फ़ॉलो कीजिए",
+    "line2": {
+     "at": 66.16,
+     "text": "और ये रील भेजिए"
+    },
+    "follow_at": 65.23,
+    "share": {
+     "at": 66.4,
+     "top": "उस दोस्त को",
+     "bottom": "जो पहाड़ों में है"
+    }
+   }
+  }
+ ]
+}
