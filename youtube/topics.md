@@ -30,7 +30,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 
 ## Story Shorts (Mon, Wed, Fri)
 - DONE 2026-12-21 qywlx3fvpvA: Malana: the village where you may not touch anything, and its own language (malana village is our no. 2 search term; others' Malana Shorts got 3.5 to 4 million views). Page malana-village; Alexander story only as a legend; tell the rules with respect
-- READY 2026-12-23 (made, not uploaded: Zapier upload throttled; files in episodes/2026-12-23-yts): Rohtang: what the name means and why the pass was feared (our no. 1 search term). Do not remake; upload the ready file
+- READY 2026-12-23 (made, not uploaded: Zapier upload throttled; files in episodes/2026-12-23-yts): Rohtang: what the name means and why the pass was feared (our no. 1 search term). Do not remake; upload the ready file (25 Dec 15:16-15:25 IST: Zapier throttled 3 more tries, nothing went up; check the uploads playlist first)
 - todo: Kuldhara: the village that emptied (27,100, Dec 74,000), legend vs what historians say
 - todo: Hidimba temple: why a demoness is worshipped, the footprint shrine (165,000)
 - todo: Himachal's sulphur village and hot water springs (a search term that already brings us views; find the exact place first)
@@ -39,6 +39,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 - todo: Key Monastery (Giu mummy DONE 23 Dec 2026 as a Spiti reel), Spiti (368,000)
 - todo: Bhangarh: the board that forbids night entry (135,000)
 - todo: Kalka to Shimla: Barog tunnel 33 and Baba Bhalku
+- todo (Jan, while it is frozen): Drung, Kashmir: the waterfall that turns into a curtain of ice. Drung village near Tangmarg, Baramulla district, on the way to Gulmarg; freezes in sub-zero spells (Greater Kashmir 18 Dec 2024; India TV: Tangmarg tehsil, about 47 km from Srinagar). Our 9 s 2024 clip of it got 2,568 views with no description. Freezing is not certain: say so, and check a fresh news report before making it
 - todo: Haridwar: why the Kumbh comes back, the planets behind the dates
 - todo: Chanderkhani / Naggar castle: the stone carried by bees (legend)
 - todo: Trilokinath, Pattan valley, Lahaul: a day out from Keylong (our page lahaul-valley); the temple is said to be holy to both Hindus and Buddhists: verify both traditions and the idol story in 2 non-travel-company sources first
