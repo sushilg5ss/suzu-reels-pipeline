@@ -30,7 +30,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 
 ## Story Shorts (Mon, Wed, Fri)
 - DONE 2026-12-21 qywlx3fvpvA: Malana: the village where you may not touch anything, and its own language (malana village is our no. 2 search term; others' Malana Shorts got 3.5 to 4 million views). Page malana-village; Alexander story only as a legend; tell the rules with respect
-- READY 2026-12-23 (made, not uploaded: Zapier upload throttled; files in episodes/2026-12-23-yts): Rohtang: what the name means and why the pass was feared (our no. 1 search term). Do not remake; upload the ready file (25 Dec 15:16-15:25 IST: Zapier throttled 3 more tries, nothing went up; check the uploads playlist first)
+- READY 2026-12-23 (made, not uploaded: Zapier upload throttled; files in episodes/2026-12-23-yts): Rohtang: what the name means and why the pass was feared (our no. 1 search term). Do not remake; upload the ready file (25 Dec 15:16-15:31 IST: Zapier throttled 4 more tries, nothing went up; check the uploads playlist first)
 - todo: Kuldhara: the village that emptied (27,100, Dec 74,000), legend vs what historians say
 - todo: Hidimba temple: why a demoness is worshipped, the footprint shrine (165,000)
 - todo: Himachal's sulphur village and hot water springs (a search term that already brings us views; find the exact place first)
