@@ -24,3 +24,9 @@ The YouTube upload limit allows only about 3 uploads a day, so the waiting Spiti
 - The film stays 720p (owner, 13:11). Do not upload the 1080p file.
 - YouTube Shorts: also throttled at 13:52 and 16:31. Next tries today 18:30, 20:15, 22:07. Chrome on his computer is signed in to an account without access to the channel, and its upload tool takes files only up to 3.8 MB, so that route does not work.
 - YouTube Shorts: also throttled at 18:32 and 20:16 (reel 4 is already on Instagram and Facebook, not reposted). Next try 22:07.
+
+## DONE 25 Dec 22:20
+- All 4 Shorts are public on YouTube: IO4Romynf_k, dtyR5oXCr5w, vGz1VehrnE4, k_TeCYVFvFQ (owner picked the files in Studio; metadata and covers by API). Never upload them again.
+- Film replaced by 1080p: https://youtu.be/c4GlLTQLuZE . Old 720p bXwcc757r8Q is unlisted (owner's choice). New link is in the Shorts and the 4 Facebook captions (edit with PAGEID_POSTID, the reel id alone does not change the text).
+- The 26, 27, 28 Dec 13:36 reminders are free for the waiting Spiti Shorts 2, 3, 4 on YouTube only.
+- Upload route that works: put the file in his Downloads (device_commit_files, up to 400 MB), open Studio > Upload in his Chrome, he picks the file, then set everything by API.
