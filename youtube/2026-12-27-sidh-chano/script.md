@@ -1,6 +1,6 @@
 # चौथा युग: बाबा सिद्ध चानो की कथा (YouTube film, 16:9, 1080p, about 5:35)
 
-Status: draft 1 for Sushil's review. No video clip made yet.
+Status: film finished 27 Dec 2026 (5:14), waiting for review. Not published.
 On screen at 0:00: "हिमाचल की लोककथा और मान्यता पर आधारित | दृश्य AI से बनाए गए हैं"
 Rules: folk-belief wording, no caste words, no Luna curse, no animal offering, no blood, Baba and Krishna equal in dignity.
 Running idea 1: "चौथा युग". Running idea 2: bells. Kansa tore the tongues out of the temple bells; they ring again at the blessing, and again at the temple today.
