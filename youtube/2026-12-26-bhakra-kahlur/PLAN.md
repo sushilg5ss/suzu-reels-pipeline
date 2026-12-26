@@ -7,3 +7,4 @@
   - 1 "जिस दिन पूरा शहर डूब गया": https://www.instagram.com/reel/Dha8l4LBYeA/ , https://www.facebook.com/reel/1229983999593806/
   - 2 "अंदर क्या फटा?": https://www.instagram.com/reel/Dha87UTMhKG/ , https://www.facebook.com/reel/2216579772581558/
   - YouTube: Zapier upload throttled at 23:28 and 23:33. Retry 27 Dec 09:07 (1) and 18:37 (2). Check the uploads playlist first.
+- Boost asked by the owner 26 Dec 23:36: campaign 52623844978195, ₹400 lifetime pool, both reels, Instagram + Facebook, Himachal only, 27 Dec 06:00 to 28 Dec 06:00 (Facebook gets at least ₹100).
