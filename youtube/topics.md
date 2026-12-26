@@ -25,12 +25,13 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 - todo: Delhi to Manali: bus, car, train + cab, which is best (90,500 + 40,500), page delhi-to-manali-route
 - todo: Kalka to Shimla toy train: ticket, timing, best seat (33,100, Dec 49,500). Wait: Kalka section shut till 20 Jan 2027, check the status page first
 - todo: Jammu to Srinagar by Vande Bharat: 26401 Jammu Tawi 06:20 to Srinagar 11:10 (not Tue), 26403/26404 (not Wed), halts Katra, Reasi, Banihal, Chenab bridge, winter delays on Banihal-Budgam (trains cut on 22 Dec 2026 by snow); a 3rd pair 26407/26408 via Udhampur was announced on 16 Dec 2026 (AIR): confirm it runs and check fares on IRCTC first (The Federal 30 Apr 2026, AIR); page kashmir-trip-cost
+- todo (Jan to mid-March): Sethan + Hamta igloo stay near Manali: Sethan about 11 km from Manali, igloos built from December and used till about the third week of March, nights -15 C or lower (ANI via Deccan Herald 5 Feb 2026); about 9,000 ft, 20+ igloos in Feb 2026, about Rs 11,000 per couple with meals and snow activities as quoted by local operators, road from the Allain Duhangan project (Tribune 14 Feb 2026). Check this season's start and price again; never name an igloo company; never promise snow
 - todo (April): Rohtang Pass 2027: opening, permit, cost (201,000, June 550,000), our strongest search term
 - todo (April): Himachal 7 to 10 day plan for families (himachal pradesh tourist places 60,500)
 
 ## Story Shorts (Mon, Wed, Fri)
 - DONE 2026-12-21 qywlx3fvpvA: Malana: the village where you may not touch anything, and its own language (malana village is our no. 2 search term; others' Malana Shorts got 3.5 to 4 million views). Page malana-village; Alexander story only as a legend; tell the rules with respect
-- READY 2026-12-23 (made, not uploaded: Zapier upload throttled; files in episodes/2026-12-23-yts): Rohtang: what the name means and why the pass was feared (our no. 1 search term). Do not remake; upload the ready file (25 Dec 15:16-15:31 IST: Zapier throttled 4 more tries, nothing went up; check the uploads playlist first)
+- DONE 2026-12-26 zFLkyjm4PFk: Rohtang: what the name means and why the pass was feared (made 23 Dec; uploaded 26 Dec after 2 throttled days)
 - todo: Kuldhara: the village that emptied (27,100, Dec 74,000), legend vs what historians say
 - todo: Hidimba temple: why a demoness is worshipped, the footprint shrine (165,000)
 - todo: Himachal's sulphur village and hot water springs (a search term that already brings us views; find the exact place first)
