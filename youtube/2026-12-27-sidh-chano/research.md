@@ -31,3 +31,8 @@ Omni 1.2 Flash 360p 1 cr/s, 720p 3 cr/s; Veo 3.1 Lite 10 cr per clip (4-8 s, 720
 
 ## Sources
 divyahimachal.com 2017/08 and 2021/12; devbhumidarshanhp.in; dharmastha.blogspot.com 2016/12; hi.wikipedia चाणूर; m.himachal.punjabkesari.in 2080067; tripoto; sahityakunj.net/books/read/2/15; books.google id=wGf5DwAAQBAJ; support.google.com/flow/answer/16526234
+
+## Look study (watched frames, learn the craft only, never copy characters/sets)
+k-Zcs9svu1w (Kishkindha, 1:41): almost no fighting. Low-angle hero walks towards camera, huge gate/valley with tiny people, still faces filling the frame, one leap off a cliff; cold blue-black background, warm skin light; bark/stone/fur skin texture; some parts change picture about every half second.
+JuGjdXxzzVs (Dundubhi vs Vali, 13:15): fight told by charge, one grab, throw, dust, tree hit, eye close-up, result. Very few frames with both bodies locked.
+Character ideas (original): Baba = slate-stone skin, thin gold root lines, topknot fading into clouds; Kansa = black metal and cold; Krishna = traditional, calm, light; Shiva = mountain-size shape in snow; Luna = sunrise gold; mice of smoke, birds of light, river of ants, ember-feathered roosters.
