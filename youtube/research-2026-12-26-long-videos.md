@@ -25,3 +25,16 @@ Entry bar for ads: 4,000 hours until 31 Jan 2027, 8,000 from 1 Feb 2027.
 1. Tunnel 33 / Colonel Barog as a detective story. 2. Atal Tunnel, the promise between two friends. 3. A winter day in Komic/Kibber at minus 30.
 4. Malana complete film. 5. Living root bridges, Meghalaya.
 Voice: ElevenLabs has about 500 free credits after the daily reels until 13 Jan, so narrate with the owner's own Flow avatar voice.
+
+## Second round, 26 Dec evening (owner asked for more research)
+- Parwanoo cable car rescue, 13 to 15 Oct 1992: a 67 s Hindi Short (Moment Zero, 3 Dec 2026) has 80.3 lakh views; a Telugu one 6.1 lakh in 2 days. LONG films: 11.9 lakh
+  (Dec 2024, channel with 3.5 lakh subs), but two new Hindi ones from this month have 260 and 206 views. So: Short/reel first, long only if the Short works.
+  Facts agree: cable broke 13 Oct 15:30, 10 tourists, Maj Ivan Crasto lowered from Mi-17, 5 lifted on 14 Oct, he stayed the night in the car, rest out by 10:00 on 15 Oct. Kirti Chakra.
+  Tribune and DT Next say the operator died. Height differs by source (1,300 / 1,500 ft). Do not name the resort: it is a hospitality company.
+- Silkyara: ten long Hindi films, nearly all under 5,000. Avoid.
+- Fort treasure, long films by small channels: Jaigarh 4.67 lakh (channel with 413 subs), Gwalior 2.77 and Raigarh 2.61 lakh (3,770 subs), Gwalior 81,286 in 13 days.
+  Kangra fort: 1.53 lakh in Aug 2026 (13:29, channel with 1,580 subs); two weaker ones 826 and 191. "kangra fort" 27,100 searches a month.
+  Legend: 21 treasure wells, 8 taken by Mahmud (1009), 5 by the British, 8 not found. Wikipedia: whether the 1009 fort was Kangra is not settled. Fort broken by the 4 Apr 1905 earthquake.
+- AN-12 lost near Rohtang, 7 Feb 1968, 102 on board, first body 2003, four more 29 Sep 2024: moving story, but new clips have 66 to 3,126 views (one 2024 Short 4.4 lakh). Keep as a reel for 7 Feb 2027.
+- Chail / Scandal Point: all under 3,600 views. Drop.
+New order: long film 1 Kangra fort treasure, 2 Tunnel 33, 3 Atal Tunnel; reel now Parwanoo.
