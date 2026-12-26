@@ -38,3 +38,14 @@ Voice: ElevenLabs has about 500 free credits after the daily reels until 13 Jan,
 - AN-12 lost near Rohtang, 7 Feb 1968, 102 on board, first body 2003, four more 29 Sep 2024: moving story, but new clips have 66 to 3,126 views (one 2024 Short 4.4 lakh). Keep as a reel for 7 Feb 2027.
 - Chail / Scandal Point: all under 3,600 views. Drop.
 New order: long film 1 Kangra fort treasure, 2 Tunnel 33, 3 Atal Tunnel; reel now Parwanoo.
+
+## Third round: topics that suit our own renderer (owner asked: research your strongest area)
+Strong: real-terrain 3D flights, maps, water, snow, fire, light, numbers, own score. Weak: talking people, faces, battles (needs Flow). Dam and tunnel cutaways not built before: make a 20 to 30 s sample first.
+- Bhakra, long films 2026: canal 6.43 lakh (channel 4,130 subs), "if the dam broke" 3.15 lakh (1.12 lakh subs), how it was built 2.91 lakh (1,610 subs), "371 villages drowned" 1.42 lakh (89,100 subs).
+  A new one of 24 Dec has 42 views. "bhakra dam" 135,000 searches a month. Videos titled only "submerged Bilaspur" stay small (most under 8,000), so Bhakra must lead the title.
+- River systems in 3D maps: Brahmaputra 21 lakh, Godavari 2.3 lakh, Ganga 2.2 lakh, Indus 84,082. (Owner turned down the Ganga idea.)
+- Atal Tunnel 3D now 15.8 lakh.
+Pick: "The town the Bhakra dam swallowed". Facts to settle first: year of flooding (1954, late 1950s and 1964 all appear), number of villages (371 affected or submerged, 256), temples (28, 8 still seen).
+Story points with sources: Slocum started as a steel mill labourer (Wikipedia); hoist chamber burst Aug 1959 with the reservoir full, galleries and left power house flooded (Tribune);
+Slocum died 1961, opened by Nehru 22 Oct 1963 (Tribune); ruins come out every winter (Outlook Traveller). No dam-break scare. Ask the owner's Ghumarwin team for phone clips of the temples.
+Order now: 1 Bhakra, 2 Atal Tunnel, 3 Tunnel 33. Kangra fort needs kings and battles, so later with Flow.
