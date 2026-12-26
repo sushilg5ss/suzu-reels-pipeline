@@ -81,10 +81,17 @@ Audience: Gujarat, Delhi-NCR, Rajasthan, MP, Maharashtra; 18–44; families. Fav
 cd suzu-reels && git pull
 git config user.name "Sushil Kumar"; git config user.email "sushil@suzutravels.com"   # owner's rule for all commits
 date "+%Y-%m-%d %H:%M %Z"; TZ=Asia/Kolkata date "+IST %Y-%m-%d %H:%M"
-tail -n 15 log/runs.csv; cat log/strategy.md; ls log/ | tail -n 5
+tail -n 15 log/runs.csv; cat log/daily_brief.md; cat log/strategy.md; ls log/ | tail -n 5
 python3 -c "import PIL; print(PIL.__version__)"; ffmpeg -version | head -1
 ```
 Episode folder: `episodes/YYYY-MM-DD-<slot>/` (IST date).
+
+**Daily brief (owner's rule, 26 Dec 2026):** `log/daily_brief.md` is written every night by the nightly report from the
+latest numbers: what is working, what is not, and what each slot should do next. Use it to choose today's topic angle,
+hook and format. Where it differs from `log/strategy.md`, the brief wins (it is newer). It never overrides the fixed
+rules, the facts rules or the quality gates, and real breaking news still comes first. If the brief is older than
+2 days, treat it as a hint only. In the `notes` column of `log/runs.csv`, say in a few words which brief point you
+followed (or why you did not).
 
 ## Step 2 — research (facts only)
 
@@ -261,13 +268,20 @@ middle and end and look at them; open `cover.jpg` — it must be bright, readabl
 2. Pause ads in ad set 52619801900595 for reels older than 48 h.
 3. Write `log/report-YYYY-MM-DD.md`: per reel views, reach, likes, comments, shares, saves; spend and cost per
    engagement; best and worst topic/slot; followers change. Commit and push.
-4. Sundays: add a weekly analysis — which slot/topic types win, what to do more/less next week (write it into
+4. **Every night: rewrite `log/daily_brief.md`** (overwrite it; the reel runs read it in Step 1 the next day). Keep it
+   short and specific, based only on the numbers just collected: header line "For: <tomorrow's date> · Based on:
+   report-<date>.md"; **What is working** and **What is not working** (3–4 bullets each, with the reel and its views,
+   shares, shares per 1k reach); **What to do tomorrow** with one concrete bullet each for am, pm and gyaan (name
+   tomorrow's gyaan pillar by weekday), plus any rule for every slot; **Audience asks** (content ideas or questions from
+   comments). Suggest angles and formats, never invent facts; the reel run still researches and verifies everything.
+   Commit it together with the report.
+5. Sundays: add a weekly analysis — which slot/topic types win, what to do more/less next week (write it into
    `log/strategy.md` so the reel runs read it in Step 1), and whether organic reach is strong enough to suggest
    lowering the ₹200/day budget (only *suggest*; the owner changes budgets).
-5. Growth checks (owner's goal, 14 Dec 2026: grow @suzutravels, the FB page and YouTube with useful + fun content):
+6. Growth checks (owner's goal, 14 Dec 2026: grow @suzutravels, the FB page and YouTube with useful + fun content):
    per slot (am / pm / gyaan) and per gyaan pillar, shares per 1,000 reach and saves per 1,000 reach; follower
    change; name any reel that got 3,000+ views and 50+ shares in its first 6 h as a candidate for an extra boost
    (suggest only). List comments that ask a question (trip, price, booking, travel agents) so the team can reply —
    never reply automatically. Sundays: a gyaan pillar weak for 4 weeks (under half the series' average shares) →
    replace it in RUNBOOK "Slot gyaan" with a new pillar and say so.
-6. Send the owner a short summary message. If a Meta or ElevenLabs connection is failing, say exactly what to reconnect.
+7. Send the owner a short summary message. If a Meta or ElevenLabs connection is failing, say exactly what to reconnect.

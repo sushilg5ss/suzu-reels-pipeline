@@ -1,4 +1,4 @@
-# Content strategy notes (updated weekly by the nightly report task)
+# Content strategy notes (weekly review by the nightly report task; the daily brief is in log/daily_brief.md)
 
 - Start: 2 reels/day (am bulletin 07:40 IST, pm travel update 18:40 IST), boost ₹200/day shared across newest reels.
 - What has worked before: "familiar place + hidden fact" hooks (Kanyakumari 485k views, Shrikhand 270k), number-led news hooks.
