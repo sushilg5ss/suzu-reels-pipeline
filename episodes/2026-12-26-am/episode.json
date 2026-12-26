@@ -1,0 +1,33 @@
+{
+  "date_label": "26 दिसंबर 2026",
+  "brand": ["हिमाचल", "स्नो बुलेटिन"],
+  "ticker": ["हिमाचल में 170 से ज़्यादा सड़कें बंद, लाहौल-स्पीति में 156", "कुकुमसेरी 6.2, कोकसर 5.2 सेंटीमीटर बर्फ़", "आज लाहौल और उदयपुर में स्कूल बंद", "28 दिसंबर तक भारी बर्फ़ का ऑरेंज अलर्ट", "कश्मीर: कल सारी उड़ानें रद्द, गुलमर्ग माइनस 9"],
+  "no_captions_from": 66.04,
+  "impacts": [0.72, 11.56, 14.32, 31.56, 39.36, 44.6, 56.4],
+  "cover": {"bg": "img:koksar_road_barrier_snow_walls_orange_beacon_sunrise_lowangle", "kicker": "आज-कल भारी बर्फ़", "title": ["170+ सड़कें", "बंद!"], "highlight": "27-28 सबसे भारी", "date": "26 दिसंबर 2026"},
+  "end": {"line": "कल सुबह फिर ताज़ा बुलेटिन"},
+  "scenes": [
+    {"t": 0, "kind": "hook", "bg": "img:koksar_road_barrier_snow_walls_orange_beacon_sunrise_lowangle", "bg_opts": {"dim": 0.3, "z0": 1.22, "z1": 1.04, "f0": [0.6, 0.75], "f1": [0.5, 0.5]}, "snow": true,
+     "params": {"badge": "क्रिसमस के बाद", "line1": "हिमाचल में", "line2": "सड़कें बंद", "line2_at": 1.92, "counter": {"at": 0.72, "value": 170, "suffix": "+", "label": "और भारी बर्फ़ अभी बाकी"}, "pill": {"at": 3.12, "text": "सबसे भारी: 27-28 दिसंबर", "color": "red"}}},
+    {"t": 5.77, "kind": "title", "bg": "img:rohtang_snow_walls_noon_aerial", "bg_opts": {"dim": 0.36, "z0": 1.05, "z1": 1.2, "f0": [0.3, 0.5], "f1": [0.7, 0.5]}, "snow": false,
+     "params": {"title": "सुबह का स्नो बुलेटिन", "subtitle": "क्रिसमस के बाद", "date_line": "सुज़ू ट्रैवल्स | 26 दिसंबर 2026"}},
+    {"t": 8.75, "kind": "big_number", "bg": "img:lahaul_yellow_snow_blower_noon_lowangle", "bg_opts": {"dim": 0.4, "blur": 2, "z0": 1.2, "z1": 1.05, "f0": [0.5, 0.3], "f1": [0.5, 0.7]}, "snow": true,
+     "params": {"tag": "अकेले लाहौल-स्पीति", "tag_color": "red", "at": 11.56, "value": 156, "label": "सड़कें बंद", "sub": "पूरे हिमाचल में 170 से ज़्यादा, 2 राष्ट्रीय राजमार्ग भी", "source": "स्रोत: राज्य आपदा प्रबंधन केंद्र (पीटीआई, 25 दिसंबर 2026)"}},
+    {"t": 13.48, "kind": "bars", "bg": "img:keylong_icicles_prayerflags_dawn", "bg_opts": {"dim": 0.45, "blur": 3, "z0": 1.08, "z1": 1.08, "f0": [0.7, 0.5], "f1": [0.3, 0.5]}, "snow": true,
+     "params": {"tag": "ताज़ा बर्फ़", "tag_color": "blue", "panel_title": "क्रिसमस पर कितनी बर्फ़ गिरी", "unit": "सेमी", "items": [{"at": 14.32, "label": "कुकुमसेरी", "value": 6.2}, {"at": 16.68, "label": "कोकसर", "value": 5.2}, {"at": 18.76, "label": "हांसा", "value": 5}], "max": 7, "footnote": {"at": 20.36, "text": "अटल टनल, सोलंग, कोठी भी सफ़ेद"}, "source": "स्रोत: मौसम विभाग के आँकड़े (पीटीआई, 25 दिसंबर 2026)"}},
+    {"t": 23.6, "kind": "cards", "bg": "img:udaipur_lahaul_snowbound_school_blue_roof_prayerflags_bluehour", "bg_opts": {"dim": 0.36, "z0": 1.04, "z1": 1.22, "f0": [0.5, 0.75], "f1": [0.45, 0.6]}, "snow": true,
+     "params": {"tag": "आज 26 दिसंबर", "tag_color": "orange", "items": [{"at": 25.2, "title": "स्कूल बंद", "sub": "लाहौल और उदयपुर उपमंडल", "icon": "warn", "color": "orange"}, {"at": 28.08, "title": "हिमस्खलन अलर्ट", "sub": "2700 मीटर से ऊपर, आज शाम 5 बजे तक", "icon": "warn", "color": "red"}], "source": "स्रोत: उपायुक्त लाहौल-स्पीति, डीजीआरई (पीटीआई, 25 दिसंबर 2026)"}},
+    {"t": 29.96, "kind": "statement", "bg": "img:storm_clouds_valley", "bg_opts": {"dim": 0.4, "z0": 1.2, "z1": 1.04, "f0": [0.4, 0.5], "f1": [0.6, 0.5]}, "snow": true,
+     "params": {"lines": [{"at": 30.08, "text": "मौसम केंद्र शिमला", "size": 56, "pill": "blue", "y": 440}, {"at": 31.56, "text": "28 दिसंबर तक", "size": 110, "color": "yellow", "y": 620}, {"at": 32.8, "text": "भारी से बहुत भारी बर्फ़", "size": 76, "color": "white", "y": 790}, {"at": 34.68, "text": "ऑरेंज अलर्ट", "size": 64, "pill": "orange", "y": 960}], "source": "स्रोत: मौसम केंद्र शिमला (पीटीआई, 25 दिसंबर 2026)"}},
+    {"t": 35.96, "kind": "cards", "bg": "img:sonamarg_road_barrier_plough_snowfall_bluehour", "bg_opts": {"dim": 0.38, "blur": 1, "z0": 1.06, "z1": 1.2, "f0": [0.65, 0.4], "f1": [0.4, 0.55]}, "snow": true,
+     "params": {"tag": "कश्मीर", "tag_color": "red", "items": [{"at": 37.2, "title": "सारी उड़ानें रद्द", "sub": "श्रीनगर हवाई अड्डा, 25 दिसंबर", "icon": "warn", "color": "orange"}, {"at": 38.36, "title": "गुलमर्ग माइनस 9 डिग्री", "sub": "श्रीनगर भी शून्य से नीचे", "icon": "flake", "color": "ice"}, {"at": 40.56, "title": "मुग़ल रोड, ज़ोजिला बंद", "sub": "बर्फ़ के कारण", "icon": "warn", "color": "orange"}], "source": "स्रोत: मौसम केंद्र श्रीनगर (पीटीआई, 26 दिसंबर 2026)"}},
+    {"t": 42.65, "kind": "plan", "bg": "img:dalhousie_red_roof_church_snowfall_bluehour_lowangle", "bg_opts": {"dim": 0.4, "z0": 1.2, "z1": 1.05, "f0": [0.5, 0.65], "f1": [0.5, 0.4]}, "snow": true,
+     "params": {"badge": "सुज़ू का प्लान", "question": {"at": 43.79, "text": "सबसे भारी दिन (अनुमान)"}, "box": {"at": 44.6, "top": "इन दो दिन बचिए", "big": "27-28", "bottom": "ऊँची सड़कों से दूरी"}, "chips": [{"at": 48.64, "icon": "warn", "text": "लाहौल"}, {"at": 49.32, "icon": "warn", "text": "चंबा"}]}},
+    {"t": 51.56, "kind": "fact", "bg": "img:manali_town_aerial_fresh_snow_clear_blue_sky_noon", "bg_opts": {"dim": 0.32, "z0": 1.04, "z1": 1.2, "f0": [0.35, 0.6], "f1": [0.6, 0.45]}, "snow": false,
+     "params": {"badge": "अनुमान", "line": {"at": 51.56, "text": "29 दिसंबर से धूप"}, "big": {"at": 55.84, "text": "-9°"}, "sub": {"at": 55.17, "text": "मनाली में कड़ी ठंड"}, "card": {"at": 57.16, "icon": "sun", "title": "न्यू ईयर से पहले", "text": "ताज़ा बर्फ़ और खुला आसमान"}, "source": "स्रोत: नॉर्वे मौसम मॉडल का अनुमान (26 दिसंबर 2026)"}},
+    {"t": 60.76, "kind": "promo", "bg": "img:solang_orange_4x4_chains_queue_noon", "bg_opts": {"dim": 0.4, "z0": 1.2, "z1": 1.05, "f0": [0.65, 0.5], "f1": [0.35, 0.5]}, "snow": false,
+     "params": {"head": "चेन रखिए, रात को नहीं", "pill": {"at": 63.36, "text": "न्यू ईयर ट्रिप?"}, "card": {"at": 64.36, "text": "सुज़ू ट्रैवल्स को कॉल कीजिए"}}},
+    {"t": 66.04, "kind": "cta", "bg": "img:narkanda_orchards_first_snow_golden_aerial", "bg_opts": {"dim": 0.34, "z0": 1.05, "z1": 1.22, "f0": [0.5, 0.6], "f1": [0.5, 0.4]}, "snow": true,
+     "params": {"line1": "फ़ॉलो कीजिए", "line2": {"at": 67.02, "text": "और ये रील भेजिए"}, "follow_at": 66.04, "share": {"at": 67.4, "top": "उस दोस्त को", "bottom": "जो पहाड़ जा रहा है"}}}
+  ]
+}
