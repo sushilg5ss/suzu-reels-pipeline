@@ -1,6 +1,6 @@
 # चौथा युग: publish notes (NOT published; waits for Sushil's yes)
 
-Film: 5:14, 1920x1080, 24 fps, -14 LUFS. Files live outside the repo (/home/claude/chano). Thumbnail text: "22 दिन तक / श्रीकृष्ण से लड़ता रहा ये देवता".
+Film: 5:14, 1920x1080, 24 fps, -14 LUFS. Files live outside the repo (/home/claude/chano). Thumbnail: Nano Banana picture with my own Hindi lettering (build/thumb2.py). Recommended = scales of justice: "कलियुग के न्याय के देवता / बाबा सिद्ध चानो की कथा". Two spare options.
 
 ## Title
 श्रीकृष्ण से 22 दिन लड़ने वाला देवता | बाबा सिद्ध चानो की कथा | Baba Sidh Chano Story
