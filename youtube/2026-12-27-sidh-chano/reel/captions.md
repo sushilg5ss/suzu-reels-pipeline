@@ -1,4 +1,6 @@
-# Reel "कलियुग के न्याय के देवता" (80 s, 1080x1920). NOT POSTED until Sushil approves.
+# Reel "कलियुग के न्याय के देवता" (80 s, 1080x1920).
+
+**POSTED 27 Dec 2026 03:30 IST** Instagram https://www.instagram.com/reel/DhbX6LSvges/ | Facebook https://www.facebook.com/reel/3888363321322273/ (never repost). Boost campaign 52623857290995, ₹1000, 27 Dec 07:00 to 28 Dec 07:00. YouTube Short: not yet.
 Cover: chautha-yug-reel-cover.jpg. Instagram collaborator: @sushil.suzu. Full film: https://youtu.be/gq2sMs7jUJM
 
 ## Instagram
