@@ -3,3 +3,7 @@
 - Thumbnail chosen by the owner: "डूबा शहर 65 साल से" (thumb.jpg).
 - YouTube only so far; not posted on Instagram or Facebook.
 - Upload route that worked: the full 357 MB file through filebin and the Zapier upload action.
+- Two vertical reels (54 s and 65 s, voice cut from the film, no new speech), posted 26 Dec 2026, about 23:25 to 23:35 IST:
+  - 1 "जिस दिन पूरा शहर डूब गया": https://www.instagram.com/reel/Dha8l4LBYeA/ , https://www.facebook.com/reel/1229983999593806/
+  - 2 "अंदर क्या फटा?": https://www.instagram.com/reel/Dha87UTMhKG/ , https://www.facebook.com/reel/2216579772581558/
+  - YouTube: Zapier upload throttled at 23:28 and 23:33. Retry 27 Dec 09:07 (1) and 18:37 (2). Check the uploads playlist first.
