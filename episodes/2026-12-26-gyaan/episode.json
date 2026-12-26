@@ -1,0 +1,271 @@
+{
+ "date_label": "26 दिसंबर 2026",
+ "series": "ghumakkad-gyaan",
+ "brand": [
+  "घुमक्कड़",
+  "ज्ञान"
+ ],
+ "ticker": [],
+ "music": "travel_upbeat.mp3",
+ "no_captions_from": 44.07,
+ "impacts": [
+  2.56,
+  16.96,
+  34.2,
+  39.84
+ ],
+ "end": {
+  "line": "रोज़ नया घुमक्कड़ ज्ञान"
+ },
+ "cover": {
+  "bg": "img:cover_rani_ki_vav_aerial",
+  "kicker": "घुमक्कड़ ज्ञान",
+  "title": [
+   "ये जगह आपकी",
+   "जेब में है!"
+  ],
+  "highlight": "पहचानो कहाँ है?",
+  "date": ""
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:rani_ki_vav_drone_corridor_golden_aerial",
+   "bg_opts": {
+    "dim": 0.22,
+    "z0": 1.0,
+    "z1": 1.12,
+    "f0": [
+     0.5,
+     0.35
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ]
+   },
+   "params": {
+    "badge": "घुमक्कड़ क्विज़",
+    "line1": "ये जगह शायद",
+    "line2": "आपकी जेब में है!",
+    "line2_at": 2.16,
+    "pill": {
+     "at": 3.82,
+     "text": "4 सुराग, 1 जगह!",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "t": 5.19,
+   "kind": "cards",
+   "bg": "img:rani_ki_vav_carved_wall_deities_noon_lowangle",
+   "bg_opts": {
+    "dim": 0.35,
+    "z0": 1.25,
+    "z1": 1.05,
+    "f0": [
+     0.5,
+     0.75
+    ],
+    "f1": [
+     0.5,
+     0.55
+    ]
+   },
+   "params": {
+    "tag": "सुराग 1",
+    "tag_color": "orange",
+    "items": [
+     {
+      "at": 6.4,
+      "title": "करीब 1,000 साल पुरानी",
+      "sub": "11वीं सदी की बनी",
+      "icon": "sun",
+      "color": "yellow"
+     },
+     {
+      "at": 8.96,
+      "title": "एक रानी ने बनवाई",
+      "sub": "अपने राजा की याद में",
+      "icon": "pin",
+      "color": "ice"
+     }
+    ],
+    "source": "स्रोत: यूनेस्को, विकिपीडिया, बिज़नेस स्टैंडर्ड"
+   }
+  },
+  {
+   "t": 12.22,
+   "kind": "big_number",
+   "bg": "img:rani_ki_vav_drone_corridor_golden_aerial",
+   "bg_opts": {
+    "dim": 0.36,
+    "blur": 1,
+    "z0": 1.45,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.72
+    ],
+    "f1": [
+     0.5,
+     0.62
+    ]
+   },
+   "params": {
+    "tag": "सुराग 2",
+    "tag_color": "orange",
+    "at": 16.96,
+    "value": 7,
+    "label": "मंज़िल सीढ़ियाँ",
+    "sub": "ज़मीन के ऊपर नहीं, नीचे!",
+    "card": {
+     "at": 18.24,
+     "icon": "check",
+     "top": "बड़ी मूर्तियाँ",
+     "bottom": "500 से ज़्यादा",
+     "color": "yellow"
+    },
+    "banner": {
+     "at": 20.88,
+     "text": "इसे \"उल्टा मंदिर\" भी कहते हैं"
+    },
+    "source": "स्रोत: यूनेस्को, विकिपीडिया"
+   }
+  },
+  {
+   "t": 22.47,
+   "kind": "split",
+   "bg": "img:rani_ki_vav_buried_silt_pillars_dawn_wide",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.05,
+    "z1": 1.2,
+    "f0": [
+     0.3,
+     0.55
+    ],
+    "f1": [
+     0.65,
+     0.55
+    ]
+   },
+   "params": {
+    "tag": "सुराग 3",
+    "tag_color": "orange",
+    "left": {
+     "name": "पहले",
+     "color": "orange"
+    },
+    "right": {
+     "name": "1980 का दशक",
+     "color": "green"
+    },
+    "items": [
+     {
+      "at": 24.4,
+      "side": "l",
+      "text": "नदी में बाढ़"
+     },
+     {
+      "at": 26.76,
+      "side": "l",
+      "text": "मिट्टी में दबी"
+     },
+     {
+      "at": 28.16,
+      "side": "l",
+      "text": "सदियों तक"
+     },
+     {
+      "at": 30.56,
+      "side": "r",
+      "text": "खुदाई हुई"
+     },
+     {
+      "at": 32.08,
+      "side": "r",
+      "text": "फिर दिखी!"
+     }
+    ],
+    "source": "स्रोत: यूनेस्को, विकिपीडिया, डेक्कन हेराल्ड"
+   }
+  },
+  {
+   "t": 32.96,
+   "kind": "board",
+   "bg": "img:rani_ki_vav_carved_wall_deities_noon_lowangle",
+   "bg_opts": {
+    "dim": 0.38,
+    "blur": 2,
+    "z0": 1.1,
+    "z1": 1.35,
+    "f0": [
+     0.6,
+     0.4
+    ],
+    "f1": [
+     0.4,
+     0.45
+    ]
+   },
+   "params": {
+    "tag": "आख़िरी सुराग",
+    "tag_color": "red",
+    "boards": [
+     {
+      "at": 34.2,
+      "text": "2014",
+      "label": "यूनेस्को विश्व धरोहर",
+      "y": 600
+     }
+    ],
+    "ticket": {
+     "at": 37.6,
+     "top": "2018 से छपी है...",
+     "text": "लैवेंडर नोट पर!"
+    },
+    "stamp": {
+     "at": 42.52,
+     "text": "जेब चेक करो!",
+     "y": 870
+    },
+    "source": "स्रोत: भारतीय रिज़र्व बैंक, यूनेस्को"
+   }
+  },
+  {
+   "t": 44.07,
+   "kind": "cta",
+   "bg": "img:rani_ki_vav_drone_corridor_golden_aerial",
+   "bg_opts": {
+    "dim": 0.4,
+    "blur": 2,
+    "z0": 1.2,
+    "z1": 1.05,
+    "f0": [
+     0.5,
+     0.5
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ]
+   },
+   "params": {
+    "line1": "पहचान लिया?",
+    "line2": {
+     "at": 45.08,
+     "text": "नाम कमेंट में लिखिए"
+    },
+    "follow_at": 46.44,
+    "share": {
+     "at": 48.88,
+     "top": "जो नोट गिनता है, देखता नहीं —",
+     "bottom": "उस दोस्त को भेजिए"
+    }
+   }
+  }
+ ]
+}
