@@ -1,0 +1,17 @@
+@font-face{font-family:B;font-weight:500;src:url(../assets/fonts/Baloo2-500.ttf)}@font-face{font-family:B;font-weight:600;src:url(../assets/fonts/Baloo2-600.ttf)}@font-face{font-family:B;font-weight:700;src:url(../assets/fonts/Baloo2-700.ttf)}@font-face{font-family:B;font-weight:800;src:url(../assets/fonts/Baloo2-800.ttf)}
+*{box-sizing:border-box;margin:0;padding:0}html,body{width:1920px;height:1080px;overflow:hidden;background:#0A2E26}
+#root,#stage{position:relative;width:1920px;height:1080px;overflow:hidden;font-family:B,sans-serif;color:#fff;font-weight:700;line-height:1.25}
+#bg{position:absolute;inset:0;background:url(../assets/img/bg.jpg) center/cover}
+.sc{position:absolute;inset:0;overflow:hidden;visibility:hidden}.sc.green{background:url(../assets/img/bg.jpg) center/cover}
+.a{position:absolute;white-space:nowrap}.c{text-align:center}.g{color:#FFB82E}.r{color:#FF5D70}.i{color:#BEE6F2}.gr{color:#5FE0A0}
+.x{font-weight:800}.sb{font-weight:600}
+svg{position:absolute;overflow:visible}svg.f{left:0;top:0;width:1920px;height:1080px}
+.ph{position:absolute;background-size:cover;background-position:center;overflow:hidden}
+.pn{position:absolute;background:rgba(7,34,28,.93);border-radius:26px;overflow:hidden}
+.ln{border-left:10px solid #FFB82E}
+.pill{position:absolute;border-radius:99px;padding:8px 34px;white-space:nowrap;font-weight:800;line-height:1.35}
+.stamp{position:absolute;white-space:nowrap;font-weight:800;color:#FF3E57;border:12px solid #FF3E57;border-radius:22px;padding:6px 40px;background:rgba(255,246,236,.94);line-height:1.3}
+.rail{position:absolute;left:0;top:0;width:36px;height:1080px;overflow:hidden}
+.sh{text-shadow:0 5px 26px rgba(0,0,0,.65),0 2px 4px rgba(0,0,0,.5)}
+.fl{position:absolute;top:0;border-radius:50%;background:#fff}.rn{position:absolute;top:0;width:3px;background:#cfe9f5;border-radius:3px}
+#sweep{position:absolute;top:0;left:-300px;width:216px;height:1080px;overflow:hidden;visibility:hidden;box-shadow:0 0 60px rgba(0,0,0,.6)}

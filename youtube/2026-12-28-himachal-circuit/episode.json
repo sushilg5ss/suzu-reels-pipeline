@@ -1,0 +1,3424 @@
+{
+"chip": "हिमाचल 2027",
+"chapters": [
+{
+"title": "",
+"shots": [
+{
+"kind": "fly",
+"cue": "",
+"scene": {
+"geo": "man",
+"look": "gold",
+"ex": 1.35,
+"snl": 3300,
+"sna": 0.55,
+"det": 0.5,
+"fd": 3e-06,
+"cloud": [
+2700,
+0.24
+]
+},
+"cam": {
+"keys": [
+[
+0,
+77.165,
+32.3,
+15500,
+5200,
+352,
+1200,
+44
+],
+[
+1,
+77.15,
+32.335,
+9800,
+3300,
+344,
+1200,
+44
+]
+],
+"clear": 500
+}
+},
+{
+"kind": "hf",
+"cue": "कालका-शिमला की 10",
+"id": "hook",
+"items": [
+{
+"cue": "20 जनवरी",
+"k": "date"
+},
+{
+"cue": "मंडी से कुल्लू",
+"k": "road"
+},
+{
+"cue": "करीब 1 घंटे",
+"k": "one"
+},
+{
+"cue": "और अटल टनल",
+"k": "sissu"
+},
+{
+"cue": "कुछ हफ़्ते",
+"k": "closed"
+}
+],
+"credit": "Photo: UnpetitproleX / Wikimedia Commons (CC). एनिमेशन: Suzu Travels"
+},
+{
+"kind": "fly",
+"cue": "इसलिए आज 2027",
+"scene": {
+"geo": "hc",
+"look": "gold",
+"ex": 2.8,
+"snl": 4300,
+"sna": 0,
+"det": 0,
+"fd": 2.8e-07,
+"cloud": [
+3000,
+0.1
+]
+},
+"cam": {
+"keys": [
+[
+0,
+76.1,
+31.5,
+330000,
+300000,
+6,
+0,
+40
+],
+[
+1,
+76.2,
+31.75,
+205000,
+120000,
+2,
+0,
+40
+]
+]
+},
+"routes": [
+[
+"chandigarh>solan|solan>shimla|shimla>ghanahatti|ghanahatti>bilaspur|bilaspur>sundernagar|sundernagar>mandi|mandi>pandoh|pandoh>aut|aut>kullu|kullu>manali|manali>mandi|mandi>jogin|jogin>baijnath|baijnath>palampur|palampur>dharamshala|dharamshala>lahru|lahru>dalhousie|dalhousie>pathankot|pathankot>amritsar",
+[
+0.18,
+0.7,
+1.0
+],
+0,
+3.2
+]
+],
+"over": [
+{
+"kind": "hero",
+"text": "हिमाचल 2027",
+"sub": "10 दिन का पूरा सर्किट, नक्शे के साथ",
+"dt": 0.4
+}
+]
+}
+]
+},
+{
+"title": "पूरा सर्किट, नक्शे पर",
+"shots": [
+{
+"kind": "fly",
+"cue": "",
+"scene": {
+"geo": "hc",
+"look": "day",
+"ex": 2.8,
+"snl": 4300,
+"sna": 0,
+"det": 0,
+"fd": 2.8e-07,
+"cloud": [
+3000,
+0.1
+]
+},
+"cam": {
+"keys": [
+[
+0,
+76.2,
+31.45,
+215000,
+150000,
+0,
+0,
+40
+],
+[
+1,
+76.15,
+31.6,
+205000,
+135000,
+8,
+0,
+40
+]
+]
+},
+"prog": {
+"leg": "chandigarh>solan|solan>shimla|shimla>ghanahatti|ghanahatti>bilaspur|bilaspur>sundernagar|sundernagar>mandi|mandi>pandoh|pandoh>aut|aut>kullu|kullu>manali|manali>mandi|mandi>jogin|jogin>baijnath|baijnath>palampur|palampur>dharamshala|dharamshala>lahru|lahru>dalhousie|dalhousie>pathankot|pathankot>amritsar",
+"u0": 0.02,
+"u1": 0.93,
+"wd": 3.4
+},
+"labels": [
+{
+"at": "chandigarh",
+"name": "चंडीगढ़",
+"sub": "शुरुआत"
+},
+{
+"at": "shimla",
+"name": "शिमला",
+"sub": "2 रातें",
+"u0": 0.17
+},
+{
+"at": "manali",
+"name": "मनाली",
+"sub": "3 रातें",
+"u0": 0.42
+},
+{
+"at": "dharamshala",
+"name": "धर्मशाला",
+"sub": "1 रात",
+"u0": 0.64
+},
+{
+"at": "dalhousie",
+"name": "डलहौज़ी",
+"sub": "2 रातें",
+"u0": 0.76
+},
+{
+"at": "amritsar",
+"name": "अमृतसर",
+"sub": "1 रात",
+"u0": 0.88
+}
+]
+},
+{
+"kind": "fly",
+"cue": "5 शहर 9 रातें",
+"scene": {
+"geo": "hc",
+"look": "gold",
+"ex": 2.8,
+"snl": 4300,
+"sna": 0,
+"det": 0,
+"fd": 2.8e-07,
+"cloud": [
+3000,
+0.1
+]
+},
+"cam": {
+"keys": [
+[
+0,
+76.15,
+31.55,
+250000,
+170000,
+12,
+0,
+40
+],
+[
+1,
+76.15,
+31.55,
+235000,
+150000,
+24,
+0,
+40
+]
+]
+},
+"routes": [
+[
+"chandigarh>solan|solan>shimla|shimla>ghanahatti|ghanahatti>bilaspur|bilaspur>sundernagar|sundernagar>mandi|mandi>pandoh|pandoh>aut|aut>kullu|kullu>manali|manali>mandi|mandi>jogin|jogin>baijnath|baijnath>palampur|palampur>dharamshala|dharamshala>lahru|lahru>dalhousie|dalhousie>pathankot|pathankot>amritsar",
+[
+0.18,
+0.7,
+1.0
+],
+0,
+3.2
+]
+],
+"labels": [
+{
+"at": "chandigarh",
+"name": "चंडीगढ़"
+},
+{
+"at": "shimla",
+"name": "शिमला"
+},
+{
+"at": "manali",
+"name": "मनाली"
+},
+{
+"at": "dharamshala",
+"name": "धर्मशाला"
+},
+{
+"at": "dalhousie",
+"name": "डलहौज़ी"
+},
+{
+"at": "amritsar",
+"name": "अमृतसर"
+}
+],
+"over": [
+{
+"kind": "chip",
+"text": "915 किमी",
+"sub": "5 शहर, 9 रातें, 10 दिन"
+}
+]
+},
+{
+"kind": "fly",
+"cue": "मैं हूँ सुशील",
+"scene": {
+"geo": "kul",
+"look": "gold",
+"ex": 1.6,
+"snl": 4600,
+"sna": 0,
+"det": 0.2,
+"fd": 2e-06,
+"cloud": null
+},
+"cam": {
+"keys": [
+[
+0,
+76.72,
+31.38,
+30000,
+14000,
+320,
+0,
+42
+],
+[
+1,
+76.74,
+31.4,
+22000,
+9000,
+338,
+0,
+42
+]
+]
+},
+"labels": [
+{
+"at": [
+76.715,
+31.4467
+],
+"name": "घुमारवीं, बिलासपुर",
+"sub": "Suzu Travels का घर"
+}
+]
+},
+{
+"kind": "hf",
+"cue": "इस वीडियो में हर",
+"id": "promise",
+"items": [
+{
+"cue": "इस वीडियो में हर",
+"k": "a"
+},
+{
+"cue": "हर जगह की",
+"k": "b"
+},
+{
+"cue": "छोटे प्लान",
+"k": "c"
+},
+{
+"cue": "सही महीना",
+"k": "d"
+},
+{
+"cue": "और आख़िर में",
+"k": "e"
+},
+{
+"cue": "दिल्ली पुणे",
+"k": "f"
+},
+{
+"cue": "साथ में वो",
+"k": "g"
+}
+],
+"credit": "Photo: Ganesh Mohan T, Harvinder Chandigarh, Saad Faruque / Wikimedia Commons (CC). एनिमेशन: Suzu Travels, नक्शा: Sentinel-2 cloudless by EOX"
+}
+]
+},
+{
+"title": "दिल्ली और चंडीगढ़ से कैसे पहुँचें",
+"shots": [
+{
+"kind": "photo",
+"cue": "",
+"bg": [
+"chandigarh-junction-railway-station-scaled"
+],
+"label": {
+"title": "चंडीगढ़",
+"sub": "इस पूरे चक्कर का दरवाज़ा"
+}
+},
+{
+"kind": "hf",
+"cue": "दिल्ली से सुबह 5",
+"id": "train",
+"items": [
+{
+"cue": "8 बजकर 38",
+"k": "arr1"
+},
+{
+"cue": "ये मंगलवार",
+"k": "tue"
+},
+{
+"cue": "दूसरी है",
+"k": "t2"
+},
+{
+"cue": "और 10:59",
+"k": "arr2"
+},
+{
+"cue": "वहाँ से टैक्सी",
+"k": "taxi"
+}
+],
+"credit": "एनिमेशन: Suzu Travels"
+},
+{
+"kind": "fly",
+"cue": "सीधे सड़क से आना",
+"scene": {
+"geo": "hc",
+"look": "day",
+"ex": 2.8,
+"snl": 4300,
+"sna": 0,
+"det": 0,
+"fd": 2.8e-07,
+"cloud": [
+3000,
+0.1
+]
+},
+"cam": {
+"leg": "chandigarh>solan|solan>shimla",
+"keys": [
+[
+0,
+90000,
+50000,
+10,
+0,
+42
+],
+[
+1,
+60000,
+27000,
+34,
+0,
+42
+]
+],
+"lead": 0.08
+},
+"prog": {
+"leg": "chandigarh>solan|solan>shimla"
+},
+"labels": [
+{
+"at": "chandigarh",
+"name": "चंडीगढ़",
+"sub": "दिल्ली से 250 किमी"
+},
+{
+"at": "shimla",
+"name": "शिमला",
+"sub": "दिल्ली से 345 किमी",
+"u0": 0.4
+}
+],
+"over": [
+{
+"kind": "chip",
+"text": "345 किमी",
+"sub": "दिल्ली से शिमला, 7-8 घंटे"
+}
+]
+},
+{
+"kind": "photo",
+"cue": "लेकिन बुज़ुर्ग और",
+"bg": [
+"solan-ka-mausam-g-5",
+"solan-tourist-places-g-8"
+],
+"label": {
+"title": "ट्रेन + टैक्सी",
+"sub": "बुज़ुर्ग और बच्चों के लिए सबसे आरामदायक"
+}
+}
+]
+},
+{
+"title": "टॉय ट्रेन का सच",
+"shots": [
+{
+"kind": "photo",
+"cue": "",
+"bg": [
+"barog-dagshai-g-3"
+],
+"label": {
+"title": "कालका-शिमला टॉय ट्रेन",
+"sub": "96 किमी, यूनेस्को विश्व धरोहर"
+}
+},
+{
+"kind": "photo",
+"cue": "सफ़र सच में",
+"bg": [
+"barog-dagshai-hero-1"
+],
+"label": {
+"title": "बड़ोग स्टेशन"
+}
+},
+{
+"kind": "hf",
+"cue": "लेकिन 2 दिक़्क़तें",
+"id": "toy",
+"items": [
+{
+"cue": "पहली सीटें",
+"k": "one"
+},
+{
+"cue": "दूसरी अगस्त",
+"k": "two"
+},
+{
+"cue": "पुल नंबर 57",
+"k": "bridge"
+},
+{
+"cue": "तब से कालका",
+"k": "stop"
+},
+{
+"cue": "बार-बार आगे",
+"k": "again"
+}
+],
+"credit": "Photo: Amitabha Gupta / Wikimedia Commons (CC). एनिमेशन: Suzu Travels"
+},
+{
+"kind": "fly",
+"cue": "अभी ट्रेन सिर्फ़",
+"scene": {
+"geo": "shm",
+"look": "day",
+"ex": 1.5,
+"snl": 4600,
+"sna": 0,
+"det": 0.3,
+"fd": 3e-06
+},
+"cam": {
+"keys": [
+[
+0,
+77.08,
+30.93,
+42000,
+24000,
+20,
+0,
+42
+],
+[
+1,
+77.1,
+31.0,
+33000,
+16000,
+32,
+0,
+42
+]
+]
+},
+"routes": [
+[
+"kalkarail",
+[
+0.28,
+0.18,
+0.95
+],
+0,
+2.2
+]
+],
+"prog": {
+"leg": "dhrail",
+"u1": 0.9,
+"col": [
+0.45,
+0.85,
+0.3
+]
+},
+"nocar": true,
+"labels": [
+{
+"at": "kalka",
+"name": "कालका",
+"sub": "ट्रेन बंद"
+},
+{
+"at": [
+77.028,
+30.898
+],
+"name": "धर्मपुर",
+"sub": "यहाँ से चालू"
+},
+{
+"at": "shimla",
+"name": "शिमला",
+"u0": 0.4
+}
+]
+},
+{
+"kind": "quote",
+"cue": "तो मेरी सलाह",
+"bg": "barog-dagshai-g-3",
+"lines": [
+"टॉय ट्रेन को बोनस रखो",
+"प्लान मत बनाओ"
+]
+}
+]
+},
+{
+"title": "पुणे, मुंबई, बेंगलुरु से",
+"shots": [
+{
+"kind": "hf",
+"cue": "",
+"id": "flight",
+"items": [
+{
+"cue": "आओ चंडीगढ़",
+"k": "in"
+},
+{
+"cue": "और लौटो",
+"k": "out"
+},
+{
+"cue": "पुणे से चंडीगढ़",
+"k": "pune"
+},
+{
+"cue": "सुबह साढ़े",
+"k": "land"
+},
+{
+"cue": "बेंगलुरु से दिन",
+"k": "blr"
+},
+{
+"cue": "मुंबई से भी",
+"k": "bom"
+},
+{
+"cue": "और अमृतसर से",
+"k": "ret"
+}
+],
+"credit": "नक्शा: Terrain Tiles (AWS), Natural Earth. उड़ानें प्रतीकात्मक"
+},
+{
+"kind": "list",
+"cue": "बस एक बात",
+"bg": "kangra-airport-g-1",
+"title": "पहाड़ की फ़्लाइट",
+"items": [
+{
+"cue": "शिमला और कुल्लू",
+"text": "शिमला, कुल्लू: इनके भरोसे प्लान नहीं",
+"icon": "cross"
+},
+{
+"cue": "मौसम बिगड़ा",
+"text": "मौसम बिगड़ा, तो उड़ान रद्द",
+"icon": "cross"
+},
+{
+"cue": "धर्मशाला के पास",
+"text": "कांगड़ा: उड़ानें ज़्यादा, मौसम का असर यहाँ भी",
+"icon": "check"
+}
+]
+}
+]
+},
+{
+"title": "दिन 1: चंडीगढ़ से शिमला",
+"dn": 1,
+"shots": [
+{
+"kind": "fly",
+"cue": "",
+"scene": {
+"geo": "shm",
+"look": "day",
+"ex": 1.5,
+"snl": 4600,
+"sna": 0,
+"det": 0.35,
+"fd": 3e-06
+},
+"cam": {
+"leg": "chandigarh>solan|solan>shimla",
+"keys": [
+[
+0,
+34000,
+17000,
+30,
+0,
+42
+],
+[
+1,
+19000,
+8000,
+52,
+0,
+42
+]
+],
+"lead": 0.08
+},
+"day": {
+"n": "दिन 1",
+"title": "चंडीगढ़ से शिमला",
+"facts": [
+[
+"दूरी",
+"115 किमी"
+],
+[
+"समय",
+"3-3.5 घंटे"
+],
+[
+"रात",
+"शिमला"
+]
+]
+},
+"prog": {
+"leg": "chandigarh>solan|solan>shimla",
+"u0": 0.12
+},
+"hud": [
+0,
+115
+],
+"labels": [
+{
+"at": "chandigarh",
+"name": "चंडीगढ़"
+},
+{
+"at": "parwanoo",
+"name": "परवाणू",
+"sub": "चढ़ाई शुरू",
+"u0": 0.25
+},
+{
+"at": "solan",
+"name": "सोलन",
+"u0": 0.45
+},
+{
+"at": "shimla",
+"name": "शिमला",
+"u0": 0.75
+}
+]
+},
+{
+"kind": "photo",
+"cue": "होटल में सामान",
+"bg": [
+"mall-road-shimla-g-5",
+"mall-road-shimla-fig-1"
+],
+"label": {
+"title": "मॉल रोड",
+"sub": "यहाँ गाड़ियाँ नहीं चलतीं"
+}
+},
+{
+"kind": "photo",
+"cue": "रिज पर क्राइस्ट",
+"bg": [
+"mall-road-shimla-g-3",
+"shimla-ghumne-ki-jagah-g-3"
+],
+"label": {
+"title": "रिज और क्राइस्ट चर्च"
+}
+},
+{
+"kind": "photo",
+"cue": "शिमला मशहूर है",
+"bg": [
+"shimla-ghumne-ki-jagah-fig-2",
+"mall-road-shimla-g-6"
+],
+"label": {
+"title": "शिमला की पहचान",
+"sub": "अंग्रेज़ों के ज़माने की इमारतें, रिज, शामें"
+}
+},
+{
+"kind": "fly",
+"cue": "होटल ऐसा चुनो",
+"scene": {
+"geo": "shm",
+"look": "gold",
+"ex": 1.5,
+"snl": 4600,
+"sna": 0,
+"det": 0.6,
+"fd": 3e-06
+},
+"cam": {
+"keys": [
+[
+0,
+77.1734,
+31.1048,
+9000,
+4200,
+330,
+0,
+44
+],
+[
+1,
+77.1734,
+31.1048,
+6500,
+2700,
+350,
+0,
+44
+]
+]
+},
+"labels": [
+{
+"at": "shimla",
+"name": "मॉल रोड और लिफ़्ट",
+"sub": "होटल इसके पास लो",
+"h": 0.05
+}
+]
+},
+{
+"kind": "stat",
+"cue": "पहली रात शिमला",
+"bg": "shimla-ghumne-ki-jagah-g-9",
+"kicker": "दिन 1 पूरा",
+"big": "रात 1",
+"text": "शिमला"
+}
+]
+},
+{
+"title": "दिन 2: कुफ़री और शिमला",
+"dn": 2,
+"shots": [
+{
+"kind": "fly",
+"cue": "",
+"scene": {
+"geo": "shm",
+"look": "day",
+"ex": 1.45,
+"snl": 4600,
+"sna": 0,
+"det": 0.5,
+"fd": 3e-06
+},
+"cam": {
+"leg": "shimla>kufri|kufri>fagu",
+"keys": [
+[
+0,
+14000,
+6500,
+60,
+0,
+44
+],
+[
+1,
+9500,
+3800,
+85,
+0,
+44
+]
+],
+"lead": 0.1
+},
+"day": {
+"n": "दिन 2",
+"title": "कुफ़री और शिमला",
+"facts": [
+[
+"दूरी",
+"16 किमी"
+],
+[
+"निकलो",
+"सुबह 8 बजे"
+],
+[
+"रात",
+"शिमला"
+]
+]
+},
+"prog": {
+"leg": "shimla>kufri",
+"u0": 0.15
+},
+"labels": [
+{
+"at": "shimla",
+"name": "शिमला"
+},
+{
+"at": "kufri",
+"name": "कुफ़री",
+"u0": 0.35
+}
+]
+},
+{
+"kind": "photo",
+"cue": "वहाँ घोड़े या",
+"bg": [
+"kufri-tourist-places-g-1",
+"kufri-tourist-places-fig-1"
+],
+"label": {
+"title": "महासू पीक",
+"sub": "घोड़े या याक से"
+}
+},
+{
+"kind": "photo",
+"cue": "हिमालयन नेचर पार्क",
+"bg": [
+"kufri-tourist-places-g-6-scaled",
+"kufri-tourist-places-g-5"
+],
+"label": {
+"title": "बच्चों के लिए भी",
+"sub": "नेचर पार्क और फ़न वर्ल्ड"
+}
+},
+{
+"kind": "photo",
+"cue": "बर्फ़ के सबसे",
+"bg": [
+"kufri-tourist-places-g-7",
+"shimla-snowfall-g-7"
+],
+"label": {
+"title": "बर्फ़ के चांस",
+"sub": "आधे दिसंबर से फ़रवरी"
+}
+},
+{
+"kind": "quote",
+"cue": "घोड़े वाले से",
+"bg": "kufri-tourist-places-fig-1",
+"lines": [
+"बैठने से पहले",
+"रेट और रास्ता तय"
+]
+},
+{
+"kind": "photo",
+"cue": "भीड़ पसंद नहीं",
+"bg": [
+"kufri-tourist-places-g-3",
+"kufri-tourist-places-hero-1"
+],
+"label": {
+"title": "फागू",
+"sub": "सेब के बाग़ और शांत नज़ारे"
+}
+},
+{
+"kind": "photo",
+"cue": "दोपहर बाद शिमला",
+"bg": [
+"@jakhu",
+"shimla-ghumne-ki-jagah-g-5"
+],
+"label": {
+"title": "जाखू मंदिर",
+"sub": "रोपवे से जाओ, बंदरों से बचकर"
+}
+},
+{
+"kind": "stat",
+"cue": "दूसरी रात भी",
+"bg": "mall-road-shimla-g-2",
+"kicker": "दिन 2 पूरा",
+"big": "रात 2",
+"text": "शिमला"
+}
+]
+},
+{
+"title": "दिन 3: शिमला से मनाली",
+"dn": 3,
+"shots": [
+{
+"kind": "fly",
+"cue": "",
+"scene": {
+"geo": "hc",
+"look": "day",
+"ex": 2.0,
+"snl": 4300,
+"sna": 0,
+"det": 0,
+"fd": 8e-07,
+"cloud": [
+3000,
+0.1
+]
+},
+"cam": {
+"keys": [
+[
+0,
+76.95,
+31.5,
+150000,
+85000,
+345,
+0,
+40
+],
+[
+1,
+76.95,
+31.65,
+125000,
+62000,
+358,
+0,
+40
+]
+]
+},
+"day": {
+"n": "दिन 3",
+"title": "शिमला से मनाली",
+"facts": [
+[
+"दूरी",
+"250 किमी"
+],
+[
+"समय",
+"7-8 घंटे"
+],
+[
+"निकलो",
+"सुबह 7 बजे"
+]
+]
+},
+"routes": [
+[
+"shimla>ghanahatti|ghanahatti>bilaspur|bilaspur>sundernagar|sundernagar>mandi|mandi>pandoh|pandoh>aut|aut>kullu|kullu>manali",
+[
+0.18,
+0.7,
+1.0
+],
+0,
+3.2
+]
+],
+"labels": [
+{
+"at": "shimla",
+"name": "शिमला"
+},
+{
+"at": "bilaspur",
+"name": "बिलासपुर"
+},
+{
+"at": "mandi",
+"name": "मंडी"
+},
+{
+"at": "manali",
+"name": "मनाली"
+}
+]
+},
+{
+"kind": "fly",
+"cue": "लेकिन रास्ता ख़ुद",
+"scene": {
+"geo": "kul",
+"look": "day",
+"ex": 1.6,
+"snl": 4600,
+"sna": 0,
+"det": 0.2,
+"fd": 2e-06,
+"cloud": null
+},
+"cam": {
+"leg": "shimla>ghanahatti|ghanahatti>bilaspur",
+"keys": [
+[
+0,
+26000,
+12000,
+300,
+0,
+42
+],
+[
+1,
+17000,
+7000,
+325,
+0,
+42
+]
+],
+"lead": 0.08
+},
+"prog": {
+"leg": "shimla>ghanahatti|ghanahatti>bilaspur"
+},
+"hud": [
+115,
+205
+],
+"labels": [
+{
+"at": "bilaspur",
+"name": "बिलासपुर",
+"sub": "गोबिंद सागर",
+"u0": 0.3
+}
+]
+},
+{
+"kind": "photo",
+"cue": "जिसके नीचे पुराना",
+"bg": [
+"bilaspur-gobind-sagar-hero-1"
+],
+"label": {
+"title": "गोबिंद सागर",
+"sub": "पानी में डूबा पुराना बिलासपुर"
+}
+},
+{
+"kind": "fly",
+"cue": "फिर सुंदरनगर मंडी",
+"scene": {
+"geo": "kul",
+"look": "day",
+"ex": 1.6,
+"snl": 4600,
+"sna": 0,
+"det": 0.2,
+"fd": 2e-06,
+"cloud": null
+},
+"cam": {
+"leg": "bilaspur>sundernagar|sundernagar>mandi|mandi>pandoh",
+"keys": [
+[
+0,
+23000,
+10500,
+10,
+0,
+42
+],
+[
+1,
+15000,
+6200,
+40,
+0,
+42
+]
+],
+"lead": 0.08
+},
+"prog": {
+"leg": "bilaspur>sundernagar|sundernagar>mandi|mandi>pandoh"
+},
+"hud": [
+205,
+290
+],
+"labels": [
+{
+"at": "sundernagar",
+"name": "सुंदरनगर",
+"u0": 0.1
+},
+{
+"at": "mandi",
+"name": "मंडी",
+"u0": 0.4
+},
+{
+"at": "pandoh",
+"name": "पंडोह डैम",
+"u0": 0.7
+}
+]
+},
+{
+"kind": "fly",
+"cue": "और ब्यास नदी",
+"scene": {
+"geo": "kul",
+"look": "gold",
+"ex": 1.5,
+"snl": 4600,
+"sna": 0,
+"det": 0.2,
+"fd": 2e-06,
+"cloud": [
+3700,
+0.045
+]
+},
+"cam": {
+"leg": "pandoh>aut|aut>kullu",
+"keys": [
+[
+0,
+14000,
+5600,
+40,
+0,
+44
+],
+[
+1,
+12000,
+4600,
+8,
+0,
+44
+]
+],
+"lead": 0.1
+},
+"prog": {
+"leg": "pandoh>aut|aut>kullu"
+},
+"hud": [
+290,
+325
+],
+"labels": [
+{
+"at": [
+77.13,
+31.7
+],
+"name": "नई सुरंगें",
+"sub": "हणोगी, दयोड"
+},
+{
+"at": "kullu",
+"name": "कुल्लू",
+"u0": 0.5
+}
+]
+},
+{
+"kind": "photo",
+"cue": "कुल्लू में रुककर",
+"bg": [
+"kullu-ka-mausam-hero-1",
+"kullu-river-rafting-group"
+],
+"label": {
+"title": "कुल्लू",
+"sub": "शॉल, और मौसम सही हो तो राफ़्टिंग"
+}
+},
+{
+"kind": "quote",
+"cue": "बरसात में पंडोह",
+"bg": "kullu-ka-mausam-g-4",
+"lines": [
+"जुलाई, अगस्त: पत्थर गिरते हैं",
+"यहाँ बहुत सावधान"
+]
+},
+{
+"kind": "fly",
+"cue": "शाम तक मनाली",
+"scene": {
+"geo": "kul",
+"look": "gold",
+"ex": 1.45,
+"snl": 4000,
+"sna": 0.3,
+"det": 0.2,
+"fd": 2e-06,
+"cloud": [
+3700,
+0.045
+]
+},
+"cam": {
+"leg": "kullu>manali",
+"keys": [
+[
+0,
+16000,
+6000,
+0,
+600,
+44
+],
+[
+1,
+10500,
+3600,
+10,
+800,
+44
+]
+],
+"lead": 0.12
+},
+"prog": {
+"leg": "kullu>manali"
+},
+"hud": [
+325,
+365
+],
+"labels": [
+{
+"at": "manali",
+"name": "मनाली",
+"sub": "पूरी 3 रातें"
+}
+]
+}
+]
+},
+{
+"title": "दिन 4: मनाली शहर",
+"dn": 4,
+"shots": [
+{
+"kind": "fly",
+"cue": "",
+"scene": {
+"geo": "man",
+"look": "dawn",
+"ex": 1.35,
+"snl": 4600,
+"sna": 0,
+"det": 0.5,
+"fd": 3e-06,
+"cloud": null,
+"sun": [
+165,
+46
+]
+},
+"cam": {
+"keys": [
+[
+0,
+77.185,
+32.24,
+13000,
+7800,
+-10,
+0,
+44
+],
+[
+1,
+77.183,
+32.252,
+8200,
+4700,
+4,
+0,
+44
+]
+]
+},
+"day": {
+"n": "दिन 4",
+"title": "मनाली शहर",
+"facts": [
+[
+"आज",
+"आराम से घूमो"
+],
+[
+"रात",
+"मनाली"
+]
+]
+},
+"labels": [
+{
+"at": [
+77.1802,
+32.2483
+],
+"name": "हिडिंबा मंदिर",
+"h": 0.05
+}
+]
+},
+{
+"kind": "photo",
+"cue": "सुबह हिडिंबा मंदिर",
+"bg": [
+"hidimba-devi-g-3",
+"hidimba-devi-g-6",
+"hidimba-devi-g-4"
+],
+"label": {
+"title": "हिडिंबा मंदिर",
+"sub": "1553 में बना, देवदारों के बीच"
+}
+},
+{
+"kind": "photo",
+"cue": "फिर वशिष्ठ गाँव",
+"bg": [
+"@vashisht"
+],
+"label": {
+"title": "वशिष्ठ",
+"sub": "ज़मीन से निकलता गरम पानी"
+}
+},
+{
+"kind": "photo",
+"cue": "उसके बाद ओल्ड",
+"bg": [
+"manali-ghumne-ki-jagah-g-1",
+"manali-ghumne-ki-jagah-g-2",
+"manali-ghumne-ki-jagah-g-3"
+],
+"label": {
+"title": "ओल्ड मनाली",
+"sub": "लकड़ी के घर, कैफ़े, नदी"
+}
+},
+{
+"kind": "photo",
+"cue": "एक घंटा बचे",
+"bg": [
+"kullu-ka-mausam-g-2",
+"kullu-ka-mausam-hero-1"
+],
+"label": {
+"title": "नग्गर का क़िला",
+"sub": "करीब 20 किमी, पूरी घाटी का नज़ारा"
+}
+},
+{
+"kind": "photo",
+"cue": "शाम मॉल रोड",
+"bg": [
+"mall-road-manali-hero-1",
+"manali-mall-road-night"
+],
+"label": {
+"title": "मनाली मॉल रोड"
+}
+},
+{
+"kind": "fly",
+"cue": "क्योंकि कल इस",
+"scene": {
+"geo": "man",
+"look": "gold",
+"ex": 1.4,
+"snl": 3300,
+"sna": 0.5,
+"det": 0.5,
+"fd": 3e-06
+},
+"cam": {
+"keys": [
+[
+0,
+77.16,
+32.33,
+16000,
+6500,
+350,
+900,
+44
+],
+[
+1,
+77.15,
+32.36,
+12000,
+4600,
+356,
+900,
+44
+]
+]
+},
+"over": [
+{
+"kind": "chip",
+"text": "कल: सबसे बड़ा दिन",
+"sub": "सोलांग, अटल टनल, सिस्सू"
+}
+]
+}
+]
+},
+{
+"title": "दिन 5: सोलांग, अटल टनल, सिस्सू",
+"dn": 5,
+"shots": [
+{
+"kind": "fly",
+"cue": "",
+"scene": {
+"geo": "man",
+"look": "day",
+"ex": 1.35,
+"snl": 4600,
+"sna": 0,
+"det": 0.5,
+"fd": 3e-06
+},
+"cam": {
+"leg": "manali>solang",
+"keys": [
+[
+0,
+11500,
+4600,
+340,
+0,
+44
+],
+[
+1,
+7600,
+2900,
+356,
+0,
+44
+]
+],
+"lead": 0.12
+},
+"day": {
+"n": "दिन 5",
+"title": "सोलांग, अटल टनल, सिस्सू",
+"facts": [
+[
+"सोलांग",
+"13 किमी"
+],
+[
+"सिस्सू",
+"40 किमी"
+],
+[
+"रात",
+"मनाली"
+]
+]
+},
+"prog": {
+"leg": "manali>solang",
+"u0": 0.2
+},
+"labels": [
+{
+"at": "manali",
+"name": "मनाली"
+},
+{
+"at": "solang",
+"name": "सोलांग घाटी",
+"sub": "करीब 2,500 मी",
+"u0": 0.4
+}
+]
+},
+{
+"kind": "photo",
+"cue": "सबसे पहले रोपवे",
+"bg": [
+"solang-valley-weather-hero-1",
+"solang-valley-weather-fig-1"
+],
+"label": {
+"title": "सोलांग रोपवे",
+"sub": "3,200 मीटर तक, ₹600 से 1,000"
+}
+},
+{
+"kind": "photo",
+"cue": "गर्मी में पैराग्लाइडिंग",
+"bg": [
+"solang-valley-weather-g-4"
+],
+"label": {
+"title": "पैराग्लाइडिंग",
+"sub": "छोटी उड़ान ₹1,000 से"
+}
+},
+{
+"kind": "photo",
+"cue": "सर्दी में स्कीइंग",
+"bg": [
+"solang-valley-weather-g-6"
+],
+"label": {
+"title": "स्कीइंग और स्नो ट्यूब",
+"sub": "ज़्यादातर दिसंबर आख़िर से फ़रवरी"
+}
+},
+{
+"kind": "tunnel",
+"cue": "फिर अटल टनल",
+"label": {
+"title": "अटल टनल",
+"sub": "9 किमी लंबी, करीब 3,000 मीटर पर"
+},
+"credit": "प्रतीकात्मक एनिमेशन"
+},
+{
+"kind": "photo",
+"cue": "इधर कुल्लू के",
+"bg": [
+"kullu-ka-mausam-g-1"
+],
+"label": {
+"title": "इधर: कुल्लू",
+"sub": "हरे देवदार"
+}
+},
+{
+"kind": "photo",
+"cue": "और उधर निकलते",
+"bg": [
+"atal-tunnel-hero-1",
+"sissu-weather-g-2"
+],
+"label": {
+"title": "उधर: लाहौल",
+"sub": "सूखे ऊँचे पहाड़, चंद्रा नदी"
+}
+},
+{
+"kind": "photo",
+"cue": "वहीं है सिस्सू",
+"bg": [
+"sissu-fig-1",
+"sissu-g-4",
+"sissu-g-2"
+],
+"label": {
+"title": "सिस्सू",
+"sub": "झील, झरना और गेफ़ांग चोटी"
+}
+},
+{
+"kind": "fly",
+"cue": "मनाली से करीब 40",
+"scene": {
+"geo": "man",
+"look": "day",
+"ex": 1.4,
+"snl": 4600,
+"sna": 0,
+"det": 0.5,
+"fd": 3e-06
+},
+"cam": {
+"keys": [
+[
+0,
+77.15,
+32.36,
+26000,
+15000,
+340,
+0,
+42
+],
+[
+1,
+77.14,
+32.37,
+22000,
+11500,
+352,
+0,
+42
+]
+]
+},
+"prog": {
+"leg": "manali>solang|solang>south|south>sissu",
+"u1": 0.8
+},
+"labels": [
+{
+"at": "manali",
+"name": "मनाली"
+},
+{
+"at": "south",
+"name": "अटल टनल",
+"u0": 0.3
+},
+{
+"at": "sissu",
+"name": "सिस्सू",
+"sub": "40 किमी, 1.5 घंटा",
+"u0": 0.6
+}
+],
+"over": [
+{
+"kind": "chip",
+"text": "परमिट नहीं चाहिए",
+"sub": "टनल के लिए",
+"dt": 3.0
+}
+]
+}
+]
+},
+{
+"title": "बर्फ़ के नियम और रोहतांग",
+"dn": 5,
+"shots": [
+{
+"kind": "hf",
+"cue": "",
+"id": "rules",
+"items": [
+{
+"cue": "पुलिस गाड़ियाँ",
+"k": "stop"
+},
+{
+"cue": "कभी सिर्फ़",
+"k": "four"
+},
+{
+"cue": "कभी टायर",
+"k": "chain"
+},
+{
+"cue": "ये फ़ैसला",
+"k": "daily"
+},
+{
+"cue": "इसलिए मनाली",
+"k": "spare"
+}
+],
+"credit": "एनिमेशन: Suzu Travels"
+},
+{
+"kind": "hf",
+"cue": "और 2026 में",
+"id": "sissu",
+"items": [
+{
+"cue": "20 जनवरी",
+"k": "from"
+},
+{
+"cue": "28 फ़रवरी",
+"k": "to"
+},
+{
+"cue": "2027 की तारीख़ें",
+"k": "ask"
+},
+{
+"cue": "उनके त्योहार",
+"k": "respect"
+}
+],
+"credit": "Photo: Saad Faruque / Wikimedia Commons (CC). एनिमेशन: Suzu Travels"
+},
+{
+"kind": "photo",
+"cue": "और रोहतांग दर्रा",
+"bg": [
+"rohtang-weather-g-3",
+"rohtang-weather-g-2"
+],
+"label": {
+"title": "रोहतांग दर्रा",
+"sub": "सर्दी में बंद"
+}
+},
+{
+"kind": "list",
+"cue": "आम तौर पर",
+"bg": "rohtang-weather-g-6",
+"title": "रोहतांग",
+"items": [
+{
+"text": "आम तौर पर मई-जून में खुलता है",
+"icon": "check"
+},
+{
+"cue": "और उसके लिए",
+"text": "ऑनलाइन परमिट चाहिए",
+"icon": "check"
+}
+]
+}
+]
+},
+{
+"title": "दिन 6: मनाली से धर्मशाला",
+"dn": 6,
+"shots": [
+{
+"kind": "fly",
+"cue": "",
+"scene": {
+"geo": "hc",
+"look": "day",
+"ex": 2.0,
+"snl": 4300,
+"sna": 0,
+"det": 0,
+"fd": 8e-07,
+"cloud": [
+3000,
+0.1
+]
+},
+"cam": {
+"keys": [
+[
+0,
+76.75,
+31.9,
+140000,
+80000,
+12,
+0,
+40
+],
+[
+1,
+76.75,
+32.0,
+115000,
+56000,
+0,
+0,
+40
+]
+]
+},
+"day": {
+"n": "दिन 6",
+"title": "मनाली से धर्मशाला",
+"facts": [
+[
+"दूरी",
+"235 किमी"
+],
+[
+"समय",
+"6-7 घंटे"
+],
+[
+"निकलो",
+"सुबह 8 बजे"
+]
+]
+},
+"routes": [
+[
+"manali>mandi|mandi>jogin|jogin>baijnath|baijnath>palampur|palampur>dharamshala",
+[
+0.18,
+0.7,
+1.0
+],
+0,
+3.2
+]
+],
+"labels": [
+{
+"at": "manali",
+"name": "मनाली"
+},
+{
+"at": "mandi",
+"name": "मंडी"
+},
+{
+"at": "baijnath",
+"name": "बैजनाथ"
+},
+{
+"at": "dharamshala",
+"name": "धर्मशाला"
+}
+]
+},
+{
+"kind": "fly",
+"cue": "फिर गाड़ी मुड़ती",
+"scene": {
+"geo": "kan",
+"look": "day",
+"ex": 1.55,
+"snl": 4600,
+"sna": 0,
+"det": 0.3,
+"fd": 2.2e-06
+},
+"cam": {
+"leg": "mandi>jogin|jogin>baijnath",
+"keys": [
+[
+0,
+22000,
+10000,
+330,
+0,
+42
+],
+[
+1,
+15000,
+6200,
+320,
+0,
+42
+]
+],
+"lead": 0.08
+},
+"prog": {
+"leg": "mandi>jogin|jogin>baijnath"
+},
+"hud": [
+471,
+546
+],
+"labels": [
+{
+"at": "mandi",
+"name": "मंडी"
+},
+{
+"at": "jogin",
+"name": "जोगिंदरनगर",
+"u0": 0.3
+},
+{
+"at": "baijnath",
+"name": "बैजनाथ",
+"u0": 0.65
+}
+]
+},
+{
+"kind": "photo",
+"cue": "रास्ते में बैजनाथ",
+"bg": [
+"@baijnath"
+],
+"label": {
+"title": "बैजनाथ मंदिर",
+"sub": "13वीं सदी, पत्थर की नक़्क़ाशी"
+}
+},
+{
+"kind": "photo",
+"cue": "फिर पालमपुर के",
+"bg": [
+"kangra-ka-mausam-g-3"
+],
+"label": {
+"title": "पालमपुर",
+"sub": "चाय के बाग़"
+}
+},
+{
+"kind": "fly",
+"cue": "और पीछे धौलाधार",
+"scene": {
+"geo": "kan",
+"look": "gold",
+"ex": 1.55,
+"snl": 2700,
+"sna": 0.9,
+"det": 0.5,
+"fd": 3e-06,
+"cloud": null
+},
+"cam": {
+"keys": [
+[
+0,
+76.45,
+32.22,
+24000,
+7000,
+20,
+1500,
+44
+],
+[
+1,
+76.4,
+32.24,
+20000,
+5200,
+28,
+1700,
+44
+]
+]
+},
+"over": [
+{
+"kind": "chip",
+"text": "धौलाधार",
+"sub": "बर्फ़ की सफ़ेद दीवार"
+}
+]
+},
+{
+"kind": "photo",
+"cue": "जिन्हें उड़ना है",
+"bg": [
+"bir-weather-hero-1",
+"bir-weather-g-4"
+],
+"label": {
+"title": "बीड़ बिलिंग",
+"sub": "पैराग्लाइडिंग, 1 दिन अलग रखो"
+}
+},
+{
+"kind": "fly",
+"cue": "शाम तक धर्मशाला",
+"scene": {
+"geo": "kan",
+"look": "gold",
+"ex": 1.4,
+"snl": 3600,
+"sna": 0.4,
+"det": 0.5,
+"fd": 3e-06
+},
+"cam": {
+"leg": "palampur>dharamshala|dharamshala>mcleod",
+"keys": [
+[
+0,
+14000,
+5600,
+320,
+300,
+44
+],
+[
+1,
+7800,
+2900,
+350,
+500,
+44
+]
+],
+"lead": 0.12
+},
+"prog": {
+"leg": "palampur>dharamshala|dharamshala>mcleod"
+},
+"hud": [
+563,
+600
+],
+"labels": [
+{
+"at": "dharamshala",
+"name": "धर्मशाला"
+},
+{
+"at": "mcleod",
+"name": "मैक्लोडगंज",
+"sub": "रात 6",
+"u0": 0.5,
+"h": 0.1
+}
+]
+}
+]
+},
+{
+"title": "दिन 7: मैक्लोडगंज, फिर डलहौज़ी",
+"dn": 7,
+"shots": [
+{
+"kind": "fly",
+"cue": "",
+"scene": {
+"geo": "kan",
+"look": "dawn",
+"ex": 1.4,
+"snl": 3600,
+"sna": 0.4,
+"det": 0.5,
+"fd": 3e-06
+},
+"cam": {
+"keys": [
+[
+0,
+76.32,
+32.235,
+11500,
+6200,
+20,
+300,
+44
+],
+[
+1,
+76.323,
+32.24,
+8000,
+4200,
+38,
+300,
+44
+]
+]
+},
+"day": {
+"n": "दिन 7",
+"title": "मैक्लोडगंज, फिर डलहौज़ी",
+"facts": [
+[
+"सुबह",
+"मैक्लोडगंज"
+],
+[
+"फिर",
+"120 किमी, 4-5 घंटे"
+],
+[
+"रात",
+"डलहौज़ी"
+]
+]
+},
+"labels": [
+{
+"at": "mcleod",
+"name": "मैक्लोडगंज",
+"sub": "छोटा तिब्बत",
+"h": 0.07
+}
+]
+},
+{
+"kind": "photo",
+"cue": "दलाई लामा का",
+"bg": [
+"dharamshala-ghumne-ki-jagah-g-3"
+],
+"label": {
+"title": "मैक्लोडगंज",
+"sub": "दलाई लामा का मंदिर: सुबह जल्दी, एंट्री मुफ़्त"
+}
+},
+{
+"kind": "photo",
+"cue": "घूमते प्रार्थना चक्र",
+"bg": [
+"@wheels"
+],
+"label": {
+"title": "प्रार्थना चक्र"
+}
+},
+{
+"kind": "photo",
+"cue": "फिर भागसूनाग",
+"bg": [
+"bhagsu-dharamkot-hero-1",
+"bhagsu-dharamkot-fig-1"
+],
+"label": {
+"title": "भागसूनाग",
+"sub": "मंदिर और झरना"
+}
+},
+{
+"kind": "photo",
+"cue": "नीचे उतरते हुए",
+"bg": [
+"dharamshala-ghumne-ki-jagah-hero-1"
+],
+"label": {
+"title": "धर्मशाला क्रिकेट स्टेडियम",
+"sub": "पीछे धौलाधार"
+}
+},
+{
+"kind": "fly",
+"cue": "दोपहर तक निकल",
+"scene": {
+"geo": "dal",
+"look": "day",
+"ex": 1.55,
+"snl": 4600,
+"sna": 0,
+"det": 0.3,
+"fd": 2.2e-06
+},
+"cam": {
+"keys": [
+[
+0,
+76.1,
+32.33,
+62000,
+34000,
+340,
+0,
+42
+],
+[
+1,
+76.08,
+32.36,
+54000,
+27000,
+350,
+0,
+42
+]
+]
+},
+"prog": {
+"leg": "dharamshala>lahru|lahru>dalhousie",
+"u1": 0.95
+},
+"hud": [
+600,
+720
+],
+"labels": [
+{
+"at": "dharamshala",
+"name": "धर्मशाला"
+},
+{
+"at": "dalhousie",
+"name": "डलहौज़ी",
+"sub": "120 किमी, 4-5 घंटे",
+"u0": 0.5
+}
+]
+},
+{
+"kind": "list",
+"cue": "बर्फ़ या तेज़",
+"bg": "dalhousie-ka-mausam-g-5",
+"title": "डलहौज़ी के 2 रास्ते",
+"items": [
+{
+"cue": "ऊपर वाला जोत",
+"text": "ऊपर वाला: जोत होकर, सिर्फ़ साफ़ मौसम में",
+"icon": "cross"
+},
+{
+"cue": "नीचे वाला रास्ता",
+"text": "नीचे वाला: बर्फ़ और बारिश में यही",
+"icon": "check"
+}
+]
+},
+{
+"kind": "quote",
+"cue": "सच बताऊँ",
+"bg": "dharamshala-snowfall-hero-1",
+"lines": [
+"1 दिन और है?",
+"धर्मशाला में लगाओ"
+]
+},
+{
+"kind": "photo",
+"cue": "पूरी ट्रिप का",
+"bg": [
+"triund-weather-hero-1"
+],
+"label": {
+"title": "धौलाधार की शाम",
+"sub": "मैक्लोडगंज के ऊपर"
+}
+}
+]
+},
+{
+"title": "दिन 8: खजियार और डलहौज़ी",
+"dn": 8,
+"shots": [
+{
+"kind": "fly",
+"cue": "",
+"scene": {
+"geo": "dal",
+"look": "day",
+"ex": 1.4,
+"snl": 4600,
+"sna": 0,
+"det": 0.55,
+"fd": 3e-06,
+"sun": [
+215,
+50
+]
+},
+"cam": {
+"leg": "dalhousie>khajjiar",
+"keys": [
+[
+0,
+11500,
+6400,
+70,
+0,
+44
+],
+[
+1,
+8000,
+4200,
+95,
+0,
+44
+]
+],
+"lead": 0.12
+},
+"day": {
+"n": "दिन 8",
+"title": "खजियार और डलहौज़ी",
+"facts": [
+[
+"दूरी",
+"24 किमी"
+],
+[
+"रात",
+"डलहौज़ी"
+]
+]
+},
+"prog": {
+"leg": "dalhousie>khajjiar",
+"u0": 0.15
+},
+"labels": [
+{
+"at": "dalhousie",
+"name": "डलहौज़ी"
+},
+{
+"at": [
+76.03,
+32.535
+],
+"name": "कालाटोप",
+"u0": 0.35
+},
+{
+"at": "khajjiar",
+"name": "खजियार",
+"u0": 0.55
+}
+]
+},
+{
+"kind": "photo",
+"cue": "देवदार के घेरे",
+"bg": [
+"khajjiar-meadow-lake-paraglider-chamba",
+"@khajjiar"
+],
+"label": {
+"title": "खजियार",
+"sub": "देवदारों के बीच हरा मैदान"
+}
+},
+{
+"kind": "stat",
+"cue": "1992 में स्विट्ज़रलैंड",
+"bg": "dalhousie-ka-mausam-g-3",
+"kicker": "1992 में मिला नाम",
+"big": "मिनी",
+"text": "स्विट्ज़रलैंड"
+},
+{
+"kind": "photo",
+"cue": "रास्ते में कालाटोप",
+"bg": [
+"dalhousie-ka-mausam-g-6"
+],
+"label": {
+"title": "कालाटोप का जंगल"
+}
+},
+{
+"kind": "photo",
+"cue": "और 2,755 मीटर",
+"bg": [
+"dalhousie-ka-mausam-g-5",
+"dalhousie-ka-mausam-hero-1"
+],
+"label": {
+"title": "डैनकुंड, 2,755 मीटर",
+"sub": "साफ़ दिन में बर्फ़ीली चोटियाँ"
+}
+},
+{
+"kind": "photo",
+"cue": "शाम को गांधी",
+"bg": [
+"@dalhousie",
+"dalhousie-ka-mausam-g-7"
+],
+"label": {
+"title": "डलहौज़ी की शाम",
+"sub": "गांधी चौक, पुराने चर्च"
+}
+},
+{
+"kind": "fly",
+"cue": "सर्दी में एक",
+"scene": {
+"geo": "dal",
+"look": "winter",
+"ex": 1.4,
+"snl": 2100,
+"sna": 0,
+"det": 0.5,
+"fd": 3e-06,
+"sun": [
+215,
+38
+]
+},
+"cam": {
+"keys": [
+[
+0,
+76.02,
+32.54,
+9500,
+4600,
+40,
+0,
+44
+],
+[
+1,
+76.02,
+32.54,
+8000,
+3600,
+58,
+0,
+44
+]
+]
+},
+"routes": [
+[
+"dalhousie>khajjiar",
+[
+0.28,
+0.18,
+0.95
+],
+0,
+3.0
+]
+],
+"labels": [
+{
+"at": "dalhousie",
+"name": "डलहौज़ी"
+},
+{
+"at": "khajjiar",
+"name": "खजियार",
+"sub": "भारी बर्फ़ के बाद सड़क बंद"
+}
+],
+"anim": {
+"snow": [
+[
+0,
+0
+],
+[
+0.6,
+0.9
+],
+[
+1,
+1
+]
+]
+}
+},
+{
+"kind": "stat",
+"cue": "सातवीं और आठवीं",
+"bg": "dalhousie-ka-mausam-fig-2",
+"kicker": "दिन 7 और 8",
+"big": "2 रातें",
+"text": "डलहौज़ी"
+}
+]
+},
+{
+"title": "दिन 9: अमृतसर और वाघा",
+"dn": 9,
+"shots": [
+{
+"kind": "fly",
+"cue": "",
+"scene": {
+"geo": "hc",
+"look": "day",
+"ex": 2.2,
+"snl": 4300,
+"sna": 0,
+"det": 0,
+"fd": 2.8e-07,
+"cloud": [
+3000,
+0.1
+]
+},
+"cam": {
+"leg": "dalhousie>pathankot|pathankot>amritsar",
+"keys": [
+[
+0,
+85000,
+42000,
+265,
+0,
+42
+],
+[
+1,
+62000,
+30000,
+240,
+0,
+42
+]
+],
+"lead": 0.1
+},
+"day": {
+"n": "दिन 9",
+"title": "अमृतसर और वाघा",
+"facts": [
+[
+"दूरी",
+"195 किमी"
+],
+[
+"समय",
+"4.5-5 घंटे"
+],
+[
+"रात",
+"अमृतसर"
+]
+]
+},
+"prog": {
+"leg": "dalhousie>pathankot|pathankot>amritsar",
+"u0": 0.12
+},
+"hud": [
+720,
+915
+],
+"labels": [
+{
+"at": "dalhousie",
+"name": "डलहौज़ी"
+},
+{
+"at": "pathankot",
+"name": "पठानकोट",
+"u0": 0.4
+},
+{
+"at": "amritsar",
+"name": "अमृतसर",
+"u0": 0.6
+}
+]
+},
+{
+"kind": "hf",
+"cue": "सर्दियों में वाघा-अटारी",
+"id": "clock",
+"items": [
+{
+"cue": "शाम साढ़े",
+"k": "par"
+},
+{
+"cue": "ढाई बजे",
+"k": "seat"
+},
+{
+"cue": "इसलिए डलहौज़ी",
+"k": "go"
+},
+{
+"cue": "गर्मियों में",
+"k": "sum"
+}
+],
+"credit": "Photo: Rukn950 / Wikimedia Commons (CC). एनिमेशन: Suzu Travels"
+},
+{
+"kind": "photo",
+"cue": "एंट्री बिल्कुल मुफ़्त",
+"bg": [
+"wagah-attari-border-ceremony-stands"
+],
+"label": {
+"title": "वाघा-अटारी",
+"sub": "एंट्री मुफ़्त, बैग अंदर नहीं जाता"
+}
+},
+{
+"kind": "photo",
+"cue": "2025 से गेट",
+"bg": [
+"@attari"
+],
+"label": {
+"title": "2025 से",
+"sub": "गेट बंद, हाथ मिलाना बंद, जोश वही"
+}
+},
+{
+"kind": "photo",
+"cue": "और रात को स्वर्ण",
+"bg": [
+"@gtnight",
+"@gt2"
+],
+"label": {
+"title": "स्वर्ण मंदिर",
+"sub": "रात में ज़रूर जाना"
+}
+},
+{
+"kind": "stat",
+"cue": "नौवीं रात अमृतसर",
+"bg": "@gt2",
+"kicker": "दिन 9 पूरा",
+"big": "रात 9",
+"text": "अमृतसर"
+}
+]
+},
+{
+"title": "दिन 10: घर वापसी के 3 रास्ते",
+"dn": 10,
+"shots": [
+{
+"kind": "photo",
+"cue": "",
+"bg": [
+"@gt3"
+],
+"label": {
+"title": "दरबार साहिब",
+"sub": "सुबह की अरदास और लंगर"
+}
+},
+{
+"kind": "photo",
+"cue": "फिर जलियाँवाला बाग",
+"bg": [
+"jallianwala-bagh-garden-amritsar"
+],
+"label": {
+"title": "जलियाँवाला बाग",
+"sub": "फिर अमृतसरी कुलचा"
+}
+},
+{
+"kind": "fly",
+"cue": "अब वापसी के 3",
+"scene": {
+"geo": "hc",
+"look": "day",
+"ex": 2.8,
+"snl": 4300,
+"sna": 0,
+"det": 0,
+"fd": 2.8e-07,
+"cloud": [
+3000,
+0.1
+]
+},
+"cam": {
+"keys": [
+[
+0,
+75.8,
+31.7,
+190000,
+120000,
+0,
+0,
+40
+],
+[
+1,
+75.8,
+31.75,
+180000,
+108000,
+6,
+0,
+40
+]
+]
+},
+"routes": [
+[
+"dalhousie>pathankot|pathankot>amritsar",
+[
+0.18,
+0.7,
+1.0
+],
+0,
+3.2
+],
+[
+"dalhousie>pathankot",
+[
+1.0,
+0.78,
+0.4
+],
+0,
+2.6
+],
+[
+"pathchd",
+[
+0.45,
+0.85,
+0.3
+],
+0,
+2.6
+]
+],
+"labels": [
+{
+"at": "dalhousie",
+"name": "डलहौज़ी"
+},
+{
+"at": "amritsar",
+"name": "1. अमृतसर"
+},
+{
+"at": "pathankot",
+"name": "2. पठानकोट",
+"u0": 0.2
+},
+{
+"at": "chandigarh",
+"name": "3. चंडीगढ़",
+"u0": 0.35
+}
+]
+},
+{
+"kind": "table",
+"cue": "दिल्ली की वंदे",
+"bg": "@gt2",
+"title": "1. अमृतसर से वापसी",
+"widths": [
+520,
+330,
+420
+],
+"rows": [
+{
+"cells": [
+"वंदे भारत, दिल्ली",
+"सुबह 8:20",
+"5.5 घंटे, शुक्रवार नहीं"
+]
+},
+{
+"cue": "शाम 4:50",
+"cells": [
+"शताब्दी, दिल्ली",
+"शाम 4:50",
+"6 घंटे"
+]
+},
+{
+"cue": "और दूर के",
+"cells": [
+"पुणे, मुंबई, बेंगलुरु",
+"सीधी फ़्लाइट",
+"रोज़"
+]
+}
+]
+},
+{
+"kind": "fly",
+"cue": "दूसरा पठानकोट से",
+"scene": {
+"geo": "dal",
+"look": "day",
+"ex": 1.5,
+"snl": 4600,
+"sna": 0,
+"det": 0.3,
+"fd": 2.2e-06
+},
+"cam": {
+"leg": "dalhousie>pathankot",
+"keys": [
+[
+0,
+26000,
+12000,
+235,
+0,
+42
+],
+[
+1,
+19000,
+8000,
+222,
+0,
+42
+]
+],
+"lead": 0.1
+},
+"prog": {
+"leg": "dalhousie>pathankot",
+"col": [
+1.0,
+0.78,
+0.4
+]
+},
+"labels": [
+{
+"at": "dalhousie",
+"name": "डलहौज़ी"
+},
+{
+"at": "pathankot",
+"name": "पठानकोट",
+"sub": "80 किमी, 2.5-3 घंटे",
+"u0": 0.4
+}
+],
+"over": [
+{
+"kind": "chip",
+"text": "रात की ट्रेन",
+"sub": "पठानकोट से दिल्ली",
+"dt": 4.5
+}
+]
+},
+{
+"kind": "fly",
+"cue": "तीसरा वापस चंडीगढ़",
+"scene": {
+"geo": "hc",
+"look": "day",
+"ex": 2.8,
+"snl": 4300,
+"sna": 0,
+"det": 0,
+"fd": 2.8e-07,
+"cloud": [
+3000,
+0.1
+]
+},
+"cam": {
+"keys": [
+[
+0,
+76.2,
+31.7,
+170000,
+95000,
+10,
+0,
+40
+],
+[
+1,
+76.3,
+31.6,
+160000,
+88000,
+18,
+0,
+40
+]
+]
+},
+"prog": {
+"leg": "dalhousie>pathankot|pathchd2",
+"col": [
+0.45,
+0.85,
+0.3
+],
+"u1": 0.92
+},
+"labels": [
+{
+"at": "dalhousie",
+"name": "डलहौज़ी"
+},
+{
+"at": "chandigarh",
+"name": "चंडीगढ़",
+"sub": "300 किमी, 7 घंटे",
+"u0": 0.4
+}
+]
+}
+]
+},
+{
+"title": "4, 5, 6 और 9 दिन के प्लान",
+"shots": [
+{
+"kind": "hf",
+"cue": "",
+"id": "plans",
+"items": [
+{
+"cue": "4 दिन हैं",
+"k": "d4"
+},
+{
+"cue": "6 दिन हैं",
+"k": "d6"
+},
+{
+"cue": "पहली बार",
+"k": "first"
+},
+{
+"cue": "भीड़ से दूर",
+"k": "d5"
+},
+{
+"cue": "9 दिन हैं",
+"k": "d9"
+},
+{
+"cue": "और 10 दिन",
+"k": "d10"
+},
+{
+"cue": "बस 6 दिन",
+"k": "no"
+}
+],
+"credit": "Photo: ShashankSharma2511, Ganesh Mohan T, Ashish Gupta, Bleezebub, UnpetitproleX / Wikimedia Commons (CC). एनिमेशन: Suzu Travels, नक्शा: Sentinel-2 cloudless by EOX"
+}
+]
+},
+{
+"title": "2027 में कौन सा महीना सबसे अच्छा",
+"shots": [
+{
+"kind": "hf",
+"cue": "",
+"id": "months",
+"items": [
+{
+"cue": "जनवरी और फ़रवरी",
+"k": "jan"
+},
+{
+"cue": "पर 6 जनवरी",
+"k": "cheap"
+},
+{
+"cue": "मार्च और अप्रैल",
+"k": "mar"
+},
+{
+"cue": "मई से जून",
+"k": "may"
+},
+{
+"cue": "जुलाई और अगस्त",
+"k": "jul"
+},
+{
+"cue": "और मेरा सबसे",
+"k": "oct"
+},
+{
+"cue": "दिसंबर के आख़िर",
+"k": "dec"
+},
+{
+"cue": "पर 20 दिसंबर",
+"k": "peak"
+}
+],
+"credit": "फ़ोटो के नाम वीडियो के नीचे"
+}
+]
+},
+{
+"title": "ख़र्च: गाड़ी, होटल, खाना",
+"shots": [
+{
+"kind": "hf",
+"cue": "",
+"id": "compare",
+"items": [
+{
+"cue": "सबसे सस्ता तरीक़ा",
+"k": "bus"
+},
+{
+"cue": "हिमाचल में एक",
+"k": "rate"
+},
+{
+"cue": "यानी 10 दिन",
+"k": "ten"
+},
+{
+"cue": "आराम वाला तरीक़ा",
+"k": "car"
+},
+{
+"cue": "23,999 रुपये",
+"k": "price"
+},
+{
+"cue": "जब 2 लोग",
+"k": "cond"
+},
+{
+"cue": "सीज़न में यही",
+"k": "peak"
+},
+{
+"cue": "और सिर्फ़ 2",
+"k": "two"
+}
+],
+"credit": "Photo: UnpetitproleX / Wikimedia Commons (CC). एनिमेशन: Suzu Travels"
+}
+]
+},
+{
+"title": "घर से घर तक पूरा हिसाब",
+"shots": [
+{
+"kind": "hf",
+"cue": "",
+"id": "cost",
+"items": [
+{
+"cue": "पैकेज 24",
+"k": "pk"
+},
+{
+"cue": "दोपहर का खाना",
+"k": "ln"
+},
+{
+"cue": "रोपवे पैराग्लाइडिंग",
+"k": "ac"
+},
+{
+"cue": "ये हुआ 31",
+"k": "s31"
+},
+{
+"cue": "दिल्ली से आना-जाना",
+"k": "dl"
+},
+{
+"cue": "साढ़े 32",
+"k": "dls"
+},
+{
+"cue": "पुणे से फ़रवरी",
+"k": "pn"
+},
+{
+"cue": "48 हज़ार के",
+"k": "pns"
+},
+{
+"cue": "और बेंगलुरु से",
+"k": "bl"
+},
+{
+"cue": "ये ऑफ़ सीज़न",
+"k": "note"
+}
+],
+"credit": "एनिमेशन: Suzu Travels"
+}
+]
+},
+{
+"title": "5 ग़लतियाँ जो ट्रिप बिगाड़ती हैं",
+"shots": [
+{
+"kind": "hf",
+"cue": "",
+"id": "mistakes",
+"items": [
+{
+"cue": "पहली गूगल",
+"k": "m1"
+},
+{
+"cue": "दूसरी रात",
+"k": "m2"
+},
+{
+"cue": "तीसरी लौटने",
+"k": "m3"
+},
+{
+"cue": "चौथी सर्दी",
+"k": "m4"
+},
+{
+"cue": "और पाँचवीं",
+"k": "m5"
+},
+{
+"cue": "पहले होटल का",
+"k": "fix"
+}
+],
+"credit": "Photo: ShashankSharma2511 / Wikimedia Commons (CC). एनिमेशन: Suzu Travels"
+}
+]
+},
+{
+"title": "",
+"shots": [
+{
+"kind": "fly",
+"cue": "",
+"scene": {
+"geo": "hc",
+"look": "gold",
+"ex": 2.8,
+"snl": 4300,
+"sna": 0,
+"det": 0,
+"fd": 2.8e-07,
+"cloud": [
+3000,
+0.1
+]
+},
+"cam": {
+"keys": [
+[
+0,
+76.15,
+31.5,
+255000,
+185000,
+-8,
+0,
+40
+],
+[
+1,
+76.15,
+31.55,
+235000,
+150000,
+12,
+0,
+40
+]
+]
+},
+"prog": {
+"leg": "chandigarh>solan|solan>shimla|shimla>ghanahatti|ghanahatti>bilaspur|bilaspur>sundernagar|sundernagar>mandi|mandi>pandoh|pandoh>aut|aut>kullu|kullu>manali|manali>mandi|mandi>jogin|jogin>baijnath|baijnath>palampur|palampur>dharamshala|dharamshala>lahru|lahru>dalhousie|dalhousie>pathankot|pathankot>amritsar",
+"u1": 0.9
+},
+"labels": [
+{
+"at": "shimla",
+"name": "शिमला",
+"u0": 0.15
+},
+{
+"at": "manali",
+"name": "मनाली",
+"u0": 0.38
+},
+{
+"at": "dharamshala",
+"name": "धर्मशाला",
+"u0": 0.6
+},
+{
+"at": "dalhousie",
+"name": "डलहौज़ी",
+"u0": 0.72
+},
+{
+"at": "amritsar",
+"name": "अमृतसर",
+"u0": 0.85
+}
+]
+},
+{
+"kind": "photo",
+"cue": "शिमला की शाम",
+"bg": [
+"mall-road-shimla-g-3",
+"atal-tunnel-g-4",
+"dharamshala-snowfall-g-3",
+"khajjiar-meadow-lake-paraglider-chamba",
+"@gtnight"
+]
+},
+{
+"kind": "list",
+"cue": "अब आप कमेंट",
+"bg": "kullu-ka-mausam-fig-1",
+"title": "कमेंट में बताओ",
+"items": [
+{
+"cue": "आप किस शहर",
+"text": "किस शहर से आ रहे हो?",
+"n": 1
+},
+{
+"cue": "कितने दिन हैं",
+"text": "कितने दिन हैं?",
+"n": 2
+},
+{
+"cue": "और कौन सा",
+"text": "कौन सा महीना?",
+"n": 3
+}
+]
+},
+{
+"kind": "fly",
+"cue": "ये वीडियो सेव",
+"scene": {
+"geo": "man",
+"look": "gold",
+"ex": 1.4,
+"snl": 3300,
+"sna": 0.5,
+"det": 0.5,
+"fd": 3e-06
+},
+"cam": {
+"keys": [
+[
+0,
+77.14,
+32.38,
+20000,
+7500,
+20,
+900,
+44
+],
+[
+1,
+77.13,
+32.42,
+15000,
+5200,
+34,
+900,
+44
+]
+]
+},
+"over": [
+{
+"kind": "chip",
+"text": "सेव करो, शेयर करो",
+"sub": "उस दोस्त को, जो बोलता है: इस बार पक्का"
+}
+]
+},
+{
+"kind": "cta",
+"cue": "चैनल को सब्सक्राइब",
+"bg": "diorama"
+}
+]
+}
+],
+"end_bg": "diorama",
+"thumbs": []
+}
