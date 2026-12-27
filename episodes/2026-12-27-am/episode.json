@@ -1,0 +1,410 @@
+{
+ "date_label": "27 दिसंबर 2026",
+ "brand": [
+  "पहाड़ों का",
+  "मौसम बुलेटिन"
+ ],
+ "ticker": [
+  "कश्मीर में रेड अलर्ट, जम्मू-श्रीनगर हाईवे बंद",
+  "श्रीनगर: आज सुबह 11 बजे तक सारी उड़ानें रद्द",
+  "मनाली: रांगड़ी से सोलंग नाला 15 किमी में 4-5 घंटे",
+  "सोलंग से अटल टनल तक सिर्फ़ 4×4",
+  "हिमाचल में आज-कल ऑरेंज अलर्ट"
+ ],
+ "no_captions_from": 69.28,
+ "impacts": [
+  0.13,
+  13.33,
+  19.96,
+  26.0,
+  37.2,
+  46.08,
+  55.89
+ ],
+ "cover": {
+  "bg": "img:manali_solang_jam_colourful_suvs_volvo_noon_aerial",
+  "kicker": "मनाली-सोलंग जाम",
+  "title": [
+   "15 किमी में",
+   "4-5 घंटे!"
+  ],
+  "highlight": "30 दिसंबर सबसे सही",
+  "date": "27 दिसंबर 2026"
+ },
+ "end": {
+  "line": "कल सुबह फिर ताज़ा बुलेटिन"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:kashmir_highway_tunnel_stranded_trucks_orange_lights_snowfall_night",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.04,
+    "z1": 1.22,
+    "f0": [
+     0.4,
+     0.6
+    ],
+    "f1": [
+     0.45,
+     0.68
+    ]
+   },
+   "snow": true,
+   "params": {
+    "badge": "कश्मीर में रेड अलर्ट",
+    "line1": "हाईवे बंद",
+    "line2": "उड़ानें रद्द",
+    "line2_at": 4.0,
+    "pill": {
+     "at": 5.72,
+     "text": "तो आज पहाड़ जाएँ कहाँ?",
+     "color": "yellow"
+    }
+   }
+  },
+  {
+   "t": 7.84,
+   "kind": "title",
+   "bg": "img:gulmarg_red_sledge_storm_sunrise_lowangle",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.2,
+    "z1": 1.04,
+    "f0": [
+     0.65,
+     0.5
+    ],
+    "f1": [
+     0.4,
+     0.5
+    ]
+   },
+   "params": {
+    "title": "सुबह का बुलेटिन",
+    "subtitle": "कश्मीर + हिमाचल",
+    "date_line": "सुज़ू ट्रैवल्स | 27 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 11.04,
+   "kind": "big_number",
+   "bg": "vid:snow_mountain_storm",
+   "bg_opts": {
+    "dim": 0.42,
+    "blur": 2,
+    "rate": 0.9
+   },
+   "params": {
+    "tag": "कश्मीर",
+    "tag_color": "red",
+    "at": 13.33,
+    "value": 5,
+    "label": "मौतें (कम से कम)",
+    "sub": "हिमस्खलन — गुरेज़ और ज़ोजिला इलाका",
+    "card": {
+     "at": 15.12,
+     "icon": "warn",
+     "top": "श्रीनगर हवाई अड्डा",
+     "bottom": "सुबह 11 बजे तक सब रद्द",
+     "color": "orange"
+    },
+    "source": "स्रोत: डेली एक्सेलसियर, 27 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 19.16,
+   "kind": "cards",
+   "bg": "img:sonamarg_meadow_2ft_snow_red_blanket_dawn_lowangle",
+   "bg_opts": {
+    "dim": 0.38,
+    "z0": 1.06,
+    "z1": 1.06,
+    "f0": [
+     0.3,
+     0.55
+    ],
+    "f1": [
+     0.7,
+     0.5
+    ]
+   },
+   "params": {
+    "tag": "कश्मीर की सड़कें",
+    "tag_color": "orange",
+    "items": [
+     {
+      "at": 19.16,
+      "title": "सोनमर्ग: 5 फ़ुट+ बर्फ़",
+      "sub": "ज़मीन पर जमी बर्फ़",
+      "icon": "flake",
+      "color": "ice"
+     },
+     {
+      "at": 22.16,
+      "title": "मुग़ल रोड बंद",
+      "sub": "पीर की गली पर",
+      "icon": "warn",
+      "color": "red"
+     },
+     {
+      "at": 22.98,
+      "title": "ज़ोजिला बंद",
+      "sub": "श्रीनगर-लेह रास्ता",
+      "icon": "warn",
+      "color": "red"
+     }
+    ],
+    "source": "स्रोत: ग्रेटर कश्मीर, कश्मीर ऑब्ज़र्वर, 27 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 24.64,
+   "kind": "statement",
+   "bg": "img:pahalgam_lidder_snow_bridge_noon_aerial",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.22,
+    "z1": 1.04,
+    "f0": [
+     0.5,
+     0.35
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ]
+   },
+   "params": {
+    "lines": [
+     {
+      "at": 24.64,
+      "text": "मौसम विभाग",
+      "size": 56,
+      "pill": "blue",
+      "y": 430
+     },
+     {
+      "at": 26.0,
+      "text": "28 दिसंबर तक",
+      "size": 110,
+      "color": "yellow",
+      "y": 610
+     },
+     {
+      "at": 27.2,
+      "text": "भारी बर्फ़ और बारिश",
+      "size": 76,
+      "color": "white",
+      "y": 780
+     },
+     {
+      "at": 28.88,
+      "text": "29 से सुधार की उम्मीद",
+      "size": 56,
+      "pill": "green",
+      "y": 1000
+     }
+    ],
+    "source": "स्रोत: मौसम विभाग (डेली एक्सेलसियर, 27 दिसंबर)"
+   }
+  },
+  {
+   "t": 31.68,
+   "kind": "big_number",
+   "bg": "img:manali_solang_jam_colourful_suvs_volvo_noon_aerial",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.05,
+    "z1": 1.25,
+    "f0": [
+     0.5,
+     0.8
+    ],
+    "f1": [
+     0.5,
+     0.55
+    ]
+   },
+   "params": {
+    "tag": "मनाली खुला, पर भीड़ भारी",
+    "tag_color": "orange",
+    "at": 37.2,
+    "value": 15,
+    "label": "किलोमीटर = 4 से 5 घंटे",
+    "sub": "रांगड़ी से सोलंग नाला · मनाली में 15,000+ गाड़ियाँ",
+    "source": "स्रोत: द ट्रिब्यून, 27 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 40.52,
+   "kind": "split",
+   "bg": "img:atal_tunnel_blue_hatchback_chains_morning_lowangle",
+   "bg_opts": {
+    "dim": 0.45,
+    "blur": 3,
+    "z0": 1.1,
+    "z1": 1.1,
+    "f0": [
+     0.7,
+     0.5
+    ],
+    "f1": [
+     0.3,
+     0.5
+    ]
+   },
+   "params": {
+    "title": {
+     "at": 40.52,
+     "text": "आगे कौन जा सकता है?"
+    },
+    "left": {
+     "name": "आम गाड़ियाँ",
+     "color": "green"
+    },
+    "right": {
+     "name": "सिर्फ़ 4×4",
+     "color": "orange"
+    },
+    "line_at": 40.6,
+    "items": [
+     {
+      "at": 40.9,
+      "side": "l",
+      "text": "सोलंग नाले तक"
+     },
+     {
+      "at": 41.44,
+      "side": "r",
+      "text": "अटल टनल तक"
+     },
+     {
+      "at": 44.56,
+      "side": "both",
+      "text": "लाहौल-स्पीति: 156 सड़कें बंद"
+     },
+     {
+      "at": 48.16,
+      "side": "both",
+      "text": "हिमाचल: आज-कल ऑरेंज अलर्ट"
+     }
+    ],
+    "source": "स्रोत: द ट्रिब्यून, पत्रिका, 27 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 50.82,
+   "kind": "plan",
+   "bg": "img:shimla_colourful_roofs_clear_sky_yellow_sign_sunrise_lowangle",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.2,
+    "z1": 1.04,
+    "f0": [
+     0.4,
+     0.4
+    ],
+    "f1": [
+     0.55,
+     0.55
+    ]
+   },
+   "params": {
+    "badge": "सुज़ू का प्लान",
+    "question": {
+     "at": 52.24,
+     "text": "आज-कल ये सफ़र टालिए"
+    },
+    "chips": [
+     {
+      "at": 53.12,
+      "icon": "warn",
+      "text": "ऊँचे इलाके"
+     },
+     {
+      "at": 54.16,
+      "icon": "warn",
+      "text": "कश्मीर"
+     }
+    ],
+    "box": {
+     "at": 55.89,
+     "top": "सूखा मौसम (अनुमान)",
+     "big": "30 दिसंबर",
+     "bottom": "न्यू ईयर की खिड़की"
+    }
+   }
+  },
+  {
+   "t": 62.45,
+   "kind": "list",
+   "bg": "img:kufri_fresh_snow_red_car_ponies_golden_aerial",
+   "bg_opts": {
+    "dim": 0.42,
+    "blur": 2,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.7
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ]
+   },
+   "params": {
+    "badge": "न्यू ईयर टिप",
+    "items": [
+     {
+      "at": 62.45,
+      "text": "मनाली: सुबह जल्दी निकलिए"
+     },
+     {
+      "at": 64.56,
+      "text": "होटल पहले से बुक कीजिए"
+     },
+     {
+      "at": 66.4,
+      "text": "कॉल: +91 70874 88961",
+      "icon": "check"
+     }
+    ]
+   }
+  },
+  {
+   "t": 69.28,
+   "kind": "cta",
+   "bg": "img:gulmarg_hut_samovar_snowfall_bluehour_lowangle",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.2,
+    "z1": 1.05,
+    "f0": [
+     0.35,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.5
+    ]
+   },
+   "params": {
+    "line1": "फ़ॉलो कीजिए",
+    "line2": {
+     "at": 70.22,
+     "text": "और ये रील भेजिए"
+    },
+    "follow_at": 69.28,
+    "share": {
+     "at": 70.64,
+     "top": "उस दोस्त को",
+     "bottom": "जो कश्मीर-मनाली जा रहा है"
+    }
+   }
+  }
+ ]
+}
