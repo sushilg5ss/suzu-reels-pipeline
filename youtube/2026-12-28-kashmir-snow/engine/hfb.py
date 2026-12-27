@@ -60,12 +60,12 @@ def plan_side():return '<g><path d="M20 70Q24 44 70 44H300Q352 46 372 74Q352 96 
 def topi(w,h,id="tp"):
     """road-barrier stripes"""
     return f'<svg width="{w}" height="{h}" class="topi"><defs><pattern id="{id}" width="120" height="120" patternUnits="userSpaceOnUse" patternTransform="rotate(-38)"><rect width="120" height="120" fill="#F4F8FC"/><rect width="60" height="120" fill="#F0482A"/></pattern></defs><rect width="100%" height="100%" fill="url(#{id})"/></svg>'
-def fl(seed,n,kind):
+def fl(seed,n,kind,w=1920):
     """seeded snow or rain"""
-    r=random.Random(int(seed));o=""
+    r=random.Random(int(seed));o="";w=int(w)
     for i in range(int(n)):
-        if kind=="snow":s=r.uniform(4,13);o+=f'<i class="fl" data-d="{r.uniform(5,9):.2f}" data-o="{r.random():.3f}" data-s="{r.uniform(-60,60):.0f}" style="left:{r.uniform(-20,1920):.0f}px;width:{s:.0f}px;height:{s:.0f}px;opacity:{r.uniform(.45,.95):.2f}"></i>'
-        else:o+=f'<i class="rn" data-d="{r.uniform(.45,.7):.2f}" data-o="{r.random():.3f}" style="left:{r.uniform(-100,2000):.0f}px;height:{r.uniform(40,90):.0f}px;opacity:{r.uniform(.25,.6):.2f}"></i>'
+        if kind=="snow":s=r.uniform(4,13);o+=f'<i class="fl" data-d="{r.uniform(5,9):.2f}" data-o="{r.random():.3f}" data-s="{r.uniform(-60,60):.0f}" style="left:{r.uniform(-20,w):.0f}px;width:{s:.0f}px;height:{s:.0f}px;opacity:{r.uniform(.45,.95):.2f}"></i>'
+        else:o+=f'<i class="rn" data-d="{r.uniform(.45,.7):.2f}" data-o="{r.random():.3f}" style="left:{r.uniform(-100,w+80):.0f}px;height:{r.uniform(40,90):.0f}px;opacity:{r.uniform(.25,.6):.2f}"></i>'
     return o
 def op(k,a,b,v="car",cls=''):
     V={"car":(car(),1.35,772),"suv":(suv(),1.3,746),"bus":(bus(),1.05,752),"toy":(toy(4),1.3,768),"red":(car("#E03048","0","#a81f36"),1.35,772)}

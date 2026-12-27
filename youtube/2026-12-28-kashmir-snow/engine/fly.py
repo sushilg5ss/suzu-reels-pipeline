@@ -239,14 +239,16 @@ def custom_frames(k, times=None):
                 if x not in cs: cs[x] = cap_sprite(x)
                 cs[x].draw(fr, 1); break
         yield trans(fr, t - s["t"])
+def bigtext(t, size, fill=WHITE):
+    tw = int(width(t, size, "ExtraBold")) + 80; im = canvas(tw, size * 1.75); b = int(size * 1.15); d = ImageDraw.Draw(im); draw_text(d, 40, b + 6, t, size, "ExtraBold", (4, 14, 30, 150), 26, (4, 14, 30, 150)); im = im.filter(ImageFilter.GaussianBlur(9)); draw_text(ImageDraw.Draw(im), 40, b, t, size, "ExtraBold", fill, max(8, size // 24), NAVY); return im
 def o_hero(s):
-    t = s["t"]; a = text_sprite(s["text"], 300, "ExtraBold", WHITE); b = text_sprite(s["sub"], 62, "Bold", GOLD)
-    return [Sprite(a, (W - a.width) // 2, 250, t, dy=60, dur=.9), Sprite(b, (W - b.width) // 2, 690, t + .5, dy=30, dur=.6)]
+    t = s["t"]; a = bigtext(s["text"], 300); b = pill(s["sub"], 92, RED, WHITE, "ExtraBold", 46, 14)
+    return [Sprite(a, (W - a.width) // 2, 230, t, dy=60, dur=.7), Sprite(b, (W - b.width) // 2, 700, t + .45, dy=30, dur=.45)]
 def o_chip(s):
     t = s["t"] + .2; w = int(max(width(s["text"], 78, "ExtraBold"), width(s.get("sub", ""), 38, "SemiBold"))) + 90; im = panel(w, 196, alpha=225); d = ImageDraw.Draw(im); draw_text(d, 46, 96, s["text"], 78, "ExtraBold", GOLD); draw_text(d, 46, 160, s.get("sub", ""), 38, "SemiBold", WHITE)
     return [Sprite(im, 80, s.get("y", 716), t, dx=-70, dy=0, dur=.5)]
 def o_quote2(s):
-    a = text_sprite(s["lines"][0], 104, "ExtraBold", GOLD); b = text_sprite(s["lines"][1], 48, "Bold", WHITE); return [Sprite(a, (W - a.width) // 2, 560, s["t"], dy=26, dur=1.0), Sprite(b, (W - b.width) // 2, 740, s["t"] + .8, dy=20, dur=.9)]
+    a = bigtext(s["lines"][0], 150); b = pill(s["lines"][1], 48, NAVY, WHITE, "Bold", 36, 14); return [Sprite(a, (W - a.width) // 2, 500, s["t"], dy=26, dur=.8), Sprite(b, (W - b.width) // 2, 760, s["t"] + .6, dy=20, dur=.6)]
 OV.update(hero=o_hero, chip=o_chip, quote2=o_quote2)
 
 def c_hf(s, k):
