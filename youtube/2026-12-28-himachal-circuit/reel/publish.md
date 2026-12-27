@@ -8,3 +8,5 @@ Files: https://sushilg5ss.github.io/suzu-reels-media/reels/2026-12-28-himachal-t
 
 Approved by the owner 28 Dec 02:07 (voice checked). Boost asked: ₹200 shared pool, IG + FB, one day.
 Campaign 52623957320395 (₹200 lifetime, 28 Dec 08:00 to 29 Dec 08:00), ad sets IG 52623957324195, FB 52623957331795 (Delhi NCR, Chandigarh, Punjab, Haryana, 18-65). Ads must be added after the posts are live.
+
+28 Dec 02:15: two one-time cloud tasks (no laptop needed): 06:57 IST = Instagram post, Facebook check, ads in the ₹200 pool, one YouTube try; 14:20 IST = YouTube Short only if it is not up yet.
