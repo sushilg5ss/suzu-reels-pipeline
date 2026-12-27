@@ -6,5 +6,5 @@
 - Two vertical reels (54 s and 65 s, voice cut from the film, no new speech), posted 26 Dec 2026, about 23:25 to 23:35 IST:
   - 1 "जिस दिन पूरा शहर डूब गया": https://www.instagram.com/reel/Dha8l4LBYeA/ , https://www.facebook.com/reel/1229983999593806/
   - 2 "अंदर क्या फटा?": https://www.instagram.com/reel/Dha87UTMhKG/ , https://www.facebook.com/reel/2216579772581558/
-  - YouTube: Zapier upload throttled at 23:28 and 23:33. Retry 27 Dec 09:07 (1) and 18:37 (2). Check the uploads playlist first.
+  - YouTube: Short 1 live since 27 Dec 15:32: https://youtu.be/ZPtFrMWWpiA (related video still to be set in Studio). Short 2 planned 28 Dec 18:37. Check the uploads playlist first.
 - Boost asked by the owner 26 Dec 23:36: campaign 52623844978195, ₹400 lifetime pool, both reels, Instagram + Facebook, Himachal only, 27 Dec 06:00 to 28 Dec 06:00 (Facebook gets at least ₹100).
