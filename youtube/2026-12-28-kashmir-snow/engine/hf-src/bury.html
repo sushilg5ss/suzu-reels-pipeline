@@ -1,0 +1,19 @@
+<!--CSS-->
+<section class="sc" id="A" style="background:linear-gradient(180deg,#081428,#15305a 55%,#3a5f8c)"><svg class="f">{{peaks:4:760:470:#12284a:#8fabcb}}{{peaks:9:860:330:#0d2140:#a9c1dc}}
+<g id="hotel"><path d="M1060 900V430H1720V900Z" fill="#7b4a33"/><path d="M1060 640H1720V652H1060ZM1060 560H1720" fill="#5d3625"/><path d="M1010 440L1120 300H1660L1770 440Z" fill="#1f6b52"/><path d="M1010 440L1120 300H1660L1770 440L1700 424Q1390 330 1080 424Z" fill="#eef5fb"/></g><g id="hw"></g>
+<g id="house"><path d="M190 900V600H640V900Z" fill="#8a5a3c"/><path d="M150 606L290 470H540L680 606Z" fill="#a33b2c"/><path d="M150 606L290 470H540L680 606Q600 560 415 566Q240 560 150 606Z" fill="#eef5fb"/><rect x="240" y="690" width="90" height="90" fill="#FFD27a" id="w1"/><rect x="500" y="690" width="90" height="90" fill="#FFD27a" id="w2"/><rect x="368" y="700" width="96" height="200" fill="#4a2c1c"/></g>
+<g id="snow"><path id="sp" fill="#EAF2FA"/><path id="sp2" fill="#C5D6E8"/></g>
+<g id="rul"><path d="M850 900V600" stroke="#fff" stroke-width="8"/></g></svg>{{fl:3:120:snow}}
+<div id="dim" style="position:absolute;inset:0;background:#030a18;opacity:0"></div>
+<div class="a x sh t0" style="left:110px;top:150px;font-size:96px">एक मंज़िला मकान</div><div class="a x g sh t0" style="left:110px;top:270px;font-size:76px">लगभग पूरा ढक जाए</div>
+<div class="a x r sh p1" style="left:110px;top:150px;font-size:112px">3 दिन से बिजली नहीं</div><div class="a sb sh p1" style="left:114px;top:290px;font-size:54px">सोनमर्ग के कई होटल अँधेरे में</div>
+<div class="pn dz" style="left:110px;top:150px;width:800px;height:250px;border-left:12px solid #F0482A"><div class="a x" style="left:44px;top:18px;font-size:64px">जनरेटर का डीज़ल</div><div style="position:absolute;left:44px;top:128px;width:640px;height:74px;border:5px solid #fff;border-radius:14px"></div><div id="fuel" style="position:absolute;left:54px;top:138px;width:620px;height:54px;border-radius:8px;background:#F0482A;transform-origin:0 50%"></div></div>
+<div class="a x sh p3" style="left:110px;top:140px;font-size:136px">सैकड़ों सैलानी</div><div class="a x r sh p3" style="left:114px;top:310px;font-size:84px">होटलों में फँसे हैं</div></section>
+<!--JS-->
+first('#A');fall();$('#sp').setAttribute('d',DRIFT(-20,1960,600,1.2));$('#sp2').setAttribute('d',DRIFT(-20,1960,652,1));
+let W='';for(let r=0;r<3;r++)for(let c=0;c<7;c++)W+=`<rect class="hw" x="${1092+c*88}" y="${462+r*146}" width="58" height="78" fill="#FFD27a"/>`;NS('#hw',W);
+let R='';for(let f=0;f<=10;f+=2)R+=`<path d="M850 ${900-f*30}H${f==10?910:882}" stroke="#fff" stroke-width="7"/>`+(f>=4&&f<10?`<text x="836" y="${912-f*30}" text-anchor="end" font-size="34" font-weight="800" fill="#fff">${f}</text>`:'');NS('#rul',R+'<text x="800" y="576" font-size="44" font-weight="800" fill="#7FE0FF">10 फ़ुट</text>');
+tl.fromTo('#snow',{y:285},{y:0,duration:2.7,ease:'power1.inOut'},.1);rise('.t0',.15,{st:.15});off('.t0',C.power-.25,.2);
+[.05,.18,.34].forEach((d,i)=>tl.set('.hw,#w1,#w2',{attr:{fill:i%2?'#FFD27a':'#22344f'}},C.power+d));tl.to('#dim',{opacity:.34,duration:.4},C.power+.3);rise('.p1',C.power+.05,{st:.1});off('.p1',C.diesel-.22,.2);
+slide('.dz',C.diesel);tl.fromTo('#fuel',{scaleX:.62},{scaleX:.07,duration:1.7,ease:'power1.inOut'},C.diesel+.3);tl.to('#fuel',{opacity:.25,duration:.22,yoyo:true,repeat:5,ease:'none'},C.people-1.2);off('.dz',C.people-.2,.2);
+rise('.p3',C.people,{st:.14});tl.set('.hw',{attr:{fill:'#3a4d68'}},C.people);tl.to($$('.hw').filter((e,i)=>[1,3,4,8,9,12,16,19].includes(i)),{attr:{fill:'#ffc56b'},duration:.25,stagger:.14},C.people+.3);

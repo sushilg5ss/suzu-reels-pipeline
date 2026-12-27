@@ -1,0 +1,11 @@
+<!--CSS-->
+{{op2:असली नाप देखो:कहाँ कितनी:बर्फ़ गिरी?}}
+<section class="sc" id="A" style="background:linear-gradient(180deg,#0c2344,#2a4d7a 75%,#5c82ab)"><svg class="f"><g opacity=".5">{{peaks:41:900:520:#16325a:#b8cde4}}</g><path d="M0 880H1920V1080H0Z" fill="#1b2c44"/><g id="g"></g><path id="hl" d="M150 508H1880" stroke="#FFC83D" stroke-width="5" stroke-dasharray="18 14"/><g id="m0"></g></svg>{{fl:33:60:snow}}
+<div class="a x sh" id="hx" style="left:60px;top:430px;font-size:48px;color:#FFC83D">6 फ़ुट</div><div id="T"></div></section>
+<!--JS-->
+first('#op');op2(C.man);fall();cut('#op','#A',C.man-.2);
+const F=62,G=[['sri','श्रीनगर','करीब 1 फ़ुट',1,1,560],['mug','पीर की गली','6 फ़ुट से ऊपर',6.4,6.4,900],['zoj','ज़ोजिला','करीब 9 फ़ुट',9,9,1240],['son','सोनमर्ग','8 से 10 फ़ुट',8,10,1580]];
+NS('#m0',MAN(250,880,372,'#F4F8FC'));NS('#g','<defs>'+G.map(q=>`<clipPath id="c${q[0]}"><rect x="${q[5]-150}" y="200" width="300" height="680" rx="8"/></clipPath>`).join('')+'</defs>'+G.map(q=>`<g id="k${q[0]}" opacity="0"><rect x="${q[5]-150}" y="200" width="300" height="680" rx="14" fill="#081a33" opacity=".45"/>${MAN(q[5],880,372,'#FFC83D')}<g clip-path="url(#c${q[0]})"><g class="lv">${q[4]>q[3]?`<path d="${DRIFT(q[5]-152,q[5]+152,880-q[4]*F,.7)}" fill="#A9D3EE" opacity=".8"/>`:''}<path d="${DRIFT(q[5]-152,q[5]+152,880-q[3]*F,.7)}" fill="#EDF4FB"/></g></g></g>`).join(''));
+NS('#T',G.map(q=>`<div class="a x c sh" id="t${q[0]}" style="left:${q[5]-190}px;width:380px;top:${q[3]<3?340:Math.max(70,880-q[4]*F-150)}px"></div>`).join(''));
+line('#hl',C.man+.5,.7);tl.fromTo('#m0',{y:420},{y:0,duration:.55,ease:'back.out(1.1)',immediateRender:true},C.man+.15);pop('#hx',C.man+.9);
+G.forEach(q=>{const t=C[q[0]],h=q[4]*F;$('#t'+q[0]).innerHTML=`<div style="font-size:52px">${q[1]}</div><div class="${q[3]>5?'r':'g'}" style="font-size:54px;line-height:1.2">${q[2]}</div>`;tl.fromTo('#k'+q[0],{opacity:0},{opacity:1,duration:.3},t-.05);tl.fromTo('#k'+q[0]+' .lv',{y:h+20},{y:0,duration:q[0]=='sri'?.8:q[0]=='mug'?3.0:1.5,ease:'power1.inOut',immediateRender:true},t+.3);rise('#t'+q[0],t+.25)});shake('#stage',C.gone+.1,7);

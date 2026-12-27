@@ -9,3 +9,12 @@
 - Forecast: better from 29 Dec, mostly dry to 3 Jan, light snow on higher reaches night of 30 Dec (MeT director Mukhtar Ahmad via NewsDrum 27 Dec 08:16). 
 - Past: 28 Dec 2024 all flights cancelled, resumed 29 Dec (Tribune/PTI); 27 Jan 2026 flights next day, highway shut (NewsDrum); Jan 2020 highway opened after 4 days, 5,000+ vehicles (HT 18 Jan 2020).
 - Refund, police timing 10 am to 4 pm, 112, avalanche warning above 2,200 m in 7 districts incl. Ganderbal: NewsDrum 27 Dec. Chains: Deccan Herald 27 Dec.
+
+## Second check, 28 Dec 02:20 to 03:00 IST (final script in parts/1..13)
+- Sonamarg: about 9 ft (BBC), over 10 ft (Kashmir Life), 12 ft (GNS / Nation Press). Film says 8 to 10 ft and explains why numbers differ. Zojila about 9 ft, Peer Ki Gali over 6 ft.
+- Cause: two back-to-back slow western disturbances (IMD Himachal, Shobhit Katiyar), Arabian Sea moisture and Pir Panjal lift (Sonam Lotus), strong El Nino pushing the jet south (Kieran Hunt, Reading, via BBC; Prof Romshoo).
+- MeT head Mukhtar Ahmad: highest December precipitation in five decades. Other outlets say "more than 35 years" (Kashmir Reader, Deccan Chronicle), so the film names him.
+- Deaths: 10 (Kashmir Reader, Federal, Deccan Chronicle), 11 (Asian Age), 12 (others); 6 to 9 missing. Odisha tourists: 4 in most reports, 3 in Nation Press.
+- 28 Dec flights: 22 cancelled (Global Kashmir 27 Dec 21:11); 9 in the earlier advisory list, 18 in Asian Age. Film: "at least 22".
+- Car in snow: NWS winter guidance (10 minutes an hour, clear the exhaust, window slightly open).
+- Before upload: check flights, NH-44, deaths, trains again. If changed: re-voice part 6/8/9 or write the change in the description and pinned comment.
