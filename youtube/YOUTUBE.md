@@ -27,7 +27,8 @@ gates below replace human review: never publish a video that fails a gate.
 | Mon, Wed, Fri | **Story Short** (9:16) | 75 to 115 s |
 | Sun | **Review**: numbers, strategy, topic bank, old-video SEO | – |
 
-घुमक्कड़ ज्ञान (21:10 task) also goes to YouTube daily, so the channel gets about 2 uploads a day, never more than 3.
+घुमक्कड़ ज्ञान (21:10 task) stopped going to YouTube on 27 Dec 2026 (weak 9 times in a row), so the channel gets 1 to 2 uploads
+a day, never more than 3.
 Every run also does **Old-video SEO** (below) after its main job.
 
 ## Start of every run

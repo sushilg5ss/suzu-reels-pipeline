@@ -7,16 +7,20 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 - DONE 2026-12-22 6lkdVCpEAP0: Shimla + Kufri in January
 - DONE 2026-12-23 tOTkG9qnBF0: Spiti Valley full circuit from Delhi, 10 days (owner's extra)
 - DONE 2026-12-24 mpBRovlPqL8: Kashmir in January (Gulmarg, Sonamarg, Pahalgam, train, 6-day plan, cost)
+- todo (SIBLING of Shimla, 18,586 views in 5 days; next guide): Shimla in February 2027: snow odds in February, Kufri, Narkanda, Chail, Mall Road ice skating rink season, 3-4 day plan, cost (a viewer asked on the Shimla guide on 27 Dec: "February me shimla aa skte hain kya snowfall"). Check IMD Shimla February snow history and the rink season from official or news sources; never promise snow; page shimla-in-february if it exists
+- todo (SIBLING of Kashmir, 10,107 views in 3 days): Gulmarg in winter: gondola phase 1 and 2 (fares, closures on bad-weather days: shut on 25 Dec 2026, PTI via Siasat), skiing for beginners, where to stay, Tangmarg, Drung, cost. Check fares on the official JKCCL gondola site; page kashmir-trip-cost
+- todo (SIBLING of Kashmir; search term "aru valley pahalgam in winter" brought 19 views in 28 days): Pahalgam + Aru Valley + Betaab in winter. Aru about 12 km from Pahalgam, 2,414 m, Anantnag district, base for Kolahoi glacier and Tarsar-Marsar treks (Wikipedia); first snow of 2025-26 in Aru on 23 Dec 2025 and roads stayed open (Greater Kashmir 23 Dec 2025); 25 Dec 2026 snow: Pahalgam min −0.6 C, NH-44 and flights stopped, Pahalgam road not listed as shut (PTI via Siasat 25 Dec 2026). Check road status, pony and taxi union rates from the J&K tourism or district site, and the security situation from news before making it
+- todo (SIBLING of Haridwar Kumbh, 1,915 views in 2 days): Haridwar + Rishikesh 2-day plan: Har ki Pauri aarti, Mansa and Chandi Devi ropeways, Rishikesh bridges, rafting season, how to reach, cost. Official sources only; link the Kumbh film VDKZQrT1n_M
 - todo: Auli in January: snow, skiing, chairlift, Joshimath, cost (auli 165,000, Dec 368,000; a 15 min Hindi guide got 1.08 lakh views in 16 days), page auli-in-december. Ropeway shut since Jan 2023 and visitors' cars may be stopped at Joshimath: check both again
 - todo: Sissu + Atal Tunnel day trip from Manali (atal tunnel 110,000, sissu 110,000), page sissu, atal-tunnel
 - todo: 7 snow places near Delhi, distance and cost, page snowfall-near-delhi
 - todo: Kasol, Manikaran, Tosh complete guide (kasol 368,000), page kasol
 - todo: Malana complete guide: route from Jari, village rules, Jamlu, day trip (malana 22,200 + malana village 8,100; our no. 2 search term; Shorts by others at 3.5 to 4 million views, no strong Hindi guide), page malana-village. Cannabis only as a legal warning
 - todo (publish by 15 Jan): Manali in March 2027: snow left or not, Holi 23 March, cost (1,600, Jan and Feb 5,400), page best-time-to-visit-manali
-- todo: Haridwar Ardh Kumbh 2027: dates, snan, how to go, where to stay (ardh kumbh 2027 rising: 18,100 in Nov), official dates only
+- DONE 2026-12-25 VDKZQrT1n_M: Haridwar Kumbh 2027 full guide (owner's film)
 - todo: Winter Spiti: is it possible, route via Kinnaur, cost, risk (spiti valley 368,000), page spiti-in-winter, spiti-valley-trip-cost
 - todo: Manali complete guide, all seasons, 25 places (manali tourist places), page manali-ghumne-ki-jagah
-- todo: Narkanda + Hatu Peak in winter: beginners' ski slope, Hatu road (often shut after heavy snow), Tani Jubber lake, day trip vs stay, cost (Narkanda 2,708 m, about 60 km from Shimla, Hatu 8 km: Wikipedia; Shimla guide 22 Dec mentions it as the deeper snow option), page hatu-peak-narkanda, narkanda-ka-mausam
+- todo (SIBLING of Shimla): Narkanda + Hatu Peak in winter: beginners' ski slope, Hatu road (often shut after heavy snow), Tani Jubber lake, day trip vs stay, cost (Narkanda 2,708 m, about 60 km from Shimla, Hatu 8 km: Wikipedia; Shimla guide 22 Dec mentions it as the deeper snow option), page hatu-peak-narkanda, narkanda-ka-mausam
 - todo: Jibhi, Shoja, Jalori Pass (jibhi 33,100), page jibhi-in-winter
 - todo: Dharamshala, McLeod Ganj, Triund (18,100, May 40,500), page dharamshala-tourist-places
 - todo: Dalhousie, Khajjiar, Chamba, page dalhousie
@@ -41,6 +45,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 - todo: Bhangarh: the board that forbids night entry (135,000)
 - todo: Kalka to Shimla: Barog tunnel 33 and Baba Bhalku
 - todo (Jan, while it is frozen): Drung, Kashmir: the waterfall that turns into a curtain of ice. Drung village near Tangmarg, Baramulla district, on the way to Gulmarg; freezes in sub-zero spells (Greater Kashmir 18 Dec 2024; India TV: Tangmarg tehsil, about 47 km from Srinagar). Our 9 s 2024 clip of it got 2,568 views with no description. Freezing is not certain: say so, and check a fresh news report before making it
+- todo (SIBLING of Haridwar Kumbh): Kumbh 2027 snan days in 90 s: which dates, why these dates (official mela dates only), link VDKZQrT1n_M
 - todo: Haridwar: why the Kumbh comes back, the planets behind the dates
 - todo: Chanderkhani / Naggar castle: the stone carried by bees (legend)
 - todo: Trilokinath, Pattan valley, Lahaul: a day out from Keylong (our page lahaul-valley); the temple is said to be holy to both Hindus and Buddhists: verify both traditions and the idol story in 2 non-travel-company sources first
