@@ -1,0 +1,303 @@
+{
+ "date_label": "28 दिसंबर 2026",
+ "series": "ghumakkad-gyaan",
+ "brand": [
+  "घुमक्कड़",
+  "ज्ञान"
+ ],
+ "ticker": [],
+ "music": "travel_upbeat.mp3",
+ "no_captions_from": 41.05,
+ "impacts": [
+  9.84,
+  18.8,
+  27.16,
+  37.56
+ ],
+ "end": {
+  "line": "रोज़ नया घुमक्कड़ ज्ञान"
+ },
+ "cover": {
+  "bg": "img:cover_airport_fog_jet",
+  "kicker": "घुमक्कड़ ज्ञान",
+  "title": [
+   "फ़्लाइट रद्द?",
+   "पैसा मिलेगा?"
+  ],
+  "highlight": "नियम जो कोई नहीं बताता",
+  "date": ""
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:airport_apron_dense_fog_jet_orange_lights_dawn_lowangle",
+   "bg_opts": {
+    "dim": 0.25,
+    "z0": 1.0,
+    "z1": 1.15,
+    "f0": [
+     0.35,
+     0.55
+    ],
+    "f1": [
+     0.45,
+     0.6
+    ]
+   },
+   "params": {
+    "badge": "नियम जो कोई नहीं बताता",
+    "line1": "फ़्लाइट रद्द?",
+    "line2": "मुआवज़ा मिलेगा?",
+    "line2_at": 2.27,
+    "pill": {
+     "at": 3.07,
+     "text": "बर्फ़ या कोहरा",
+     "color": "yellow"
+    }
+   }
+  },
+  {
+   "t": 4.24,
+   "kind": "split",
+   "bg": "img:delhi_airport_fog_plane_family_bluehour",
+   "bg_opts": {
+    "dim": 0.42,
+    "blur": 3,
+    "z0": 1.2,
+    "z1": 1.05,
+    "f0": [
+     0.6,
+     0.5
+    ],
+    "f1": [
+     0.4,
+     0.5
+    ]
+   },
+   "params": {
+    "tag": "नियम 1",
+    "title": {
+     "at": 5.68,
+     "text": "मौसम से फ़्लाइट रद्द"
+    },
+    "left": {
+     "name": "मिलेगा",
+     "color": "green"
+    },
+    "right": {
+     "name": "नहीं मिलेगा",
+     "color": "red"
+    },
+    "line_at": 6.18,
+    "items": [
+     {
+      "at": 7.36,
+      "side": "l",
+      "text": "दूसरी फ़्लाइट"
+     },
+     {
+      "at": 8.44,
+      "side": "l",
+      "text": "या पूरा रिफ़ंड"
+     },
+     {
+      "at": 9.84,
+      "side": "r",
+      "text": "मुआवज़ा"
+     },
+     {
+      "at": 11.72,
+      "side": "both",
+      "text": "मौसम किसी के बस में नहीं"
+     }
+    ],
+    "source": "स्रोत: डीजीसीए नियम (दैनिक जागरण, 22 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 13.45,
+   "kind": "fact",
+   "bg": "img:airport_apron_dense_fog_jet_orange_lights_dawn_lowangle",
+   "bg_opts": {
+    "dim": 0.38,
+    "z0": 1.35,
+    "z1": 1.15,
+    "f0": [
+     0.3,
+     0.6
+    ],
+    "f1": [
+     0.6,
+     0.62
+    ]
+   },
+   "params": {
+    "badge": "एयरलाइन की अपनी वजह",
+    "line": {
+     "at": 15.6,
+     "text": "आख़िरी 24 घंटे में रद्द"
+    },
+    "big": {
+     "at": 18.8,
+     "text": "10,000 तक",
+     "color": "yellow"
+    },
+    "sub": {
+     "at": 19.28,
+     "text": "रुपये मुआवज़ा, रिफ़ंड के साथ"
+    },
+    "source": "स्रोत: डीजीसीए नियम (दैनिक जागरण, लोकसभा उत्तर)"
+   }
+  },
+  {
+   "t": 20.42,
+   "kind": "board",
+   "bg": "img:station_platform_fog_night_train_headlight_chai_kettle_street",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.0,
+    "z1": 1.14,
+    "f0": [
+     0.5,
+     0.45
+    ],
+    "f1": [
+     0.55,
+     0.5
+    ]
+   },
+   "params": {
+    "tag": "अब ट्रेन",
+    "tag_color": "orange",
+    "boards": [
+     {
+      "at": 21.55,
+      "text": "3 घंटे लेट",
+      "label": "और आप नहीं जाना चाहते?",
+      "y": 640
+     }
+    ],
+    "ticket": {
+     "at": 24.96,
+     "top": "छूटने से पहले टीडीआर भरें",
+     "text": "पूरा पैसा वापस"
+    }
+   }
+  },
+  {
+   "t": 28.45,
+   "kind": "cards",
+   "bg": "img:fog_blue_train_headlight_platform_dawn",
+   "bg_opts": {
+    "dim": 0.4,
+    "blur": 2,
+    "z0": 1.05,
+    "z1": 1.2,
+    "f0": [
+     0.65,
+     0.5
+    ],
+    "f1": [
+     0.4,
+     0.45
+    ]
+   },
+   "params": {
+    "tag": "ट्रेन ही रद्द?",
+    "tag_color": "orange",
+    "items": [
+     {
+      "at": 28.84,
+      "title": "ट्रेन रद्द",
+      "sub": "ई-टिकट का पैसा अपने आप वापस",
+      "icon": "check",
+      "color": "green"
+     },
+     {
+      "at": 30.77,
+      "title": "कुछ भरना नहीं",
+      "sub": "कोई फ़ॉर्म नहीं, सब अपने आप",
+      "icon": "check",
+      "color": "green"
+     }
+    ],
+    "source": "स्रोत: रिपब्लिक वर्ल्ड, 7 अप्रैल 2026"
+   }
+  },
+  {
+   "t": 32.01,
+   "kind": "fact",
+   "bg": "img:station_platform_fog_night_train_headlight_chai_kettle_street",
+   "bg_opts": {
+    "dim": 0.42,
+    "blur": 2,
+    "z0": 1.4,
+    "z1": 1.2,
+    "f0": [
+     0.7,
+     0.7
+    ],
+    "f1": [
+     0.6,
+     0.55
+    ]
+   },
+   "params": {
+    "badge": "इस साल का नया नियम",
+    "line": {
+     "at": 33.8,
+     "text": "चलने से 8 घंटे के अंदर कैंसिल"
+    },
+    "big": {
+     "at": 37.56,
+     "text": "रिफ़ंड नहीं!",
+     "color": "red"
+    },
+    "sub": {
+     "at": 37.9,
+     "text": "कन्फ़र्म टिकट पर (पहले 4 घंटे)"
+    },
+    "card": {
+     "at": 38.96,
+     "icon": "warn",
+     "title": "तो क्या करें?",
+     "text": "निकलने से पहले स्टेटस देखें"
+    },
+    "source": "स्रोत: बिज़नेस टुडे, बिज़नेस स्टैंडर्ड (पीटीआई), 24 मार्च 2026"
+   }
+  },
+  {
+   "t": 41.05,
+   "kind": "cta",
+   "bg": "img:delhi_airport_fog_plane_family_bluehour",
+   "bg_opts": {
+    "dim": 0.45,
+    "blur": 3,
+    "z0": 1.05,
+    "z1": 1.25,
+    "f0": [
+     0.3,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.45
+    ]
+   },
+   "params": {
+    "line1": "ट्रेन कोहरे में फँसी?",
+    "line2": {
+     "at": 43.41,
+     "text": "कमेंट में बताइए"
+    },
+    "follow_at": 44.0,
+    "share": {
+     "at": 44.56,
+     "top": "जो आख़िरी मिनट पर कैंसिल करे —",
+     "bottom": "उस दोस्त को भेजिए"
+    }
+   }
+  }
+ ]
+}
