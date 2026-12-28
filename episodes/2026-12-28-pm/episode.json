@@ -1,0 +1,509 @@
+{
+ "date_label": "28 दिसंबर 2026",
+ "brand": [
+  "सुज़ू",
+  "ट्रैवल अपडेट"
+ ],
+ "music": "travel_upbeat.mp3",
+ "ticker": [
+  "इस साल मनाली में 4 लाख 4 हज़ार से ज़्यादा बाहर की गाड़ियाँ",
+  "बाहर की कार पर ग्रीन टैक्स 200 रुपये",
+  "अटल टनल नॉर्थ पोर्टल से कोकसर तक सड़क बंद",
+  "माल रोड पर 31 दिसंबर तक संगीत कार्यक्रम",
+  "विंटर कार्निवल 5 से 12 जनवरी",
+  "31 दिसंबर से नया पश्चिमी विक्षोभ"
+ ],
+ "no_captions_from": 75.72,
+ "impacts": [
+  3.28,
+  11.92,
+  26.6,
+  36.08,
+  54.56
+ ],
+ "cover": {
+  "bg": "img:manali_mall_road_newyear_music_stage_fairy_lights_bluehour_street",
+  "kicker": "न्यू ईयर अलर्ट",
+  "title": [
+   "31 दिसंबर",
+   "मनाली जा रहे?"
+  ],
+  "highlight": "पहले ये 5 बातें",
+  "date": "28 दिसंबर 2026"
+ },
+ "end": {
+  "line": "न्यू ईयर पर मनाली जा रहे हैं?"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:manali_mall_road_newyear_music_stage_fairy_lights_bluehour_street",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.75
+    ],
+    "f1": [
+     0.5,
+     0.55
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "31 दिसंबर",
+    "line1": "मनाली जा रहे हैं?",
+    "line2": "निकलने से पहले जान लीजिए",
+    "line2_at": 2.16,
+    "counter": {
+     "at": 3.28,
+     "value": 5,
+     "decimals": 0,
+     "suffix": "",
+     "label": "ज़रूरी बातें"
+    },
+    "pill": {
+     "at": 4.08,
+     "text": "सेव कर लीजिए!",
+     "color": "yellow"
+    }
+   }
+  },
+  {
+   "t": 4.8,
+   "kind": "title",
+   "bg": "img:gulaba_christmas_tree_red_jeep_chains_bluehour_lowangle",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.2,
+    "z1": 1.04,
+    "f0": [
+     0.65,
+     0.5
+    ],
+    "f1": [
+     0.35,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "title": "मनाली न्यू ईयर गाइड",
+    "subtitle": "31 दिसंबर से पहले 5 बातें",
+    "date_line": "सुज़ू ट्रैवल अपडेट | 28 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 7.72,
+   "kind": "big_number",
+   "bg": "img:manali_green_tax_barrier_car_queue_beas_golden_aerial",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.05,
+    "z1": 1.22,
+    "f0": [
+     0.6,
+     0.75
+    ],
+    "f1": [
+     0.6,
+     0.45
+    ],
+    "blur": 1
+   },
+   "snow": false,
+   "params": {
+    "tag": "1. भीड़",
+    "tag_color": "orange",
+    "at": 11.92,
+    "value": 4.04,
+    "decimals": 2,
+    "label": "लाख बाहर की गाड़ियाँ",
+    "sub": "इस साल 25 दिसंबर तक",
+    "source": "स्रोत: मनाली ग्रीन टैक्स बैरियर, ज़िला पर्यटन विभाग (दैनिक जागरण), 28 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 15.52,
+   "kind": "duo",
+   "bg": "img:solang_orange_4x4_chains_queue_noon",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.2,
+    "z1": 1.04,
+    "f0": [
+     0.5,
+     0.4
+    ],
+    "f1": [
+     0.5,
+     0.65
+    ],
+    "blur": 2
+   },
+   "snow": false,
+   "params": {
+    "head": "क्रिसमस पर मनाली",
+    "head_icon": "pin",
+    "pill": {
+     "at": 22.0,
+     "text": "न्यू ईयर पर और भीड़ तय"
+    },
+    "items": [
+     {
+      "at": 17.72,
+      "name": "एक शाम में करीब",
+      "value": 3650,
+      "suffix": "",
+      "label": "बाहर की गाड़ियाँ",
+      "color": "yellow"
+     },
+     {
+      "at": 21.2,
+      "name": "करीब",
+      "value": 90,
+      "suffix": "%",
+      "label": "होटल भरे",
+      "color": "orange"
+     }
+    ],
+    "source": "स्रोत: ज़िला पर्यटन विभाग, होटल कारोबारी (दैनिक जागरण), 28 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 23.0,
+   "kind": "bars",
+   "bg": "img:manali_market_evening",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.2,
+    "z1": 1.05,
+    "f0": [
+     0.4,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.5
+    ],
+    "blur": 4
+   },
+   "snow": false,
+   "params": {
+    "tag": "2. ग्रीन टैक्स",
+    "tag_color": "green",
+    "panel_title": "बाहर की गाड़ी पर टैक्स",
+    "unit": "रुपये",
+    "max": 500,
+    "items": [
+     {
+      "at": 26.16,
+      "label": "कार",
+      "value": 200
+     },
+     {
+      "at": 27.52,
+      "label": "बाइक",
+      "value": 100
+     },
+     {
+      "at": 28.96,
+      "label": "बड़ी गाड़ी",
+      "value": 500
+     }
+    ],
+    "footnote": {
+     "at": 29.72,
+     "text": "पैसे तैयार रखिए, लाइन छोटी रहेगी"
+    },
+    "source": "स्रोत: दैनिक जागरण, 28 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 30.92,
+   "kind": "board",
+   "bg": "img:koksar_road_buried_2ft_snow_closed_barrier_noon_lowangle",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.22,
+    "z1": 1.04,
+    "f0": [
+     0.45,
+     0.4
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ]
+   },
+   "snow": true,
+   "params": {
+    "tag": "3. अटल टनल के उस पार",
+    "tag_color": "red",
+    "boards": [
+     {
+      "at": 34.2,
+      "text": "कोकसर",
+      "label": "नॉर्थ पोर्टल से कोकसर",
+      "y": 660
+     }
+    ],
+    "stamp": {
+     "at": 36.08,
+     "text": "सड़क बंद",
+     "y": 760
+    },
+    "line": {
+     "at": 38.72,
+     "text": "ग्राम्फू-रोहतांग रोड भी बंद",
+     "size": 58,
+     "color": "yellow",
+     "y": 960
+    },
+    "ticket": {
+     "at": 37.36,
+     "top": "वहाँ बर्फ़ करीब",
+     "text": "ढाई फ़ुट"
+    },
+    "source": "स्रोत: हिमाचल स्केप (लाहौल-स्पीति), 28 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 40.92,
+   "kind": "fact",
+   "bg": "img:manali_mall_road_dj_stage_night_snow",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.3,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.45
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "4. मज़ा पक्का",
+    "line": {
+     "at": 43.2,
+     "text": "माल रोड पर संगीत कार्यक्रम"
+    },
+    "big": {
+     "at": 43.92,
+     "text": "31 दिसंबर तक",
+     "color": "yellow"
+    },
+    "sub": {
+     "at": 46.56,
+     "text": "विंटर कार्निवल: 5 से 12 जनवरी"
+    },
+    "source": "स्रोत: दैनिक जागरण, 28 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 49.72,
+   "kind": "plan",
+   "bg": "img:solang_red_gondola_christmas_snow_sunrise_aerial",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.2,
+    "z1": 1.04,
+    "f0": [
+     0.5,
+     0.35
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "5. मौसम (अनुमान)",
+    "question": {
+     "at": 50.69,
+     "text": "न्यू ईयर पर मौसम कैसा?"
+    },
+    "box": {
+     "at": 54.56,
+     "top": "मौसम खुलेगा",
+     "big": "30 दिसंबर",
+     "bottom": "अनुमान"
+    },
+    "chips": [
+     {
+      "at": 52.36,
+      "icon": "rain",
+      "text": "29: बारिश-बर्फ़"
+     },
+     {
+      "at": 55.76,
+      "icon": "snow",
+      "text": "31 से बदलाव"
+     }
+    ]
+   }
+  },
+  {
+   "t": 56.56,
+   "kind": "statement",
+   "bg": "img:manali_town_aerial_bluehour_snow_roofs",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.65,
+     0.5
+    ],
+    "f1": [
+     0.35,
+     0.5
+    ]
+   },
+   "snow": true,
+   "params": {
+    "lines": [
+     {
+      "at": 56.56,
+      "text": "31 दिसंबर से",
+      "size": 92,
+      "color": "yellow",
+      "y": 480
+     },
+     {
+      "at": 57.68,
+      "text": "नया पश्चिमी विक्षोभ",
+      "pill": "red",
+      "size": 62,
+      "y": 630
+     },
+     {
+      "at": 59.68,
+      "text": "कुल्लू के ऊँचे इलाकों में",
+      "size": 64,
+      "y": 800
+     },
+     {
+      "at": 61.2,
+      "text": "बर्फ़ संभव",
+      "size": 96,
+      "color": "ice",
+      "y": 940
+     }
+    ],
+    "source": "स्रोत: मौसम विभाग (द न्यूज़ हिमाचल), 28 दिसंबर 2026; 29-30 दिसंबर मॉडल अनुमान"
+   }
+  },
+  {
+   "t": 62.49,
+   "kind": "list",
+   "bg": "img:solang_snowfall_yellow_chai_stall_morning",
+   "bg_opts": {
+    "dim": 0.38,
+    "z0": 1.18,
+    "z1": 1.04,
+    "f0": [
+     0.5,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.35
+    ],
+    "blur": 3
+   },
+   "snow": false,
+   "params": {
+    "badge": "सुज़ू प्लान",
+    "items": [
+     {
+      "at": 63.72,
+      "text": "30 दिसंबर, सुबह जल्दी पहुँचें"
+     },
+     {
+      "at": 66.08,
+      "text": "गाड़ी होटल या तय पार्किंग में"
+     },
+     {
+      "at": 68.96,
+      "text": "बर्फ़ देखने सुबह-सुबह निकलें"
+     },
+     {
+      "at": 70.96,
+      "text": "1 दिन का बफ़र रखें"
+     }
+    ]
+   }
+  },
+  {
+   "t": 72.84,
+   "kind": "promo",
+   "bg": "img:hadimba_temple_deodar_christmas_snow_dusk_lanterns_lowangle",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.4
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ]
+   },
+   "snow": false,
+   "params": {
+    "head": "मनाली ट्रिप?",
+    "pill": {
+     "at": 73.23,
+     "text": "होटल और टैक्सी"
+    },
+    "card": {
+     "at": 73.88,
+     "text": "हमें कॉल कीजिए"
+    }
+   }
+  },
+  {
+   "t": 75.72,
+   "kind": "cta",
+   "bg": "img:manali_green_tax_barrier_car_queue_beas_golden_aerial",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.35,
+    "z1": 1.15,
+    "f0": [
+     0.6,
+     0.2
+    ],
+    "f1": [
+     0.55,
+     0.3
+    ]
+   },
+   "snow": false,
+   "params": {
+    "line1": "फ़ॉलो कीजिए",
+    "line2": {
+     "at": 76.7,
+     "text": "और ये रील भेजिए"
+    },
+    "follow_at": 75.72,
+    "share": {
+     "at": 77.28,
+     "top": "जो दोस्त 31 दिसंबर को",
+     "bottom": "मनाली जा रहा है, उसे भेजिए"
+    }
+   }
+  }
+ ]
+}
