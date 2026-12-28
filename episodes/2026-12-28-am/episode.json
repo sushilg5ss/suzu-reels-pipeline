@@ -1,0 +1,410 @@
+{
+ "date_label": "28 दिसंबर 2026",
+ "brand": [
+  "पहाड़ों का",
+  "मौसम बुलेटिन"
+ ],
+ "ticker": [
+  "कश्मीर: 29-31 दिसंबर मौसम सूखा रहने की उम्मीद",
+  "श्रीनगर में करीब 1 फ़ुट बर्फ़",
+  "जम्मू-श्रीनगर हाईवे बंद, 6,000+ गाड़ियाँ फँसी",
+  "हिमाचल: आज 4 ज़िलों में ऑरेंज अलर्ट",
+  "30 दिसंबर: ज़्यादातर जगह साफ़ मौसम (अनुमान)"
+ ],
+ "no_captions_from": 66.98,
+ "impacts": [
+  4.37,
+  10.96,
+  16.32,
+  19.4,
+  26.52,
+  36.6,
+  49.32
+ ],
+ "cover": {
+  "bg": "img:srinagar_dal_houseboats_snow_red_shikara_noon_lowangle",
+  "kicker": "कश्मीर + हिमाचल",
+  "title": [
+   "30 दिसंबर",
+   "सबसे सही दिन"
+  ],
+  "highlight": "बर्फ़ के बाद धूप",
+  "date": "28 दिसंबर 2026"
+ },
+ "end": {
+  "line": "कल सुबह फिर ताज़ा बुलेटिन"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:kullu_valley_sunrise_after_snowfall_colourful_houses_aerial",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.22,
+    "z1": 1.04,
+    "f0": [
+     0.5,
+     0.3
+    ],
+    "f1": [
+     0.5,
+     0.55
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "न्यू ईयर ट्रिप",
+    "line1": "बर्फ़ के बाद",
+    "line2": "धूप कब?",
+    "line2_at": 0.84,
+    "pill": {
+     "at": 3.2,
+     "text": "30 दिसंबर सबसे अच्छा दिन",
+     "color": "green"
+    }
+   }
+  },
+  {
+   "t": 5.44,
+   "kind": "title",
+   "bg": "img:dhauladhar_snow_clouds_golden_prayerflags",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.3,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.45
+    ]
+   },
+   "params": {
+    "title": "सुबह का बुलेटिन",
+    "subtitle": "कश्मीर + हिमाचल",
+    "date_line": "सुज़ू ट्रैवल्स | 28 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 8.6,
+   "kind": "duo",
+   "bg": "img:srinagar_dal_houseboats_snow_red_shikara_noon_lowangle",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.05,
+    "z1": 1.22,
+    "f0": [
+     0.5,
+     0.75
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ],
+    "blur": 2
+   },
+   "snow": false,
+   "params": {
+    "head": "कश्मीर",
+    "head_icon": "pin",
+    "pill": {
+     "at": 12.45,
+     "text": "10 साल से ज़्यादा में सबसे भारी"
+    },
+    "items": [
+     {
+      "at": 10.96,
+      "name": "श्रीनगर में बर्फ़",
+      "value": 1,
+      "suffix": "",
+      "label": "फ़ुट, करीब",
+      "color": "yellow"
+     },
+     {
+      "at": 16.32,
+      "name": "उड़ानें रद्द",
+      "value": 3,
+      "suffix": "",
+      "label": "दिन लगातार",
+      "color": "orange"
+     }
+    ],
+    "source": "स्रोत: पीटीआई (कश्मीर रीडर), राइज़िंग कश्मीर, 28 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 17.64,
+   "kind": "big_number",
+   "bg": "img:jammu_highway_landslide_truck_queue_excavator_golden_aerial",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.2,
+    "z1": 1.04,
+    "f0": [
+     0.6,
+     0.6
+    ],
+    "f1": [
+     0.45,
+     0.45
+    ]
+   },
+   "params": {
+    "tag": "जम्मू-श्रीनगर हाईवे बंद",
+    "tag_color": "red",
+    "at": 19.4,
+    "value": 6000,
+    "suffix": "+",
+    "label": "गाड़ियाँ फँसी",
+    "sub": "लखनपुर से रामबन तक",
+    "card": {
+     "at": 21.76,
+     "icon": "warn",
+     "top": "वैष्णो देवी यात्रा",
+     "bottom": "तीसरे दिन भी रुकी",
+     "color": "orange"
+    },
+    "source": "स्रोत: डेली एक्सेलसियर, 28 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 24.4,
+   "kind": "fact",
+   "bg": "img:gulmarg_chalets_golden_snow",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.04,
+    "z1": 1.18,
+    "f0": [
+     0.3,
+     0.5
+    ],
+    "f1": [
+     0.7,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "अच्छी ख़बर",
+    "line": {
+     "at": 25.25,
+     "text": "मौसम विभाग: कश्मीर में"
+    },
+    "big": {
+     "at": 26.52,
+     "text": "29-31 दिसंबर",
+     "color": "yellow"
+    },
+    "sub": {
+     "at": 30.24,
+     "text": "मौसम आम तौर पर सूखा"
+    },
+    "source": "स्रोत: मौसम विभाग श्रीनगर (राइज़िंग कश्मीर, 28 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 31.32,
+   "kind": "map_alert",
+   "bg": "img:keylong_dawn_aerial_snow",
+   "bg_opts": {
+    "dim": 0.5,
+    "z0": 1.1,
+    "z1": 1.18,
+    "f0": [
+     0.5,
+     0.65
+    ],
+    "f1": [
+     0.5,
+     0.35
+    ],
+    "blur": 3
+   },
+   "snow": true,
+   "params": {
+    "tag": "हिमाचल: आज 28 दिसंबर",
+    "date_pill": "मौसम केंद्र शिमला",
+    "items": [
+     {
+      "at": 32.76,
+      "district": "chamba",
+      "level": "orange"
+     },
+     {
+      "at": 33.39,
+      "district": "kullu",
+      "level": "orange"
+     },
+     {
+      "at": 33.88,
+      "district": "kinnaur",
+      "level": "orange"
+     },
+     {
+      "at": 34.56,
+      "district": "lahaul-spiti",
+      "level": "orange"
+     }
+    ],
+    "legend": {
+     "orange": "ऑरेंज अलर्ट"
+    },
+    "source": "स्रोत: मौसम केंद्र शिमला (द ट्रिब्यून/पीटीआई, 27 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 36.4,
+   "kind": "big_number",
+   "bg": "img:rohtang_snow_walls_noon_aerial",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.04,
+    "z1": 1.22,
+    "f0": [
+     0.5,
+     0.4
+    ],
+    "f1": [
+     0.5,
+     0.7
+    ]
+   },
+   "params": {
+    "tag": "हिमाचल की सड़कें",
+    "tag_color": "orange",
+    "at": 36.6,
+    "value": 160,
+    "suffix": "+",
+    "label": "सड़कें बंद",
+    "sub": "लाहौल-स्पीति में 130 से ज़्यादा",
+    "card": {
+     "at": 41.96,
+     "icon": "warn",
+     "top": "31 दिसंबर से",
+     "bottom": "नया पश्चिमी विक्षोभ",
+     "color": "blue"
+    },
+    "source": "स्रोत: राज्य आपदा केंद्र (द ट्रिब्यून/पीटीआई 27 दिसंबर; दिव्य हिमाचल 28 दिसंबर)"
+   }
+  },
+  {
+   "t": 45.45,
+   "kind": "plan",
+   "bg": "img:manali_town_aerial_fresh_snow_clear_blue_sky_noon",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.2,
+    "z1": 1.04,
+    "f0": [
+     0.4,
+     0.6
+    ],
+    "f1": [
+     0.55,
+     0.45
+    ]
+   },
+   "params": {
+    "badge": "सुज़ू का प्लान",
+    "question": {
+     "at": 46.64,
+     "text": "आज-कल ये सफ़र टालिए"
+    },
+    "chips": [
+     {
+      "at": 47.4,
+      "icon": "warn",
+      "text": "ऊँचे इलाके"
+     },
+     {
+      "at": 46.88,
+      "icon": "warn",
+      "text": "आज और कल"
+     }
+    ],
+    "box": {
+     "at": 49.32,
+     "top": "साफ़ मौसम (अनुमान)",
+     "big": "30 दिसंबर",
+     "bottom": "निकलने का दिन"
+    }
+   }
+  },
+  {
+   "t": 54.44,
+   "kind": "list",
+   "bg": "img:kullu_wooden_hotel_golden_chai",
+   "bg_opts": {
+    "dim": 0.42,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.7
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ],
+    "blur": 2
+   },
+   "params": {
+    "badge": "न्यू ईयर टिप",
+    "items": [
+     {
+      "at": 54.44,
+      "text": "31 को फिर बारिश-बर्फ़ संभव"
+     },
+     {
+      "at": 57.56,
+      "text": "30 तक पहुँचिए, होटल बुक"
+     },
+     {
+      "at": 60.92,
+      "text": "कश्मीर: उड़ान-हाईवे खुलें तब"
+     },
+     {
+      "at": 64.27,
+      "text": "कॉल: +91 70874 88961",
+      "icon": "check"
+     }
+    ]
+   }
+  },
+  {
+   "t": 66.98,
+   "kind": "cta",
+   "bg": "img:shimla_christ_church_clock_glow_snow_bluehour_lowangle",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.2,
+    "z1": 1.05,
+    "f0": [
+     0.35,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.5
+    ]
+   },
+   "params": {
+    "line1": "फ़ॉलो कीजिए",
+    "line2": {
+     "at": 67.89,
+     "text": "और ये रील भेजिए"
+    },
+    "follow_at": 66.98,
+    "share": {
+     "at": 68.24,
+     "top": "उस दोस्त को",
+     "bottom": "जो 31 को पहाड़ों पर जा रहा है"
+    }
+   }
+  }
+ ]
+}
