@@ -18,3 +18,9 @@
 - 28 Dec flights: 22 cancelled (Global Kashmir 27 Dec 21:11); 9 in the earlier advisory list, 18 in Asian Age. Film: "at least 22".
 - Car in snow: NWS winter guidance (10 minutes an hour, clear the exhaust, window slightly open).
 - Before upload: check flights, NH-44, deaths, trains again. If changed: re-voice part 6/8/9 or write the change in the description and pinned comment.
+
+## Morning check, 28 Dec 07:22 to 07:35 IST
+- Nothing in the film is contradicted. 28 Dec flights: 22 (Kashmir Life, Global Kashmir), older lists say 11 or 18. No report yet that flights resumed.
+- NH-44 still shut (traffic advisory for 28 Dec). Toll 11 (Rising Kashmir, Deccan Chronicle), further cases reported, so 10 to 12 stands. Rail figures confirmed (Kashmir Vision, Kashmir Observer).
+- New: Sonamarg evacuation resumed (Kashmir Reader, Daily Excelsior); avalanche threat for five more days (Kashmir Horizon). Added to description and pinned comment.
+- Check flights once more just before upload.
