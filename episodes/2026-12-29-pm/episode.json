@@ -1,0 +1,492 @@
+{
+ "date_label": "29 दिसंबर 2026",
+ "brand": [
+  "सुज़ू",
+  "ट्रैवल अपडेट"
+ ],
+ "music": "travel_upbeat.mp3",
+ "ticker": [
+  "शिमला में रोज़ 8 से 10 हज़ार टूरिस्ट गाड़ियाँ",
+  "होटल करीब 90 प्रतिशत भरे",
+  "एचआरटीसी बसें रात 11 बजे तक चलाने के निर्देश",
+  "रिज और माल रोड पर 20 इमरजेंसी लाइटें",
+  "30 दिसंबर से 2 जनवरी तक मौसम साफ़"
+ ],
+ "no_captions_from": 76.96,
+ "impacts": [
+  2.56,
+  12.68,
+  38.08,
+  46.94,
+  62.24
+ ],
+ "cover": {
+  "bg": "img:shimla_circular_road_tourist_car_queue_red_bus_golden_aerial",
+  "kicker": "न्यू ईयर अलर्ट",
+  "title": [
+   "रोज़ 10 हज़ार",
+   "तक गाड़ियाँ!"
+  ],
+  "highlight": "शिमला, 31 दिसंबर",
+  "date": "29 दिसंबर 2026"
+ },
+ "end": {
+  "line": "न्यू ईयर पर शिमला जा रहे हैं?"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:shimla_circular_road_tourist_car_queue_red_bus_golden_aerial",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.22,
+    "z1": 1.04,
+    "f0": [
+     0.45,
+     0.7
+    ],
+    "f1": [
+     0.5,
+     0.45
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "31 दिसंबर",
+    "line1": "शिमला जा रहे हैं?",
+    "line2": "रोज़ इतनी गाड़ियाँ आ रहीं",
+    "line2_at": 2.16,
+    "counter": {
+     "at": 2.56,
+     "value": 10000,
+     "decimals": 0,
+     "suffix": "",
+     "label": "तक, हर दिन"
+    },
+    "pill": {
+     "at": 4.45,
+     "text": "पहले ये 5 बातें",
+     "color": "orange"
+    }
+   }
+  },
+  {
+   "t": 6.64,
+   "kind": "title",
+   "bg": "img:shimla_ridge_christmas_tree_bluehour",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.04,
+    "z1": 1.18,
+    "f0": [
+     0.35,
+     0.5
+    ],
+    "f1": [
+     0.65,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "title": "शिमला न्यू ईयर गाइड",
+    "subtitle": "31 दिसंबर से पहले 5 बातें",
+    "date_line": "सुज़ू ट्रैवल अपडेट | 29 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 9.4,
+   "kind": "big_number",
+   "bg": "img:shimla_colourful_roofs_clear_sky_yellow_sign_sunrise_lowangle",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.2,
+    "z1": 1.04,
+    "f0": [
+     0.5,
+     0.35
+    ],
+    "f1": [
+     0.5,
+     0.65
+    ],
+    "blur": 1
+   },
+   "snow": false,
+   "params": {
+    "tag": "1. भीड़",
+    "tag_color": "orange",
+    "at": 12.68,
+    "value": 10000,
+    "decimals": 0,
+    "label": "तक टूरिस्ट गाड़ियाँ रोज़",
+    "sub": "पिछले 3-4 दिन से 8 से 10 हज़ार",
+    "card": {
+     "at": 16.4,
+     "icon": "warn",
+     "top": "होटल करीब 90 प्रतिशत भरे",
+     "bottom": "होटल कारोबारियों के मुताबिक़",
+     "color": "yellow"
+    },
+    "source": "स्रोत: उपायुक्त शिमला (एएनआई), 29 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 19.2,
+   "kind": "split",
+   "bg": "img:pangi_red_bus_snow",
+   "bg_opts": {
+    "dim": 0.42,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.6,
+     0.5
+    ],
+    "f1": [
+     0.4,
+     0.5
+    ],
+    "blur": 4
+   },
+   "snow": false,
+   "params": {
+    "tag": "2. गाड़ी कम, बस ज़्यादा",
+    "tag_color": "green",
+    "left": {
+     "name": "गाड़ी",
+     "color": "red"
+    },
+    "right": {
+     "name": "बस",
+     "color": "green"
+    },
+    "line_at": 20.16,
+    "items": [
+     {
+      "at": 22.2,
+      "side": "l",
+      "text": "पार्किंग कम"
+     },
+     {
+      "at": 24.56,
+      "side": "l",
+      "text": "कम निकालें"
+     },
+     {
+      "at": 29.04,
+      "side": "r",
+      "text": "एचआरटीसी"
+     },
+     {
+      "at": 30.24,
+      "side": "r",
+      "text": "रात 11 बजे तक"
+     },
+     {
+      "at": 26.56,
+      "side": "both",
+      "text": "ज़िला 7 ट्रैफ़िक सेक्टर में"
+     }
+    ],
+    "source": "स्रोत: ज़िला प्रशासन शिमला (एएनआई 29 दिसंबर, इंडिया डॉट कॉम 28 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 32.45,
+   "kind": "fact",
+   "bg": "img:shimla_ridge_carnival_stalls_floodlights_yellow_church_bluehour_street",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "3. रिज पर जश्न",
+    "line": {
+     "at": 34.88,
+     "text": "रिज-माल रोड पर विंटर कार्निवल"
+    },
+    "big": {
+     "at": 38.08,
+     "text": "20 इमरजेंसी लाइटें",
+     "color": "yellow"
+    },
+    "sub": {
+     "at": 40.16,
+     "text": "हेरिटेज रिज: नियम सख़्ती से लागू"
+    },
+    "source": "स्रोत: नगर निगम/ज़िला प्रशासन (इंडिया डॉट कॉम 28 दिसंबर, एएनआई 29 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 43.6,
+   "kind": "cards",
+   "bg": "img:kufri_fresh_snow_red_car_ponies_golden_aerial",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.2,
+    "z1": 1.04,
+    "f0": [
+     0.65,
+     0.5
+    ],
+    "f1": [
+     0.35,
+     0.5
+    ],
+    "blur": 2
+   },
+   "snow": false,
+   "params": {
+    "tag": "4. बर्फ़ कहाँ?",
+    "tag_color": [
+     30,
+     110,
+     200
+    ],
+    "items": [
+     {
+      "at": 45.28,
+      "title": "शिमला शहर",
+      "sub": "अभी ताज़ा बर्फ़ नहीं",
+      "icon": "sun",
+      "color": "yellow"
+     },
+     {
+      "at": 48.28,
+      "title": "कुफ़री",
+      "sub": "बर्फ़ देखने लोग यहाँ",
+      "icon": "snow",
+      "color": "ice"
+     },
+     {
+      "at": 48.92,
+      "title": "नारकंडा",
+      "sub": "बर्फ़ देखने लोग यहाँ",
+      "icon": "flake",
+      "color": "ice"
+     }
+    ],
+    "source": "स्रोत: एएनआई, 29 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 50.37,
+   "kind": "statement",
+   "bg": "img:fagu_kufri_yellow_snow_machine_sand_cone_sunrise_lowangle",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.05,
+    "z1": 1.22,
+    "f0": [
+     0.6,
+     0.6
+    ],
+    "f1": [
+     0.55,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "lines": [
+     {
+      "at": 50.37,
+      "text": "फागू-कुफ़री",
+      "size": 96,
+      "color": "yellow",
+      "y": 470
+     },
+     {
+      "at": 51.2,
+      "text": "बर्फ़ हटाने की मशीनें तैनात",
+      "pill": "orange",
+      "size": 56,
+      "y": 620
+     },
+     {
+      "at": 52.52,
+      "text": "फिसलन वाली जगहों पर",
+      "size": 62,
+      "y": 1000
+     },
+     {
+      "at": 53.2,
+      "text": "रेत डाली गई",
+      "size": 92,
+      "color": "ice",
+      "y": 1130
+     }
+    ],
+    "source": "स्रोत: उपायुक्त शिमला (एएनआई), 29 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 54.53,
+   "kind": "temp_map",
+   "bg": "img:narkanda_orchards_first_snow_golden_aerial",
+   "bg_opts": {
+    "dim": 0.5,
+    "z0": 1.04,
+    "z1": 1.15,
+    "f0": [
+     0.5,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ],
+    "blur": 4
+   },
+   "snow": false,
+   "params": {
+    "tag": "5. मौसम",
+    "corner": "31 की आधी रात (अनुमान)",
+    "stations": [
+     {
+      "at": 60.24,
+      "name": "शिमला",
+      "lon": 77.17,
+      "lat": 31.1,
+      "temp": "0"
+     },
+     {
+      "at": 60.96,
+      "name": "कुफ़री",
+      "lon": 77.27,
+      "lat": 31.1,
+      "temp": "-5"
+     },
+     {
+      "at": 61.56,
+      "name": "नारकंडा",
+      "lon": 77.46,
+      "lat": 31.26,
+      "temp": "-2"
+     }
+    ],
+    "highlight": {
+     "at": 56.32,
+     "text": "मौसम साफ़: 30 दिसंबर-2 जनवरी",
+     "value": ""
+    },
+    "source": "स्रोत: मौसम केंद्र शिमला (ईटीवी भारत, 28 दिसंबर 2026); तापमान मॉडल अनुमान"
+   }
+  },
+  {
+   "t": 63.54,
+   "kind": "list",
+   "bg": "img:narkanda_dhaba_xmas_tree_chai_first_snow_bluehour",
+   "bg_opts": {
+    "dim": 0.38,
+    "z0": 1.18,
+    "z1": 1.04,
+    "f0": [
+     0.4,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.5
+    ],
+    "blur": 3
+   },
+   "snow": false,
+   "params": {
+    "badge": "सुज़ू प्लान",
+    "items": [
+     {
+      "at": 64.72,
+      "text": "31 को दोपहर से पहले पहुँचें"
+     },
+     {
+      "at": 66.96,
+      "text": "गाड़ी होटल पर, रिज पैदल"
+     },
+     {
+      "at": 69.6,
+      "text": "1 जनवरी सुबह कुफ़री"
+     },
+     {
+      "at": 72.56,
+      "text": "गरम कपड़े साथ रखें"
+     }
+    ]
+   }
+  },
+  {
+   "t": 74.2,
+   "kind": "promo",
+   "bg": "img:shimla_mall_road_lamp_icicles_chai_noon_closeup",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ]
+   },
+   "snow": false,
+   "params": {
+    "head": "शिमला ट्रिप?",
+    "pill": {
+     "at": 74.51,
+     "text": "होटल और टैक्सी"
+    },
+    "card": {
+     "at": 75.17,
+     "text": "हमें कॉल कीजिए"
+    }
+   }
+  },
+  {
+   "t": 76.96,
+   "kind": "cta",
+   "bg": "img:shimla_circular_road_tourist_car_queue_red_bus_golden_aerial",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.35,
+    "z1": 1.15,
+    "f0": [
+     0.5,
+     0.15
+    ],
+    "f1": [
+     0.5,
+     0.25
+    ]
+   },
+   "snow": false,
+   "params": {
+    "line1": "फ़ॉलो कीजिए",
+    "line2": {
+     "at": 77.92,
+     "text": "और ये रील भेजिए"
+    },
+    "follow_at": 76.96,
+    "share": {
+     "at": 78.48,
+     "top": "जो दोस्त 31 दिसंबर को",
+     "bottom": "शिमला जा रहा है, उसे भेजिए"
+    }
+   }
+  }
+ ]
+}
