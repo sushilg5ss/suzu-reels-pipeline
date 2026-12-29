@@ -192,7 +192,7 @@ def P9():
     rm=pick('ram1','ram2','cor2','t');cr=pick('cor2','cor1','t');S=[(-1,(ph(rm,(.5,.5,.95),(.5,.44,.72)) if rm!='t' else (lambda t,d,T:corr(lerp(0,3,t/d),T))),0)]
     if has('p_shore'):S.append((6.1,ph('p_shore',(.5,.5,.95),(.5,.45,.6),.03),.4))
     else:S.append((6.1,lambda t,d,T:beach(lerp(0,1.2,t/d),T),.4))
-    S+=[(11.1,a,.35),(14.7,lambda t,d,T:beach(lerp(1.2,4,t/d),T),.35),(19.95,ph('p_ramhan',(.5,.215,.86),(.5,.205,.70),.03),.4),(22.5,ph('p_ramhan',(.5,.205,.70),(.5,.19,.50),.03),0),(26.9,lambda t,d,T:linga2(lerp(0,3.4,t/d),T),.35),(29.1,lambda t,d,T:corr(lerp(.2,8.8,sm(t/d)*.5+t/d*.5),T),.35)]
+    S+=[(11.1,a,.35),(14.7,lambda t,d,T:beach(lerp(1.2,4,t/d),T),.35),(19.95,ph('p_ramhan',(.5,.212,.82),(.5,.211,.77),.03),.4),(22.5,ph('p_ramhan',(.5,.211,.77),(.5,.209,.72),.03),0),(26.9,lambda t,d,T:linga2(lerp(0,3.4,t/d),T),.35),(29.1,lambda t,d,T:corr(lerp(.2,8.8,sm(t/d)*.5+t/d*.5),T),.35)]
     if cr!='t':S.append((35.4,ph(cr,(.5,.5,.95),(.5,.5,.74)),.3))
     def ov(f,t):
         title(f,t,'चौथा धाम  •  दक्षिण','रामेश्वरम',.05,3.3);cap(f,t,'चारों में अकेला, जो शिव का है',3.5,6.1,80,985,'R');cap(f,t,'लंका से लौटे श्रीराम',7.6,11.0,88,985,'R');cap(f,t,'हनुमान जी को देर हो गई',12.9,14.7,76,1000,'R');cap(f,t,'माता सीता ने रेत से शिवलिंग बनाया',16.4,19.9,76,990,'R')
@@ -303,11 +303,11 @@ def P15():
     m=lambda:once('i15',lambda:Ind([(-1,79.0,30.2,430,300,0,42),(2.2,79.0,30.3,400,280,0,42),(6.6,79.0,30.3,380,265,0,42),(9.4,79.2,18.2,3000,2900,0,42),(13.4,79.2,18.2,2900,2750,2,42)],routes=[(seg('dwar','badri','puri','rame','dwar'),G1,1,2.2)],pts=['yam','gang','ked','badri','dwar','puri','rame'],beam=60))
     def a(t,d,T):
         f=m()(T,sm((T-8.6)/2.8));q=m().q;c=q['ked'][0]
-        for i,n in enumerate(('yam','gang','ked')):beam(f,q[n],1-.6*sm((T-8)/.8),B2,t=T);tag(f,T,HN[n],q[n],.6+.3*i,7.7,46,dy=(-24,-104,-24)[i],dx=(-60,-30,-10)[i])
+        for i,n in enumerate(('yam','gang','ked')):beam(f,q[n],1-.6*sm((T-8)/.8),B2,t=T);tag(f,T,HN[n],q[n],.6+.3*i,7.7,46,dy=(-44,-124,-52)[i],dx=(-60,-30,-10)[i])
         beam(f,q['badri'],1,t=T);tag(f,T,'बदरीनाथ',q['badri'],1.5,14,50,dy=lerp(-84,-24,sm((T-7.7)/.6)),dx=lerp(60,0,sm((T-7.7)/.6)))
         for i,n in enumerate(('dwar','puri','rame')):beam(f,q[n],sm((T-8.8-.2*i)/.3),t=T);tag(f,T,DN[n],q[n],9.0+.2*i,14,52)
         if T<8.2:
-            x=(q['yam'][0][0]+q['badri'][0][0])/2;y=(q['yam'][0][1]+q['badri'][0][1])/2;ring(f,x,y,abs(q['badri'][0][0]-q['yam'][0][0])*.60,B2,sm((T-4.6)/.5)*(1-sm((T-7.6)/.5)),5)
+            x=(q['yam'][0][0]+q['badri'][0][0])/2;y=(q['yam'][0][1]+q['badri'][0][1])/2;ring(f,x,y,abs(q['badri'][0][0]-q['yam'][0][0])*.56,B2,sm((T-4.6)/.5)*(1-sm((T-7.6)/.5)),5)
         return f
     L_=lambda T:[sm((T-37.2-.75*i)/.35) for i in range(4)]
     S=[(-1,a,0),(12.6,hf('compare'),.35),(36.75,lambda t,d,T:lamps(lerp(.3,1.8,t/d),L_(T),T),.45)]

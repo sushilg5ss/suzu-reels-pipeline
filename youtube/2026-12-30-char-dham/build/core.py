@@ -90,7 +90,7 @@ class Blen:
             for ps,g in gains.items():
                 if np.max(g)<=0:continue
                 try:r,z=load(s.sc,q,ps)
-                except FileNotFoundError:
+                except (FileNotFoundError,RuntimeError):
                     r,z=load(s.sc,min(ks,key=lambda c:(not os.path.isfile(f'{R_}/r/{s.sc}/{c}_{ps}.exr'),abs(c-q))),ps)
                 im=r*f32(g) if im is None else im+r*f32(g)
             if im is None:r,z=load(s.sc,q,next(iter(gains)));im=r*0

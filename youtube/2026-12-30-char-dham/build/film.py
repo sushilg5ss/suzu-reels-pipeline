@@ -90,10 +90,10 @@ def wkfl(r,C,loc,h,T,g,s0=0):
         v=proj(C,(loc[0]+.132*k*math.cos(2*math.pi*j/5),loc[1]+.132*k*math.sin(2*math.pi*j/5),loc[2]+.547*k))
         if v:flame(r,v[0],v[1],v[3]*.078*k,T+j*.7,s0+j,g);glow(r,v[0],v[1],v[3]*.34*k,(1,.5,.18),.04*g)
 def work(k,T,day,lmp,ex=1.3):
-    fl=1+.07*math.sin(T*10)+.05*math.sin(T*21);b=BL('work');r,z,C=b.at(k,{'day':max(day,1e-4)*np.array([1.,.82,.58],f32),'lmp':max(1.7*lmp*fl,1e-4)},);wkfl(r,C,(2.35,3.1,0),.75,T,lmp)
-    r=fogmix(r,z,(.055*day,.040*day,.022*day),.03);MO(140,13,up=9).draw(r,T,.20+.55*min(1,day));return tone(bloom(r,1.2,.55),ex)
+    fl=1+.07*math.sin(T*10)+.05*math.sin(T*21);b=BL('work');r,z,C=b.at(k,{'day':max(day,1e-4)*np.array([1.,.76,.66],f32),'lmp':max(1.7*lmp*fl,1e-4)},);wkfl(r,C,(2.35,3.1,0),.75,T,lmp)
+    r=fogmix(r,z,(.055*day,.040*day,.022*day),.03);MO(140,13,up=9).draw(r,T,.09+.40*min(1,day));return tone(bloom(r,1.2,.55),ex)
 def sanct(k,T,lamp,gl,amb=.55,ex=1.7):
-    fl=1+.07*math.sin(T*10)+.05*math.sin(T*21);r,z,C=BL('sanct').at(k,{'amb':amb,'lamp':max(1.9*lamp*fl,1e-4),'glow':max(gl,1e-4)*np.array([1.,.72,.40],f32)});wkfl(r,C,(-1.0,.35,0),.62,T,lamp,3);v=proj(C,(0,1.5,.92));glow(r,v[0],v[1],v[3]*.75,(1,.72,.32),.16*gl);MO(90,15,up=7).draw(r,T,.25+.3*gl);return tone(bloom(r,1.0,.6),ex)
+    fl=1+.07*math.sin(T*10)+.05*math.sin(T*21);r,z,C=BL('sanct').at(k,{'amb':amb,'lamp':max(1.9*lamp*fl,1e-4),'glow':max(gl,1e-4)*np.array([1.,.72,.40],f32)});wkfl(r,C,(-1.0,.35,0),.62,T,lamp,3);v=proj(C,(0,1.5,.92));glow(r,v[0],v[1],v[3]*.75,(1,.72,.32),.16*gl);MO(90,15,up=7).draw(r,T,.11+.24*gl);return tone(bloom(r,1.0,.6),ex)
 def town(k,T,g,amb=1.,ex=1.6):
     r,z,C=BL('town').at(k,{'amb':amb,**{f'g{i}':max(v,1e-4) for i,v in enumerate(g)}});r=fogmix(r,np.where(z>3000,0,z),(.020,.028,.045),.0016);return tone(bloom(r,.9,.5),ex)
 def beach(k,T,ex=.82):
