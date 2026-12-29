@@ -24,3 +24,5 @@
 
 Wording rule: say "mool char dham" and "Himalaya ke char dham"; never call any dham fake or lesser.
 Before upload: photo credits, dates recheck, AI scenes labelled "सांकेतिक".
+
+Thumbnails 4 to 6: Nano Banana 3 pictures (Flow project db5d5bac, 0 credits) with own lettering; pictures kept in /home/claude/cd/th, not in git. Lettering must not cover the sparkle mark.
