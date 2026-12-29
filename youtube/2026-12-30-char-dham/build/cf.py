@@ -1,12 +1,12 @@
 import json,re,html,io,os,time,urllib.request,urllib.parse,urllib.error,sys
 from PIL import Image
 UA={"User-Agent":"SuzuTravelsVideo/1.0 (https://suzutravels.com; info@suzutravels.com)"}
-def get(u,n=8):
+def get(u,n=40):
     for k in range(n):
         try:return urllib.request.urlopen(urllib.request.Request(u,headers=UA),timeout=40).read()
         except urllib.error.HTTPError as e:
             if e.code!=429: raise
-            time.sleep(min(20,float(e.headers.get('retry-after') or 3)+1+k))
+            time.sleep(min(45,float(e.headers.get('retry-after') or 3)+1+k))
         except Exception: time.sleep(4)
     raise RuntimeError('gave up')
 C=json.load(open('credits.json')) if os.path.isfile('credits.json') else {}

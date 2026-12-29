@@ -1,0 +1,1 @@
+cd /home/claude/cd/hf; for id in "$@"; do DO_NOT_TRACK=1 npx hyperframes render . -c compositions/$id.html -o out/tmp_$id.mp4 -f 25 --crf 14 -w 2 > /tmp/hfr_$id.log 2>&1 && mv out/tmp_$id.mp4 out/$id.mp4 && echo "$id ok" || { echo "$id FAIL"; tail -5 /tmp/hfr_$id.log; }; done

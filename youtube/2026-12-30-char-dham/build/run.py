@@ -20,4 +20,4 @@ for k in ks:
         if q=='prev':
             im,z=rd(o);ac=im if ac is None else ac+im;cv2.imwrite(f'{d}/{k}_{pn}.jpg',tone(im,R.get('ex',1))[...,::-1])
     if q=='prev':cv2.imwrite(f'{d}/{k}.jpg',tone(ac,R.get('ex',1))[...,::-1])
-print('OK',n,flush=True)
+open(d+'/ok','w').write('1');print('OK',n,flush=True)

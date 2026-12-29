@@ -1,6 +1,6 @@
 from lib2 import *
 def build(s):
-    bg=world(None,.0);p1=pbr('plastered_wall',2.5,tint=(1.0,.80,.52));p2=pbr('plastered_wall',1.6,tint=(.75,.22,.14));p3=pbr('plastered_wall',1.6,tint=(.25,.48,.62));fl=pbr('granite_tile_03',2.4,rough=.16,tint=(.75,.72,.70));pl=pbr('granite_wall',2,tint=(.8,.72,.62))
+    bg=world(None,.0);p1=pbr('plastered_wall',2.5,tint=(.92,.82,.30));p2=pbr('plastered_wall',1.6,tint=(.75,.22,.14));p3=pbr('plastered_wall',1.6,tint=(.22,.50,.72));fl=pbr('granite_tile_03',2.4,rough=.16,tint=(.75,.72,.70));pl=pbr('granite_wall',2,tint=(.8,.72,.62))
     D0=2.9;n=30
     box(-1.75,1.75,-6,D0*n,-.2,0,fl)
     for sg in(-1,1):
