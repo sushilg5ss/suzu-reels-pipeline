@@ -37,14 +37,15 @@ def fill(acc,ws,zo):
     bad=ws<2e-5
     w=np.maximum(ws,1e-9);c=acc/w[...,None];z=zo/w
     if bad.any():
-        g=np.where(bad,0,np.minimum(z,400)**1.5+1e-3).astype(f32);A=[np.dstack([c*g[...,None],g])];Q=[np.dstack([np.minimum(z,4000)*g,g])]
+        g=np.where(bad,0,np.minimum(z,400)**1.5+1e-3).astype(f32)
         hf=lambda a:cv2.resize(a,(max(1,a.shape[1]//2),max(1,a.shape[0]//2)),interpolation=cv2.INTER_AREA)
-        for i in range(8):A.append(hf(A[-1]));Q.append(hf(Q[-1]))
+        g1=hf(g);A=[np.dstack([hf(c*g[...,None]),g1])];Q=[np.dstack([hf(np.minimum(z,4000)*g),g1])]
+        for i in range(7):A.append(hf(A[-1]));Q.append(hf(Q[-1]))
         def up(A):
             o=A[-1]/np.maximum(A[-1][...,-1:],1e-12)
             for q in A[-2::-1]:
                 u=cv2.resize(o,(q.shape[1],q.shape[0]),interpolation=cv2.INTER_LINEAR);k=np.clip(q[...,-1:]/(np.maximum(cv2.blur(q[...,-1],(3,3)),1e-9)[...,None]*.5),0,1);o=u*(1-k)+q/np.maximum(q[...,-1:],1e-12)*k
-            return o
+            return cv2.resize(o,(W,H),interpolation=cv2.INTER_LINEAR)
         c[bad]=up(A)[bad][:,:3];z[bad]=up(Q)[bad][:,0]
     return c.astype(f32),z.astype(f32)
 _ds=None
