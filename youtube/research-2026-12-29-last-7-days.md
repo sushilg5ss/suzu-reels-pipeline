@@ -24,3 +24,9 @@ Then samples ordered by date, so failures are counted.
 ## Browse: what our own numbers say
 - CTR: Kashmir snow 8.5%, Kumbh 7.9%, Shimla 6.2%, Kashmir January 6.0%; circuit film 3.9% (early).
 - Shimla guide keeps 69% at 27 s, 49% at 54 s: the first minute decides.
+
+## Pipeline (owner, 29 Dec 19:11): KEPT, not started
+Snow safety film with a family and a small child, Himachal + Kashmir, areas, hotel checks, children (12 to 14 min).
+Title: "बर्फ देखने जा रहे हैं? बच्चों के साथ ये 7 ग़लतियाँ मत करना | हिमाचल + कश्मीर". Thumbnail: hotel room, heater circled, "सोने से पहले ये देखा?"
+Evidence: "First time in Manali, mistakes" 1.51 lakh (14:23); 17 "जाने से पहले सावधान" titles all under 8,000. Do not use the Sonamarg victim's name, photo or case.
+Next look: short cinematic story (about 5 min, Flow, strong music) with proof that can be visited today.
