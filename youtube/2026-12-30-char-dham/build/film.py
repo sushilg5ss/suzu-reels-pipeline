@@ -21,7 +21,7 @@ def pick(*n):
 def ph(name,a,b,dx=.06,ex=1.,d=None,mot=0,**k):
     """photo move from crop a to crop b (cx,cy,width)"""
     def f(t,d_,T):
-        u=t/max(d_,.1);u=u*.8+.2*sm(u);p=PH(name,**k);r=p.at(*[lerp(x,y,u) for x,y in zip(a,b)],dx=lerp(-dx,dx,u),dz=.12*u)
+        u=t/max(d_,.1);u=u*.8+.2*sm(u);p=PH(name,**k);hm=p.h*W/H/p.w;q=min(1,.965*min(1,hm)/max(a[2],b[2]));A_,B_=[(min(max(c[0],c[2]*q*.505),1-c[2]*q*.505),min(max(c[1],c[2]*q/hm*.51),1-c[2]*q/hm*.51),c[2]*q) for c in(a,b)];r=p.at(*[lerp(x,y,u) for x,y in zip(A_,B_)],dx=lerp(-dx,dx,u),dz=.12*u)
         if mot:MO(70,3).draw(r,T,mot)
         return gam(r*ex)
     return f
@@ -40,7 +40,7 @@ def lamps(k,on,T,dead=(None,)*4,ex=1.6,snow=1.):
     if snow:SN(240,3).draw(f,T,.8*snow)
     return f
 def doors(k,gold,T,ex=1.4):
-    r,z,C=BL('doors').at(k,{'amb':1,'gold':max(gold,1e-4)*(1+.03*math.sin(T*2.3))*np.array([1.,.80,.56],f32)})
+    r,z,C=BL('doors').at(k,{'amb':1,'gold':max(gold,1e-4)*(1+.03*math.sin(T*2.3))*np.array([1.,.53,.64],f32)})
     for j in range(5):   # light shafts on the floor haze
         v=proj(C,(-4.8,-.5,1.8));glow(r,v[0],v[1],v[3]*(1.6+.9*j),(1,.62,.25),.030*gold)
     MO(110,5,up=14).draw(r,T,.55*gold);f=tone(bloom(r,1.3,.5),ex);SN(120,8).draw(f,T,.55);return f

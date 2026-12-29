@@ -39,6 +39,6 @@ Sources: Badrinath-Kedarnath Temple Committee website; Uttarakhand registration 
 
 3D दृश्य सांकेतिक हैं, असली वीडियो नहीं। आवाज़ AI से बनी है।
 Maps: Terrain Tiles on AWS (NASA, USGS and others), Sentinel-2 cloudless by EOX (CC BY 4.0), roads © OpenStreetMap contributors. 3D models: Poly Haven (CC0). Music: Suzu Travels.
-Photos and paintings, Wikimedia Commons: CC BY-SA 4.0: Anurag.vq, Atudu, Billjones94, Kalyanpuranand, Madhuranthakan Jagadeesan, Naresh Balakrishnan, Nehasnaps0306, Prashant Kharote, Rangan Datta Wiki, Rohit Sharma, Shitha Valsan, Soulful sunshine, Tanusree Das, Vijayakumarblathur, Wanderlusts; CC BY-SA 3.0: Bernard Gagnon, JediPro, Krupasindhu Muduli; CC BY 4.0: Vishwanath Negi, Wellcome Collection; CC BY 2.0: BOMBMAN, gbSk; Public domain: Raja Ravi Varma, Anant Shivaji Desai (Ravi Varma Press), Kesu Kalan / Miskina, Company School
+Photos and paintings, Wikimedia Commons: CC BY-SA 4.0: Atudu, Billjones94, Kalyanpuranand, Madhuranthakan Jagadeesan, Naresh Balakrishnan, Nehasnaps0306, Prashant Kharote, Rangan Datta Wiki, Rohit Sharma, Shitha Valsan, Soulful sunshine, Starstuffseyyon, Tanusree Das, Vijayakumarblathur, Wanderlusts; CC BY-SA 3.0: Bernard Gagnon, JediPro, Krupasindhu Muduli; CC BY 4.0: Vishwanath Negi, Wellcome Collection; CC BY 2.0: BOMBMAN, gbSk; Public domain: Raja Ravi Varma, Anant Shivaji Desai (Ravi Varma Press), Kesu Kalan / Miskina, Company School
 
 #CharDham #Kedarnath #Badrinath

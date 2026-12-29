@@ -135,5 +135,12 @@ q=hush(A(7,22.4),A(7,24.3),.10)*hush(A(8,33.6),A(8,36.0),.35,1.2,.4);mus*=q;fx*=
 sp=en[:,0]>.6;d_=lambda x:20*np.log10(np.sqrt((x[sp]**2).mean())+1e-9);print('in speech dB: voice',d_(nar*1.1),'music',d_(mus*1.0),'fx',d_(fx*.8))
 out=mus*1.0+fx*.8+nar*1.1;k=int(2.6*SR);out[-k:]*=np.linspace(1,0,k)[:,None].astype(f4)**1.4
 sf.write('raw.wav',out*.6,SR,subtype='FLOAT')
-subprocess.run(['ffmpeg','-v','error','-y','-i','raw.wav','-af','highpass=f=24,acompressor=threshold=-14dB:ratio=1.8:attack=25:release=260:makeup=1.5dB,loudnorm=I=-14:TP=-1.3:LRA=13:linear=false,aresample=48000','-ar','48000','mix.wav'],check=True)
+pre='highpass=f=24,acompressor=threshold=-14dB:ratio=1.8:attack=25:release=260'
+import re
+def lufs(f,af='anull'):o=subprocess.run(['ffmpeg','-hide_banner','-i',f,'-af',af+',ebur128','-f','null','-'],capture_output=True,text=True).stderr;return float(re.findall(r'I:\s+(-?[\d.]+) LUFS',o)[-1])
+g=-14-lufs('raw.wav',pre)
+for _ in range(3):
+    lim=f'{pre},volume={g:.2f}dB,aresample=192000,alimiter=limit=0.84:attack=3:release=60:level=false,aresample=48000';e=-14-lufs('raw.wav',lim);g+=e
+    if abs(e)<.15:break
+subprocess.run(['ffmpeg','-v','error','-y','-i','raw.wav','-af',lim,'-ar','48000','mix.wav'],check=True);print('gain',g)
 print(subprocess.run("ffmpeg -hide_banner -i mix.wav -af ebur128=peak=true -f null - 2>&1 | tail -12",shell=True,capture_output=True,text=True).stdout)

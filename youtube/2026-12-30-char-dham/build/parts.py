@@ -15,12 +15,12 @@ def P0():
 def P1():
     y,g,k,b=wt(1,'यमुनोत्री'),wt(1,'गंगोत्री'),wt(1,'केदारनाथ'),wt(1,'बदरीनाथ');nm=[(y,'यमुनोत्री'),(g,'गंगोत्री'),(k,'केदारनाथ'),(b,'बदरीनाथ')];X=[14.05,14.5,14.95]
     on=lambda t:[1.,1-sm((t-X[2])/.22),1-sm((t-X[1])/.22),1-sm((t-X[0])/.22)];dd=lambda t:[None]+[t-x if t>x else None for x in(X[2],X[1],X[0])]
-    yp,kp=pick('yam1','ygl','yam4','t'),pick('ked1','ked2','ked5','t')
+    yp,kp=pick('yam4','ygl','t'),pick('ked1','ked2','ked5','t')
     tk=lambda a,b_:(lambda t,d,T:terr('t_ked',lerp(a,b_,t/d),T,snow=.5))
-    ys=ph(yp,(.5,.5,.92),(.5,.46,.78)) if yp!='t' else (lambda t,d,T:him(1.+.3*t,T,on=(1,0,0,0)));ks=ph(kp,(.5,.5,.9),(.5,.45,.74)) if kp!='t' else tk(1.6,2.1)
+    ys=ph(yp,(.52,.29,.98),(.54,.27,.88)) if yp!='t' else (lambda t,d,T:him(1.+.3*t,T,on=(1,0,0,0)));ks=ph(kp,(.5,.5,.9),(.5,.45,.74)) if kp!='t' else tk(1.6,2.1)
     S=[(-1,lambda t,d,T:lamps(lerp(0,1.0,sm(t/d)),(1,1,1,1),T),0),(3.35,(ph(kp,(.5,.52,1.),(.5,.5,.82)) if kp!='t' else tk(.2,1.2)),.0),(y-.08,ys,0),(g-.08,ph('gango_1',(.52,.45,.8),(.52,.44,.66)),0),(k-.08,ks,0),(b-.08,ph('badri_0',(.5,.55,.95),(.5,.5,.8)),0),
        (9.15,lambda t,d,T:lamps(lerp(1.0,2.9,sm(t/d)),on(T),T,dd(T)),.25),(15.95,lambda t,d,T:desat(ks(t,d,T),sm(t/.5),1-.45*sm(t/.5)),0),(17.35,lambda t,d,T:desat(ph('gango_1',(.52,.45,.75),(.52,.44,.66))(t,d,T),sm(t/.5),1-.45*sm(t/.5)),0),
-       (18.65,lambda t,d,T:doors(lerp(.4,3.5,sm(t/d*.95)),sm((t+.25)/.9),T),0),(22.75,lambda t,d,T:sign(lerp(0,4,t/d),T,[('गढ़वाल',.245,215,.62*(1 if T>24.4 else sm((T-23.6)/.8)),max(0,(T-27.55)/2.6),15),('चार धाम',.655,240,.95,0,0)]),.35)]
+       (18.65,lambda t,d,T:doors(lerp(.4,3.5,sm(t/d*.95)),sm((t+.25)/.9),T),0),(22.75,lambda t,d,T:sign(lerp(0,4,t/d),T,[('गढ़वाल',.215,170,.62*(1 if T>24.4 else sm((T-23.6)/.8)),max(0,(T-27.55)/2.6),15),('चार धाम',.668,214,.95,0,0)]),.35)]
     def ov(f,t):
         text(f,t,'"चार धाम कर आए?"',960,960,96,.35,3.3,'R',WHITE,'c',mode='rise');
         text(f,t,'"हाँ!"',960,960,130,3.6,5.55,'R',al='c',gold=True,mode='pop')
@@ -45,7 +45,7 @@ def P2():
         return f
     def b(t,d,T):
         f=l()(T,sm((t-.2)/(d-.6)));q=l().q;beam(f,q['badri'],1,t=T);beam(f,q['rame'],sm((t-d+1)/.6),t=T);return f
-    S=[(-1,lambda t,d,T:terr('t_ked',lerp(0,1.3,t/d),T,snow=.35),0),(4.6,ph('badri_3',(.5,.52,.92),(.5,.48,.72)),.3),(8.1,ph('rath_1',(.45,.5,.95),(.55,.52,.74)),.3),(10.7,a,.3),(15.45,lambda t,d,T:terr('t_badri',lerp(0,1.5,t/d),T,snow=.3),.35),(18.7,b,.3),(23.2,lambda t,d,T:sanct(lerp(0,1.6,t/d),T,1,.0,.5),.3),(28.6,lambda t,d,T:sign(lerp(1,2.4,t/d),T,[('गढ़वाल',.245,215,.6,0,15),('चार धाम',.655,240,.95,0,0)]),.25)]
+    S=[(-1,lambda t,d,T:terr('t_ked',lerp(0,1.3,t/d),T,snow=.35),0),(4.6,ph('badri_3',(.5,.52,.92),(.5,.48,.72)),.3),(8.1,ph('rath_1',(.45,.5,.95),(.55,.52,.74)),.3),(10.7,a,.3),(15.45,lambda t,d,T:terr('t_badri',lerp(0,1.5,t/d),T,snow=.3),.35),(18.7,b,.3),(23.2,lambda t,d,T:sanct(lerp(0,1.6,t/d),T,1,.0,.5),.3),(28.6,lambda t,d,T:sign(lerp(1,2.4,t/d),T,[('गढ़वाल',.215,170,.6,0,15),('चार धाम',.668,214,.95,0,0)]),.25)]
     def ov(f,t):
         a_=inout(t,.3,4.5);
         if a_:shade(f,'b',.6*a_,.55);text(f,t,'सुशील',124,930,120,.3,4.5,'R',gold=True);text(f,t,'Suzu Travels',128,1000,48,.55,4.5,'M',WHITE);rule(f,t,128,1024,300,.7,4.5)
@@ -225,7 +225,7 @@ def P10():
                 if i/14<g:c=(lerp(A[0],B[0],(i+.25)/14),lerp(A[1],B[1],(i+.25)/14));e=(lerp(A[0],B[0],(i+.7)/14),lerp(A[1],B[1],(i+.7)/14));ln(f,c,e,B2,3,.8,False)
         return f
     S=[(-1,a,0)]+[(x,fn,.18) for x,e,fn,s,y in r]+[(14.2,lambda t,d,T:pots(lerp(.9,4,t/d),T),.0),(18.3,b,.35)]
-    if has('sri1') or has('sri2'):S.append((28.6,ph(pick('sri1','sri2'),(.5,.5,.95),(.5,.46,.76)),.3))
+    if has('sri1') or has('sri2'):S.append((28.6,ph(pick('sri1','sri2'),(.5,.52,.62),(.5,.51,.42)),.3))
     S.append((29.95,lambda t,d,T:desk(lerp(0,3.6,t/d),T,[('मठ',.53,190,.9)]),.4))
     def ov(f,t):
         cap(f,t,'भगवान विष्णु की दिनचर्या',3.0,7.3,92,1000,'R')
@@ -259,9 +259,9 @@ def P11():
     return S,ov
 # ---------------------------------------------------------------- 12 Gangotri, Yamunotri
 def P12():
-    sk=pick('skund2','skund','t');y1,y2=pick('yam1','ygl','yam4','t'),pick('ygl','yam3','ydev','yam1','t');yh=lambda a,b:(lambda t,d,T:him(lerp(a,b,t/d),T,on=(1,0,0,0)))
+    sk=pick('skund2','skund','t');y1,y2=pick('yam4','ygl','t'),pick('ydev','ygl','t');yh=lambda a,b:(lambda t,d,T:him(lerp(a,b,t/d),T,on=(1,0,0,0)))
     S=[(-1,ph('gango_1',(.5,.47,.92),(.52,.44,.70)),0),(1.4,ph('p_ganga',(.55,.24,.98),(.52,.56,.98),.02),.35),(5.0,lambda t,d,T:terr('t_gang',lerp(0,3.95,sm(t/d)*.6+t/d*.4),T,haze=.012),.35),(10.9,lambda t,d,T:pool(lerp(.3,3.6,t/d),T,lerp(.42,-.36,sm((t-.8)/3.6)),0,1.),.4),
-       (17.5,ph(y1,(.5,.5,.95),(.5,.45,.74)) if y1!='t' else yh(1,2),.35),(19.4,ph('p_yama',(.5,.3,.98),(.5,.26,.62),.03) if has('p_yama') else (ph('p_jumno',(.5,.5,.95),(.5,.5,.7),.03) if has('p_jumno') else yh(2,3)),.35),(22.0,ph(y2,(.5,.5,.95),(.5,.45,.72)) if y2!='t' else yh(3,4),.3),(26.1,ph(sk,(.5,.55,.95),(.5,.55,.70)) if sk!='t' else (lambda t,d,T:pots(lerp(1,4,t/d),T)),.35)]
+       (17.5,ph(y1,(.52,.29,.98),(.54,.265,.86)) if y1!='t' else yh(1,2),.35),(19.4,ph('p_yama',(.5,.3,.98),(.5,.26,.62),.03) if has('p_yama') else (ph('p_jumno',(.5,.5,.95),(.5,.5,.7),.03) if has('p_jumno') else yh(2,3)),.35),(22.0,ph(y2,(.55,.285,.92),(.60,.262,.78)) if y2!='t' else yh(3,4),.3),(26.1,ph(sk,(.5,.55,.95),(.5,.55,.70)) if sk!='t' else (lambda t,d,T:pots(lerp(1,4,t/d),T)),.35)]
     def ov(f,t):
         if t<1.5:shade(f,'b',.6,.55);text(f,t,'गंगोत्री',960,985,130,.0,1.6,'R',al='c',gold=True,mode='rise',i=.35)
         cap(f,t,'भगीरथ की तपस्या, धरती पर गंगा',2.0,5.0,78,985,'R');credit(f,t,'गंगावतरण: राजा रवि वर्मा',1.5,5.0)
@@ -278,7 +278,7 @@ def P12():
 def P13():
     CD=lambda a,ds=0,e=1:[('छोटा',.225,214,.95*a,ds,0),('चार धाम',.668,214,.95,0,0)]
     old=pick('p_jumno','gomukh_0')
-    S=[(-1,lambda t,d,T:sign(lerp(0,.8,t/d),T,[('गढ़वाल',.245,215,.6,0,15),('चार धाम',.655,240,.95,0,0)]),0),(2.0,lambda t,d,T:him(lerp(.2,1.2,t/d),T,0,on=[sm((T-2.4-.35*i)/.3) for i in range(4)],names=.35,t0=2.5),.4),(7.8,lambda t,d,T:desk(lerp(0,3.4,t/d),T,[('1917',.46,190,1),('गढ़वाल',.63,96,.9)]),.45),(15.5,ph(old,(.5,.5,.95),(.5,.5,.72),.04,sat=.35 if old!='p_jumno' else 1.),.4),
+    S=[(-1,lambda t,d,T:sign(lerp(0,.8,t/d),T,[('गढ़वाल',.215,170,.6,0,15),('चार धाम',.668,214,.95,0,0)]),0),(2.0,lambda t,d,T:him(lerp(.2,1.2,t/d),T,0,on=[sm((T-2.4-.35*i)/.3) for i in range(4)],names=.35,t0=2.5),.4),(7.8,lambda t,d,T:desk(lerp(0,3.4,t/d),T,[('1917',.46,190,1),('गढ़वाल',.63,96,.9)]),.45),(15.5,ph(old,(.5,.5,.95),(.5,.5,.72),.04,sat=.35 if old!='p_jumno' else 1.),.4),
        (19.3,lambda t,d,T:him(lerp(.6,1.2,t/d),T,1.,on=(0,0,0,0),snow=1.),.3),(23.0,lambda t,d,T:him(lerp(1.2,2.6,t/d),T,1-sm((T-24.5)/4),on=[.0+sm((T-28.6-.3*i)/.4) for i in range(4)],road=min(1,max(.001,(T-23.2)/5.4))),0),(31.6,lambda t,d,T:him(lerp(2.6,1.0,sm(t/d)),T,0,road=1,names=.0001,t0=31.8,link=min(1,max(0,(T-32.6)/2.4))),0),(36.6,lambda t,d,T:sign(lerp(1.0,2.4,t/d),T,CD(sm((T-wt(13,'छोटा')+.1)/.5))),.35)]
     def ov(f,t):
         cap(f,t,'अब वो राज़...',.0,2.0,104,985,'R');cap(f,t,'तीर्थ पुराने, एक साथ नाम नया',4.6,7.7,88,1000,'R')
@@ -354,7 +354,7 @@ def P17():
 def P18():
     X=[wt(18,'1,'),wt(18,'2,'),wt(18,'3,'),wt(18,'चारों')];on=lambda T:[sm((T-x+.05)/.3) for x in X]
     m=lambda T:him(lerp(0,2,min(1,(T-28)/16)),T,night=.75,on=(1,1,1,1),snow=.4)
-    S=[(-1,lambda t,d,T:lamps(lerp(3.2,.9,sm(t/d)),on(T),T),0),(9.2,ph('badri_1',(.5,.5,.95),(.5,.46,.8)),.35),(10.3,ph('gomti_1',(.40,.52,.80),(.32,.5,.62)),.25),(11.3,ph('puri_0',(.5,.5,.95),(.5,.46,.8)),.25),(12.25,ph('cor2',(.5,.5,.95),(.5,.5,.76)),.25),(13.2,lambda t,d,T:lamps(lerp(.2,1.6,t/d),(1,1,1,1),T),.3),(16.0,lambda t,d,T:terr('t_ked',lerp(0,2.4,t/d),T,snow=.4),.4),(23.8,lambda t,d,T:doors(lerp(1.2,.2,t/d),1,T),.4),(27.9,lambda t,d,T:m(T),.6)]
+    S=[(-1,lambda t,d,T:lamps(lerp(3.2,.9,sm(t/d)),on(T),T),0),(9.2,ph('badri_1',(.5,.5,.95),(.5,.46,.8)),.35),(10.3,ph('dwk1',(.44,.42,.94),(.40,.38,.80)),.25),(11.3,ph('puri_0',(.5,.5,.95),(.5,.46,.8)),.25),(12.25,ph('cor2',(.5,.5,.95),(.5,.5,.76)),.25),(13.2,lambda t,d,T:lamps(lerp(.2,1.6,t/d),(1,1,1,1),T),.3),(16.0,lambda t,d,T:terr('t_ked',lerp(0,2.4,t/d),T,snow=.4),.4),(23.8,lambda t,d,T:doors(lerp(1.2,.2,t/d),1,T),.4),(27.9,lambda t,d,T:m(T),.6)]
     def ov(f,t):
         cap(f,t,'मूल 4 में से, आपके कितने हुए?',.3,4.0,92,985,'R')
         for i,x in enumerate(X):text(f,t,str(i+1),600+i*240,985,170,x-.05,9.0,'R',al='c',gold=True,mode='pop',i=.3)
