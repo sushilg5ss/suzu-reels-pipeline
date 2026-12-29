@@ -46,10 +46,10 @@ def doors(k,gold,T,ex=1.4):
     MO(110,5,up=14).draw(r,T,.55*gold);f=tone(bloom(r,1.3,.5),ex);SN(120,8).draw(f,T,.55);return f
 SGN=[(-1.70,-.040,2.17),(1.70,-.040,2.17),(1.70,-.040,1.04),(-1.70,-.040,1.04)]
 _nz=None
-def sign(k,T,parts,ex=1.25,fog=.045):
+def sign(k,T,parts,ex=1.3,fog=.022):
     """parts: list of (text, x centre 0..1, width scale, alpha, dissolve 0..1, blur)"""
     global _nz
-    r,z,C=BL('sign').at(k,{'amb':1,'warm':1+.06*math.sin(T*9)});q=[proj(C,p) for p in SGN];dst=np.float32([[a[0],a[1]] for a in q]);w,h=1360,452
+    r,z,C=BL('sign').at(k,{'amb':np.array([.62,.72,.86],f32),'warm':3.2+.2*math.sin(T*9)+.1*math.sin(T*23)});q=[proj(C,p) for p in SGN];dst=np.float32([[a[0],a[1]] for a in q]);w,h=1360,452
     if _nz is None:g=np.random.default_rng(2);_nz=cv2.normalize(cv2.GaussianBlur(g.normal(size=(h,w)).astype(f32),(0,0),2.2)+1.6*cv2.GaussianBlur(g.normal(size=(h,w)).astype(f32),(0,0),14)*4,None,0,1,cv2.NORM_MINMAX)
     dust=[];A=np.zeros((h,w),f32)
     for s,cx,sz,al,ds,bl in parts:

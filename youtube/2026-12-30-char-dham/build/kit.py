@@ -115,7 +115,7 @@ def disc(fr,x,y,r,col,g):
     X=(np.arange(a,c)-x)/r;Y=(np.arange(b,d)-y)/r;R2=X[None]**2+(Y[:,None]*1.0)**2;q=np.clip(1-R2,0,1)**3*.8+np.clip(1-R2*9,0,1)**2*1.1;fr[b:d,a:c]=np.clip(fr[b:d,a:c].astype(f32)+(q[...,None]*np.array(col,f32)*g),0,255).astype(np.uint8)
 def tag(fr,t,s,q,t0,t1,size=54,dy=-24,col=WHITE,top=True,dx=0,sub=None):
     """name at the head of a beam"""
-    x,y=(q[1] if top else q[0])[:2];text(fr,t,s,x+dx,y+dy-(34 if sub else 0),size,t0,t1,'X',col,'c',mode='rise',i=.4)
+    x,y=(q[1] if top else q[0])[:2];text(fr,t,s,x+dx,y+dy-(size*.72 if sub else 0),size,t0,t1,'X',col,'c',mode='rise',i=.4)
     if sub:text(fr,t,sub,x+dx,y+dy+8,int(size*.62),t0+.15,t1,'S',GOLD,'c',mode='rise',i=.4)
 def ring(fr,x,y,r,col,g,w=3):
     if g<=0:return

@@ -10,5 +10,5 @@ c=np.stack([np.interp(t,[a for a,_ in st_],[b[k] for _,b in st_]) for k in range
 r=np.random.default_rng(1);nz=cv2.GaussianBlur(r.normal(0,1,(H,W)).astype(np.float32),(0,0),2)*5+cv2.GaussianBlur(r.normal(0,1,(H,W)).astype(np.float32),(0,0),14)*40;c+=nz[...,None]*np.array([1,.8,.5])
 lf=land.astype(np.float32);co=cv2.GaussianBlur(lf,(0,0),5);co2=cv2.GaussianBlur(lf,(0,0),26);dep=np.clip(1+cv2.GaussianBlur(np.minimum(h2,0),(0,0),3)/3800,0,1)
 sea=np.array([5,17,36.])+np.array([5,20,34.])*dep[...,None]+np.array([26,84,104.])*(co**1.2)[...,None]*1.3+np.array([4,30,44.])*co2[...,None]
-o=np.where(lf[...,None]>0,c,sea);edge=np.minimum(np.minimum(X[None],1-X[None]),np.minimum(Y[:,None],1-Y[:,None]));k=np.clip(edge/.10,0,1)[...,None];k=k*k*(3-2*k);bg=np.array([5,17,36.]);o=o*k+bg*(1-k)
+o=np.where(lf[...,None]>0,c,sea);edge=np.minimum(np.minimum(X[None],1-X[None]),np.minimum(Y[:,None],1-Y[:,None]));k=np.clip(edge/.09,0,1)[...,None];k=k*k*(3-2*k);bg=np.array([5,17,36.]);o=o*k+bg*(1-k)
 o=np.clip(o,0,255).astype(np.uint8);o=cv2.resize(o,(W*2,H*2),interpolation=cv2.INTER_CUBIC);o[...,::-1].tofile('geo/ind2_t.bgr');json.dump(dict(b=g['b'],hw=W,hh=H,tw=W*2,th=H*2,wm=g['wm'],hm=g['wm']*H/W),open('geo/ind2.json','w'));cv2.imwrite('geo/ind2.jpg',cv2.resize(o[...,::-1],None,fx=.25,fy=.25))
