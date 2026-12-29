@@ -3,7 +3,7 @@ Owner: does not have to be snow; history, heritage, a place with a story, "like 
 
 ## Hit rates (failures counted too)
 - Shivaji Maharaj "full story / biography" in Hindi, 48 uploads of 5 to 25 Dec ordered by date: none above 10,000, best 2,223.
-- Shivaji with ONE sharp question, Hindi, small channels: army speed "2 tents" 4.12 lakh (12 min, map style, Sunehri Pothi, 4,870 subs); 1680 Raigad death question 6.26 lakh (18:32, 1,070 subs); "woke up in the Maratha empire" 8.63 lakh (9 min, channel opened 2 Dec). Same Sunehri Pothi: 2 of 18 long films above 1 lakh, the rest under 10,000.
+- Shivaji with ONE sharp question, Hindi, small channels: army speed "2 tents" 4.12 lakh (12 min, map style, Sunehri Pothi, 4,870 subs); 1680 Raigad death question 6.26 lakh (18:32, 1,070 subs); "woke up in the Maratha empire" 8.63 lakh (9 min, channel opened 2 Dec). Same Sunehri Pothi: 2 of 22 long films above 1 lakh, the rest under 10,000.
 - Marathi: life under siege at Raigad 8.2 lakh (5 min); Bahirji Naik spy stories 10.2, 5.7, 3.7 lakh and 30+ above 15,000 (mostly marked fiction). Hindi long Bahirji: 92,218 / 37,058 / 16,133 / 15,809, others under 1,600.
 - Famous monument, complete story, 15 to 23 min: History Wallah (opened Sept 2026, 4,510 subs): 7 of 14 above 37,000. Golden Temple 7.23 lakh, Daulatabad 4.28, Fatehpur Sikri 2.88, Chittorgarh 1.85, Qutub Minar 1.78. Misses: Somnath, Red Fort, Taj, Ranthambore, Babur under 7,500. Best repeat rate found.
 - Jaigarh treasure 1976: 4.85 lakh (426 subs), copies 1,000 to 27,000; political. "How the temple was built 3D" (mostly Kailasa, Ellora): 13 films, all under 400. Haldighati: 8 films, all under 4,400. Taj "how built": 1.07 lakh, then 1,300 to 40,000.
