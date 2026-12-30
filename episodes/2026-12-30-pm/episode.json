@@ -1,0 +1,516 @@
+{
+ "date_label": "30 दिसंबर 2026",
+ "brand": [
+  "सुज़ू",
+  "ट्रैवल अपडेट"
+ ],
+ "music": "travel_upbeat.mp3",
+ "ticker": [
+  "उत्तराखंड रोडवेज़ की 1100 से ज़्यादा बसें बंद",
+  "देहरादून-दिल्ली की रोज़ करीब 120 बसें रुकीं",
+  "31 दिसंबर सुबह 6 से 1 जनवरी रात 8 बजे तक भारी वाहन नो-एंट्री",
+  "मसूरी पार्किंग 70 प्रतिशत भरी तो किंगक्रेग से टैक्सी",
+  "22 जगहों पर पुलिस टीमें और इंटरसेप्टर"
+ ],
+ "no_captions_from": 81.2,
+ "impacts": [
+  3.04,
+  18.56,
+  28.85,
+  44.0,
+  54.48,
+  66.84
+ ],
+ "cover": {
+  "bg": "img:mussoorie_ridge_mall_road_fairy_lights_doon_valley_bluehour_aerial",
+  "kicker": "न्यू ईयर अलर्ट",
+  "title": [
+   "1100 बसें बंद!",
+   "मसूरी जा रहे?"
+  ],
+  "highlight": "31 दिसंबर से पहले देखें",
+  "date": "30 दिसंबर 2026"
+ },
+ "end": {
+  "line": "न्यू ईयर पर मसूरी जा रहे हैं?"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:mussoorie_ridge_mall_road_fairy_lights_doon_valley_bluehour_aerial",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.04,
+    "z1": 1.22,
+    "f0": [
+     0.5,
+     0.55
+    ],
+    "f1": [
+     0.6,
+     0.7
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "31 दिसंबर",
+    "line1": "मसूरी निकल रहे हैं?",
+    "line2": "उत्तराखंड में सरकारी बसें बंद",
+    "line2_at": 2.28,
+    "counter": {
+     "at": 3.04,
+     "value": 1100,
+     "decimals": 0,
+     "suffix": "+",
+     "label": "बसें खड़ी"
+    },
+    "pill": {
+     "at": 6.11,
+     "text": "निकलने से पहले ये देखिए",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "t": 7.92,
+   "kind": "title",
+   "bg": "img:mustard_highway_fog_lifting_himalaya_noon_aerial",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.18,
+    "z1": 1.04,
+    "f0": [
+     0.5,
+     0.35
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ]
+   },
+   "snow": false,
+   "params": {
+    "title": "मसूरी न्यू ईयर चेकलिस्ट",
+    "subtitle": "31 की रात निकलने से पहले",
+    "date_line": "सुज़ू ट्रैवल अपडेट | 30 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 10.6,
+   "kind": "big_number",
+   "bg": "img:doon_bus_depot_idle_green_white_buses_yellow_barrier_noon_lowangle",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.35,
+     0.55
+    ],
+    "f1": [
+     0.65,
+     0.6
+    ],
+    "blur": 1
+   },
+   "snow": false,
+   "params": {
+    "tag": "1. बस हड़ताल",
+    "tag_color": "red",
+    "at": 18.56,
+    "value": 120,
+    "decimals": 0,
+    "label": "बसें रोज़ रुकीं",
+    "sub": "देहरादून से दिल्ली रूट पर, 29 दिसंबर से",
+    "source": "स्रोत: ईटीवी भारत, पायनियर एज, दैनिक जागरण (29 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 20.24,
+   "kind": "statement",
+   "bg": "img:station_platform_fog_night_train_headlight_chai_kettle_street",
+   "bg_opts": {
+    "dim": 0.42,
+    "z0": 1.05,
+    "z1": 1.22,
+    "f0": [
+     0.45,
+     0.6
+    ],
+    "f1": [
+     0.55,
+     0.45
+    ],
+    "blur": 3
+   },
+   "snow": false,
+   "params": {
+    "lines": [
+     {
+      "at": 20.4,
+      "text": "29 दिसंबर की बातचीत",
+      "size": 62,
+      "y": 470
+     },
+     {
+      "at": 22.0,
+      "text": "बेनतीजा",
+      "size": 110,
+      "color": "yellow",
+      "y": 610
+     },
+     {
+      "at": 23.08,
+      "text": "प्राइवेट टैक्सी",
+      "size": 62,
+      "pill": "orange",
+      "y": 980
+     },
+     {
+      "at": 23.92,
+      "text": "2 से 3 गुना किराया",
+      "size": 96,
+      "color": "yellow",
+      "y": 1120
+     }
+    ],
+    "source": "स्रोत: पायनियर एज, दैनिक जागरण (29 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 26.13,
+   "kind": "plan",
+   "bg": "img:jammu_highway_landslide_truck_queue_excavator_golden_aerial",
+   "bg_opts": {
+    "dim": 0.45,
+    "z0": 1.2,
+    "z1": 1.04,
+    "f0": [
+     0.65,
+     0.5
+    ],
+    "f1": [
+     0.35,
+     0.5
+    ],
+    "blur": 4
+   },
+   "snow": false,
+   "params": {
+    "badge": "2. भारी वाहन नो-एंट्री",
+    "question": {
+     "at": 27.02,
+     "text": "देहरादून और मसूरी में"
+    },
+    "box": {
+     "at": 28.85,
+     "top": "31 दिसंबर सुबह 6 बजे से",
+     "big": "38 घंटे",
+     "bottom": "1 जनवरी रात 8 बजे तक"
+    },
+    "chips": [
+     {
+      "at": 32.84,
+      "icon": "warn",
+      "text": "ट्रक-बस बंद"
+     },
+     {
+      "at": 34.0,
+      "icon": "warn",
+      "text": "आपात वाहन छूट"
+     }
+    ]
+   }
+  },
+  {
+   "t": 35.81,
+   "kind": "bars",
+   "bg": "img:mussoorie_ridge_mall_road_fairy_lights_doon_valley_bluehour_aerial",
+   "bg_opts": {
+    "dim": 0.5,
+    "z0": 1.35,
+    "z1": 1.15,
+    "f0": [
+     0.65,
+     0.8
+    ],
+    "f1": [
+     0.55,
+     0.65
+    ],
+    "blur": 4
+   },
+   "snow": false,
+   "params": {
+    "tag": "3. पार्किंग",
+    "tag_color": "orange",
+    "panel_title": "मसूरी में कारों की पार्किंग",
+    "unit": "",
+    "items": [
+     {
+      "at": 37.47,
+      "label": "पिक्चर पैलेस",
+      "value": 70
+     },
+     {
+      "at": 38.8,
+      "label": "कंपनी गार्डन रोड",
+      "value": 100
+     },
+     {
+      "at": 40.28,
+      "label": "किंगक्रेग (प्लान बी)",
+      "value": 250
+     },
+     {
+      "at": 44.0,
+      "label": "गज्जी बैंड (प्लान सी)",
+      "value": 400
+     }
+    ],
+    "max": 400,
+    "footnote": {
+     "at": 39.2,
+     "text": "70 प्रतिशत भरी तो किंगक्रेग से टैक्सी"
+    },
+    "source": "स्रोत: देहरादून पुलिस ट्रैफ़िक प्लान (ईटीवी भारत, 29 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 45.36,
+   "kind": "cards",
+   "bg": "img:gir_tulsishyam_road_yellow_car_golden_aerial",
+   "bg_opts": {
+    "dim": 0.42,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.65
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ],
+    "blur": 3
+   },
+   "snow": false,
+   "params": {
+    "tag": "4. रास्ता",
+    "tag_color": "green",
+    "items": [
+     {
+      "at": 46.96,
+      "title": "दिल्ली की तरफ़ से",
+      "sub": "मोहंड होकर",
+      "icon": "sun",
+      "color": "yellow"
+     },
+     {
+      "at": 49.15,
+      "title": "कुठाल गेट",
+      "sub": "यहीं से मसूरी",
+      "icon": "sun",
+      "color": "yellow"
+     },
+     {
+      "at": 50.64,
+      "title": "वापसी",
+      "sub": "पुराना राजपुर रोड",
+      "icon": "warn",
+      "color": "yellow"
+     }
+    ],
+    "source": "स्रोत: देहरादून पुलिस ट्रैफ़िक प्लान (ईटीवी भारत, 29 दिसंबर 2026); जागरण, 29 दिसंबर"
+   }
+  },
+  {
+   "t": 52.77,
+   "kind": "fact",
+   "bg": "img:ne_border_check_gate_barrier_golden_lowangle",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.2,
+    "z1": 1.04,
+    "f0": [
+     0.4,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "5. सख़्ती",
+    "line": {
+     "at": 54.48,
+     "text": "22 जगहों पर पुलिस टीमें और इंटरसेप्टर"
+    },
+    "big": {
+     "at": 57.52,
+     "text": "नो-पार्किंग = क्रेन",
+     "color": "yellow"
+    },
+    "sub": {
+     "at": 58.88,
+     "text": "खड़ी गाड़ी क्रेन से उठेगी"
+    },
+    "source": "स्रोत: देहरादून पुलिस ट्रैफ़िक प्लान (ईटीवी भारत, 29 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 60.0,
+   "kind": "duo",
+   "bg": "img:mussoorie_ridge_mall_road_fairy_lights_doon_valley_bluehour_aerial",
+   "bg_opts": {
+    "dim": 0.45,
+    "z0": 1.3,
+    "z1": 1.12,
+    "f0": [
+     0.5,
+     0.15
+    ],
+    "f1": [
+     0.45,
+     0.25
+    ],
+    "blur": 3
+   },
+   "snow": false,
+   "params": {
+    "head": "मसूरी का मौसम",
+    "head_icon": "sun",
+    "pill": {
+     "at": 63.72,
+     "text": "31 और 1 जनवरी: सूखा (अनुमान)"
+    },
+    "items": [
+     {
+      "at": 61.52,
+      "name": "31 की आधी रात",
+      "value": 4,
+      "label": "डिग्री, अनुमान"
+     },
+     {
+      "at": 65.12,
+      "name": "1 जनवरी सुबह",
+      "value": 2,
+      "label": "डिग्री, अनुमान"
+     }
+    ],
+    "source": "मौसम: मॉडल अनुमान (मेट नॉर्वे), 30 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 67.6,
+   "kind": "list",
+   "bg": "img:kullu_wooden_hotel_golden_chai",
+   "bg_opts": {
+    "dim": 0.38,
+    "z0": 1.04,
+    "z1": 1.18,
+    "f0": [
+     0.6,
+     0.5
+    ],
+    "f1": [
+     0.4,
+     0.5
+    ],
+    "blur": 3
+   },
+   "snow": false,
+   "params": {
+    "badge": "सुज़ू प्लान",
+    "items": [
+     {
+      "at": 68.72,
+      "text": "बस के भरोसे मत रहिए"
+     },
+     {
+      "at": 70.24,
+      "text": "टैक्सी या ट्रेन पहले से बुक"
+     },
+     {
+      "at": 72.32,
+      "text": "31 की सुबह जल्दी पहुँचें"
+     },
+     {
+      "at": 74.32,
+      "text": "गाड़ी होटल पर खड़ी करें"
+     },
+     {
+      "at": 76.16,
+      "text": "गरम कपड़े साथ रखें"
+     }
+    ]
+   }
+  },
+  {
+   "t": 77.79,
+   "kind": "promo",
+   "bg": "img:doon_bus_depot_idle_green_white_buses_yellow_barrier_noon_lowangle",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.3,
+    "z1": 1.1,
+    "f0": [
+     0.3,
+     0.4
+    ],
+    "f1": [
+     0.4,
+     0.35
+    ],
+    "blur": 2
+   },
+   "snow": false,
+   "params": {
+    "head": "मसूरी या हिमाचल ट्रिप?",
+    "pill": {
+     "at": 78.35,
+     "text": "टैक्सी और होटल"
+    },
+    "card": {
+     "at": 79.4,
+     "text": "हमें कॉल कीजिए"
+    }
+   }
+  },
+  {
+   "t": 81.2,
+   "kind": "cta",
+   "bg": "img:mussoorie_ridge_mall_road_fairy_lights_doon_valley_bluehour_aerial",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.15,
+    "z1": 1.35,
+    "f0": [
+     0.7,
+     0.75
+    ],
+    "f1": [
+     0.75,
+     0.8
+    ]
+   },
+   "snow": false,
+   "params": {
+    "line1": "फ़ॉलो कीजिए",
+    "line2": {
+     "at": 82.08,
+     "text": "और ये रील भेजिए"
+    },
+    "follow_at": 81.2,
+    "share": {
+     "at": 82.48,
+     "top": "जो दोस्त 31 की रात",
+     "bottom": "मसूरी निकल रहा है, उसे भेजिए"
+    }
+   }
+  }
+ ]
+}
