@@ -1,0 +1,352 @@
+{
+ "date_label": "30 दिसंबर 2026",
+ "series": "ghumakkad-gyaan",
+ "brand": [
+  "घुमक्कड़",
+  "ज्ञान"
+ ],
+ "ticker": [],
+ "music": "travel_upbeat.mp3",
+ "no_captions_from": 44.74,
+ "impacts": [
+  3.4,
+  8.36,
+  19.84,
+  24.16,
+  28.16,
+  32.4
+ ],
+ "end": {
+  "line": "रोज़ नया घुमक्कड़ ज्ञान"
+ },
+ "cover": {
+  "bg": "img:cover_manali_newyear_hotel_mall_road",
+  "kicker": "घुमक्कड़ ज्ञान",
+  "title": [
+   "कमरा 12,000!",
+   "31 की रात"
+  ],
+  "highlight": "नए साल पर मनाली",
+  "date": ""
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:manali_newyear_hotel_balcony_fairy_lights_mall_road_bluehour_street",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.0,
+    "z1": 1.16,
+    "f0": [
+     0.35,
+     0.5
+    ],
+    "f1": [
+     0.45,
+     0.45
+    ]
+   },
+   "params": {
+    "badge": "असली खर्च",
+    "line1": "नए साल पर मनाली?",
+    "line2": "31 की रात एक कमरा",
+    "line2_at": 1.6,
+    "counter": {
+     "at": 3.4,
+     "value": 12,
+     "suffix": ",000",
+     "label": "रुपये तक!"
+    }
+   }
+  },
+  {
+   "t": 5.04,
+   "kind": "duo",
+   "bg": "img:manali_town_aerial_bluehour_snow_roofs",
+   "bg_opts": {
+    "dim": 0.4,
+    "blur": 2,
+    "z0": 1.25,
+    "z1": 1.05,
+    "f0": [
+     0.6,
+     0.4
+    ],
+    "f1": [
+     0.4,
+     0.5
+    ]
+   },
+   "params": {
+    "head": "नए साल की रात का कमरा",
+    "head_icon": "pin",
+    "pill": {
+     "at": 10.28,
+     "text": "कई जगह आम दिनों से लगभग दोगुना"
+    },
+    "items": [
+     {
+      "at": 7.44,
+      "name": "करीब",
+      "value": 7,
+      "suffix": ",000",
+      "label": "रुपये से",
+      "color": "yellow"
+     },
+     {
+      "at": 8.36,
+      "name": "से",
+      "value": 12,
+      "suffix": ",000",
+      "label": "रुपये तक",
+      "color": "red"
+     }
+    ],
+    "source": "स्रोत: द ओपन प्रेस, 30 दिसंबर 2026 (होटल लिस्टिंग, प्रति रात)"
+   }
+  },
+  {
+   "t": 12.88,
+   "kind": "board",
+   "bg": "img:manali_highway_tourist_car_queue_golden_aerial",
+   "bg_opts": {
+    "dim": 0.38,
+    "blur": 1,
+    "z0": 1.05,
+    "z1": 1.22,
+    "f0": [
+     0.3,
+     0.6
+    ],
+    "f1": [
+     0.6,
+     0.4
+    ]
+   },
+   "params": {
+    "tag": "गाड़ी से जा रहे हैं?",
+    "tag_color": "orange",
+    "boards": [
+     {
+      "at": 16.68,
+      "text": "हिमाचल",
+      "label": "राज्य में घुसते ही",
+      "y": 620,
+      "scale": 0.85
+     }
+    ],
+    "line": {
+     "at": 14.67,
+     "text": "पेट्रोल के अलावा ये भी जोड़िए",
+     "y": 880,
+     "size": 52,
+     "color": "yellow"
+    },
+    "ticket": {
+     "at": 18.92,
+     "top": "बाहर की कार पर एंट्री फ़ीस",
+     "text": "100 रुपये"
+    },
+    "source": "स्रोत: एएनआई/एशियानेट 31 मार्च 2026 (टोल नीति 2026-27), बिज़नेस टुडे"
+   }
+  },
+  {
+   "t": 20.73,
+   "kind": "big_number",
+   "bg": "img:bilaspur_highway_dense_fog_orange_lights",
+   "bg_opts": {
+    "dim": 0.5,
+    "blur": 3,
+    "z0": 1.3,
+    "z1": 1.1,
+    "f0": [
+     0.5,
+     0.35
+    ],
+    "f1": [
+     0.5,
+     0.55
+    ]
+   },
+   "params": {
+    "tag": "कीरतपुर-मनाली फ़ोरलेन",
+    "tag_color": [
+     30,
+     110,
+     200
+    ],
+    "at": 24.16,
+    "value": 115,
+    "color": "yellow",
+    "label": "रुपये: बलोह टोल, एक तरफ़",
+    "source": "स्रोत: एनएचएआई फ़ीस (गुडरिटर्न्स), कार/जीप, 1 अप्रैल 2026 से",
+    "card": {
+     "at": 24.56,
+     "icon": "pin",
+     "top": "बिलासपुर ज़िले में, कार/जीप",
+     "bottom": "आना-जाना: 170 रुपये",
+     "color": "yellow"
+    }
+   }
+  },
+  {
+   "t": 25.56,
+   "kind": "cards",
+   "bg": "img:manali_green_tax_red_barrier_yellow_hatchback_beas_golden_droneshot",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.0,
+    "z1": 1.15,
+    "f0": [
+     0.55,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.45
+    ]
+   },
+   "params": {
+    "tag": "मनाली बैरियर: ग्रीन टैक्स",
+    "tag_color": "green",
+    "items": [
+     {
+      "at": 27.72,
+      "title": "कार: 200 रुपये",
+      "sub": "हिमाचल से बाहर की हर गाड़ी",
+      "icon": "check",
+      "color": "yellow"
+     },
+     {
+      "at": 28.75,
+      "title": "बाइक: 100 रुपये",
+      "sub": "दोपहिया पर आधा",
+      "icon": "check",
+      "color": "green"
+     },
+     {
+      "at": 30.04,
+      "title": "पर्ची 7 दिन चलती है",
+      "sub": "ऑनलाइन बनती है, प्रिंट ज़रूरी",
+      "icon": "pin",
+      "color": "ice"
+     }
+    ],
+    "source": "स्रोत: हिमाचल सरकार की परमिट वेबसाइट, हिल पोस्ट 28 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 31.69,
+   "kind": "fact",
+   "bg": "img:manali_solang_jam_colourful_suvs_volvo_noon_aerial",
+   "bg_opts": {
+    "dim": 0.38,
+    "blur": 1,
+    "z0": 1.2,
+    "z1": 1.4,
+    "f0": [
+     0.5,
+     0.5
+    ],
+    "f1": [
+     0.62,
+     0.42
+    ]
+   },
+   "params": {
+    "badge": "मज़ेदार बात",
+    "line": {
+     "at": 31.75,
+     "text": "इस साल मनाली बैरियर से"
+    },
+    "big": {
+     "at": 32.4,
+     "text": "4 लाख+",
+     "color": "yellow"
+    },
+    "sub": {
+     "at": 33.68,
+     "text": "बाहर की गाड़ियाँ गुज़रीं"
+    },
+    "card": {
+     "at": 34.64,
+     "icon": "warn",
+     "title": "सिर्फ़ 24 दिसंबर को",
+     "text": "करीब 3,650 गाड़ियाँ"
+    },
+    "source": "स्रोत: ज़िला पर्यटन अधिकारी (एएनआई), 27 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 37.04,
+   "kind": "list",
+   "bg": "img:manali_red_snow_boots_chai_balcony_sunny_morning_closeup",
+   "bg_opts": {
+    "dim": 0.42,
+    "blur": 4,
+    "z0": 1.1,
+    "z1": 1.0,
+    "f0": [
+     0.4,
+     0.4
+    ],
+    "f1": [
+     0.6,
+     0.6
+    ]
+   },
+   "params": {
+    "badge": "पैसा बचाना हो तो",
+    "items": [
+     {
+      "at": 38.52,
+      "text": "31 की रात छोड़कर आगे की तारीख़"
+     },
+     {
+      "at": 41.4,
+      "text": "ग्रीन टैक्स पर्ची पहले से ऑनलाइन"
+     },
+     {
+      "at": 43.12,
+      "text": "पर्ची का प्रिंट साथ रखिए",
+      "icon": "warn"
+     }
+    ],
+    "source": "स्रोत: हिमाचल सरकार की परमिट वेबसाइट"
+   }
+  },
+  {
+   "t": 44.74,
+   "kind": "cta",
+   "bg": "img:manali_newyear_hotel_balcony_fairy_lights_mall_road_bluehour_street",
+   "bg_opts": {
+    "dim": 0.45,
+    "blur": 3,
+    "z0": 1.4,
+    "z1": 1.15,
+    "f0": [
+     0.6,
+     0.35
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "params": {
+    "line1": "सबसे बड़ा ख़र्च क्या निकला?",
+    "line2": {
+     "at": 47.16,
+     "text": "कमेंट में बताइए"
+    },
+    "follow_at": 47.8,
+    "share": {
+     "at": 48.4,
+     "top": "जो कहे 'बस पेट्रोल का ख़र्च है' —",
+     "bottom": "उस दोस्त को भेजिए"
+    }
+   }
+  }
+ ]
+}
