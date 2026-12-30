@@ -1,0 +1,11 @@
+# January goal: 4,000 qualified hours before the bar doubles (checked 30 Dec 2026, about 21:00 IST)
+- Bar for ads: 1,000 subs + 4,000 qualified hours for applications up to 31 Jan 2027; 8,000 from 1 Feb. Studio "Earn" page on 30 Dec showed data only up to 25 Dec (5 days late): 2,131 subs, 248 qualified hours. Raw long-video time to 25 Dec was about 287 h, so about 86% counted.
+- Raw long-video time to 27 Dec: 671 h (26 Dec 199 h, 27 Dec 186 h). Estimate for 30 Dec evening from live views: about 1,200 raw, about 1,040 qualified. Still needed: about 2,950 qualified, about 3,450 raw. To show on the Earn page in time, finish by about 25 Jan: about 130 raw hours a day.
+- No advertising traffic in any day to 27 Dec. Watch time from paid promotion of a YouTube video does not count.
+- Live views 27 Dec (end) to 30 Dec evening: Shimla Jan 27,276 to 37,614; Haridwar Kumbh 3,144 to 11,546 (rising); Kashmir snow 7 to 7,112; Himachal circuit 99 to 1,930; Kashmir Jan 11,009 to 12,132 (fading).
+- Retention: Shimla 87% at 16 s, 53% at 38 s, 45% at 54 s; Kashmir 85%, 52%, 44%; Kumbh 49% at 68 s; Manali 62% at 44 s. The drop falls on "इस वीडियो में सब कुछ है" list and the self-introduction. RULE: no contents list and no introduction in the first minute; go straight from the hook into the first answer or scene.
+- By source (to 27 Dec): Shrikhand film from Suggested 5:31 per view, Kumbh from Suggested 4:29; Browse about 2:35.
+- Devices (20 to 27 Dec, long): TV 43% of watch time from 17% of views (3:33 each), mobile 2:13. Make letters big enough for TV, length 11 to 15 min.
+- Age on YouTube: 25 to 44 = 56%, 55+ = 19%, men 74%.
+- Signal: "Antarbodh Yatra" (1,300 subs, 6 uploads): map journey "what lies beyond Badrinath" 9.66 lakh in 5 days (11:09), Joshimath film 1.65 lakh; three others under 1,100. Its same-title copies: 45 to 412 views. So: own question, own route, same craft (real map + scripture + local tradition).
+- Voice credits: 32,194 left on 30 Dec 20:45, reset 13 Jan. The three daily reels use about 3,900 a day; one 10 to 11 min film about 4,200.
