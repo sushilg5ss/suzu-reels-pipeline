@@ -5,3 +5,5 @@
 - 2027 dates rechecked 30 Dec 2026: 11 Feb, 6 Mar, 9 May (no temple committee announcement yet).
 - Uploaded PRIVATE 30 Dec 2026 05:36 IST: https://youtu.be/R2nv0NI-Ay4 (waits for Sushil's yes to go public).
 - PUBLIC 30 Dec 2026 13:30 IST on Sushil's yes. AI use: yes. Thumbnail A/B test running (doors vs elder, about 14 days). End screen from 11:07 (best for viewer + subscribe).
+- YouTube comment pinned 30 Dec 13:43. Facebook (page 102371355018489): full film published 30 Dec 13:51, https://www.facebook.com/reel/1436385525044680/ . First 0.48 s is the doors thumbnail, so Facebook picks it as the cover (file: char-dham-facebook.mp4, 441 MB through host_big.sh).
+- Owner, 30 Dec: long films go to the Facebook page too (Bhakra full film: 131k views, 576 shares in 2 days).
