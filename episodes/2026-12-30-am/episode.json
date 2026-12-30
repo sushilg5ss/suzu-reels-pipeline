@@ -1,0 +1,449 @@
+{
+ "date_label": "30 दिसंबर 2026",
+ "brand": [
+  "पहाड़ों का",
+  "मौसम बुलेटिन"
+ ],
+ "ticker": [
+  "धुंधी के पास हिमस्खलन, अटल टनल का रास्ता बंद",
+  "हिमाचल में 280 से ज़्यादा सड़कें बंद",
+  "मनाली: टूरिस्ट गाड़ियाँ सोलंग नाला तक",
+  "जम्मू-श्रीनगर हाईवे खुला, उड़ानें चालू",
+  "3 जनवरी से फिर बारिश-बर्फ़ (अनुमान)"
+ ],
+ "no_captions_from": 73.14,
+ "impacts": [
+  3.23,
+  11.84,
+  16.92,
+  23.96,
+  39.2,
+  41.41,
+  55.92
+ ],
+ "cover": {
+  "bg": "img:solang_nala_barrier_tourist_car_queue_yellow_sign_morning_lowangle",
+  "kicker": "नए साल पर",
+  "title": [
+   "अटल टनल?",
+   "अभी रुकिए!"
+  ],
+  "highlight": "गाड़ियाँ सोलंग तक ही",
+  "date": "30 दिसंबर"
+ },
+ "end": {
+  "line": "कल सुबह फिर ताज़ा बुलेटिन"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:solang_nala_barrier_tourist_car_queue_yellow_sign_morning_lowangle",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.2,
+    "z1": 1.04,
+    "f0": [
+     0.35,
+     0.6
+    ],
+    "f1": [
+     0.55,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "नए साल पर",
+    "line1": "अटल टनल जाएँ?",
+    "line2": "अभी रुकिए!",
+    "line2_at": 3.23,
+    "pill": {
+     "at": 4.52,
+     "text": "टूरिस्ट गाड़ियाँ सोलंग नाला तक ही",
+     "color": "yellow"
+    }
+   }
+  },
+  {
+   "t": 7.3,
+   "kind": "title",
+   "bg": "img:keylong_bazaar_star_lanterns_snow_night",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.04,
+    "z1": 1.18,
+    "f0": [
+     0.5,
+     0.35
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ]
+   },
+   "params": {
+    "title": "सुबह का बुलेटिन",
+    "subtitle": "हिमाचल + कश्मीर",
+    "date_line": "सुज़ू ट्रैवल्स | 30 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 11.05,
+   "kind": "fact",
+   "bg": "img:dhundi_avalanche_road_buried_orange_excavator_golden_aerial",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.18,
+    "z1": 1.04,
+    "f0": [
+     0.5,
+     0.75
+    ],
+    "f1": [
+     0.5,
+     0.45
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "हिमस्खलन",
+    "line": {
+     "at": 11.11,
+     "text": "धुंधी (मनाली)"
+    },
+    "big": {
+     "at": 11.84,
+     "text": "रास्ता बंद",
+     "color": "yellow"
+    },
+    "sub": {
+     "at": 12.68,
+     "text": "सोलंग नाला से अटल टनल तक"
+    },
+    "source": "स्रोत: अमर उजाला 29 दिसंबर, द ट्रिब्यून 30 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 14.61,
+   "kind": "big_number",
+   "bg": "img:lahaul_yellow_snow_blower_noon_lowangle",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.2,
+     0.5
+    ],
+    "f1": [
+     0.75,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "हिमाचल: राज्य आपदा केंद्र",
+    "tag_color": "red",
+    "at": 16.92,
+    "value": 280,
+    "suffix": "+",
+    "label": "सड़कें बंद",
+    "sub": "2 राष्ट्रीय राजमार्ग भी",
+    "card": {
+     "at": 19.2,
+     "icon": "warn",
+     "top": "150 से ज़्यादा",
+     "bottom": "अकेले लाहौल-स्पीति में",
+     "color": "orange"
+    },
+    "source": "स्रोत: राज्य आपदा केंद्र (द ट्रिब्यून, पीटीआई, 29 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 21.89,
+   "kind": "cards",
+   "bg": "img:chamba_slate_village_heavy_snow_yellow_plough_noon_aerial",
+   "bg_opts": {
+    "dim": 0.36,
+    "blur": 2,
+    "z0": 1.2,
+    "z1": 1.05,
+    "f0": [
+     0.7,
+     0.4
+    ],
+    "f1": [
+     0.3,
+     0.6
+    ]
+   },
+   "snow": true,
+   "params": {
+    "tag": "सावधान",
+    "tag_color": "red",
+    "items": [
+     {
+      "at": 21.89,
+      "title": "चुराह (चंबा)",
+      "sub": "हिमस्खलन: 5 मज़दूर लापता, बचाव जारी",
+      "icon": "warn",
+      "color": "orange"
+     },
+     {
+      "at": 26.72,
+      "title": "लाहौल-स्पीति",
+      "sub": "काली बर्फ़: बेवजह सफ़र न करें",
+      "icon": "flake",
+      "color": "ice"
+     }
+    ],
+    "source": "स्रोत: द ट्रिब्यून, पीटीआई (29 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 31.24,
+   "kind": "duo",
+   "bg": "img:gulmarg_stone_church_green_roof_snowfall_red_sledge_bluehour",
+   "bg_opts": {
+    "dim": 0.38,
+    "blur": 1,
+    "z0": 1.05,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.7
+    ],
+    "f1": [
+     0.5,
+     0.35
+    ]
+   },
+   "snow": false,
+   "params": {
+    "head": "कश्मीर में राहत",
+    "head_icon": "sun",
+    "pill": {
+     "at": 34.96,
+     "text": "श्रीनगर से उड़ानें चालू"
+    },
+    "items": [
+     {
+      "at": 32.67,
+      "name": "हाईवे",
+      "value": 4,
+      "suffix": "",
+      "label": "दिन बाद खुला",
+      "color": "green"
+     },
+     {
+      "at": 37.2,
+      "name": "गुलमर्ग",
+      "value": -12.5,
+      "decimals": 1,
+      "suffix": "°",
+      "label": "रात का तापमान"
+     }
+    ],
+    "source": "स्रोत: आईएएनएस (29 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 40.42,
+   "kind": "split",
+   "bg": "img:manali_town_aerial_fresh_snow_clear_blue_sky_noon",
+   "bg_opts": {
+    "dim": 0.4,
+    "blur": 3,
+    "z0": 1.15,
+    "z1": 1.04,
+    "f0": [
+     0.65,
+     0.5
+    ],
+    "f1": [
+     0.4,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "title": {
+     "at": 40.48,
+     "text": "जाएँ या रुकें?"
+    },
+    "line_at": 41.41,
+    "left": {
+     "name": "जाइए",
+     "color": "green"
+    },
+    "right": {
+     "name": "रुकिए",
+     "color": "red"
+    },
+    "items": [
+     {
+      "at": 42.08,
+      "side": "l",
+      "text": "मनाली"
+     },
+     {
+      "at": 42.64,
+      "side": "l",
+      "text": "शिमला"
+     },
+     {
+      "at": 48.0,
+      "side": "r",
+      "text": "लाहौल-स्पीति"
+     },
+     {
+      "at": 49.36,
+      "side": "r",
+      "text": "अटल टनल"
+     },
+     {
+      "at": 46.48,
+      "side": "both",
+      "text": "नया साल: खिली धूप"
+     }
+    ],
+    "source": "स्रोत: मौसम केंद्र शिमला (29 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 53.46,
+   "kind": "statement",
+   "bg": "img:storm_clouds_valley",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.3
+    ],
+    "f1": [
+     0.5,
+     0.7
+    ]
+   },
+   "snow": false,
+   "params": {
+    "lines": [
+     {
+      "at": 53.52,
+      "text": "4-5 जनवरी?",
+      "size": 110,
+      "color": "yellow",
+      "y": 470
+     },
+     {
+      "at": 55.09,
+      "text": "अनुमान",
+      "pill": "orange",
+      "size": 52,
+      "y": 620
+     },
+     {
+      "at": 55.92,
+      "text": "हिमाचल: 3 जनवरी से",
+      "size": 72,
+      "y": 770
+     },
+     {
+      "at": 59.04,
+      "text": "फिर बारिश-बर्फ़",
+      "size": 72,
+      "color": "ice",
+      "y": 880
+     },
+     {
+      "at": 60.48,
+      "text": "कश्मीर: 2 से 4 जनवरी",
+      "size": 72,
+      "y": 1030
+     }
+    ],
+    "source": "स्रोत: मौसम केंद्र शिमला, मौसम विभाग कश्मीर (29 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 62.66,
+   "kind": "list",
+   "bg": "img:atal_tunnel_blue_hatchback_chains_morning_lowangle",
+   "bg_opts": {
+    "dim": 0.4,
+    "blur": 2,
+    "z0": 1.2,
+    "z1": 1.05,
+    "f0": [
+     0.3,
+     0.5
+    ],
+    "f1": [
+     0.7,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "सुज़ू का प्लान",
+    "items": [
+     {
+      "at": 63.73,
+      "text": "31 दिसंबर तक पहुँचिए"
+     },
+     {
+      "at": 65.12,
+      "text": "1-2 जनवरी: घूमिए"
+     },
+     {
+      "at": 67.01,
+      "text": "3 जनवरी से पहले लौटिए"
+     },
+     {
+      "at": 68.48,
+      "text": "गाड़ी में चेन, गरम कपड़े"
+     },
+     {
+      "at": 70.8,
+      "text": "कॉल: +91 70874 88961"
+     }
+    ]
+   }
+  },
+  {
+   "t": 73.14,
+   "kind": "cta",
+   "bg": "img:koksar_road_barrier_snow_walls_orange_beacon_sunrise_lowangle",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.04,
+    "z1": 1.18,
+    "f0": [
+     0.5,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ]
+   },
+   "snow": false,
+   "params": {
+    "line1": "फ़ॉलो कीजिए",
+    "line2": {
+     "at": 74.21,
+     "text": "और ये रील भेजिए"
+    },
+    "follow_at": 73.2,
+    "share": {
+     "at": 74.96,
+     "top": "जो दोस्त अटल टनल जाने की —",
+     "bottom": "ज़िद कर रहा है"
+    }
+   }
+  }
+ ]
+}
