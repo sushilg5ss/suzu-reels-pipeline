@@ -5,5 +5,5 @@ On 23 Dec evening the owner asked for all reels on Instagram and Facebook the sa
 |---|---|---|---|---|
 | 1 | Gue mummy | DONE DhScjRHBguZ | DONE 1166441602802645 | DONE 6CgXYZQxkNg (24 Dec) |
 | 2 | 10-day route | DONE DhSzAzXiMYR | DONE 1717586399848820 (24 Dec 09:00) | DONE kSgglkmhO4Q (26 Dec) |
-| 3 | Chicham rope box | DONE DhSzIFUh02e | DONE 1974565283916509 (24 Dec 11:00) | waiting, 29 Dec 13:36, see youtube/WAITING_SHORTS.md |
-| 4 | Sea fossils, Langza | DONE DhSzQQ0JjXe | DONE 1211662658091703 (24 Dec 13:00) | waiting, 30 Dec 13:36, see youtube/WAITING_SHORTS.md |
+| 3 | Chicham rope box | DONE DhSzIFUh02e | DONE 1974565283916509 (24 Dec 11:00) | DONE -YJra7u7tvw (29 Dec) |
+| 4 | Sea fossils, Langza | DONE DhSzQQ0JjXe | DONE 1211662658091703 (24 Dec 13:00) | DONE bzheggWeHZU (30 Dec) |
