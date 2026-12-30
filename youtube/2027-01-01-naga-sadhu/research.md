@@ -1,0 +1,13 @@
+# Naga sadhus after the Kumbh: sources (checked 30 Dec 2026)
+- Leaving: kadhi-pakodi meal, dharma dhwaja rope loosened, then Kashi till Shivratri/Holi: PTI via Pioneer and Lokmat 6 Feb 2025 (Mahant Narayan Giri, Juna); Amar Ujala 5 Feb 2025; Kumbh bath held incomplete without Vishwanath: HindUPost Feb 2025.
+- Caves: Mahant Hari Giri (Juna spokesperson) names Uttarakhand, Himachal, Junagadh: Aaj Tak 24 Feb 2013.
+- Not all live in caves; ashram at Chhapraula, Noida; saffron clothes outside the Kumbh; WhatsApp groups; posts; names by Kumbh city: ThePrint Feb 2025. His name is not used in the film.
+- Digambar (one langot) and Shri Digambar; ash from dhuni or pyre; women in saffron; posts: Aaj Tak 7 Jan 2025. Only a few stay unclothed all the time: Open magazine 2025.
+- Initiation: up to 12 years, shaving, 108 dips, own pind daan: India TV 18 Jan 2025, Zee, Pioneer 2025.
+- Ramta Panch: Rohtak 10 Sep 2026 (Amar Ujala); Haridwar entry 24 Nov 2026 (ThePrint Hindi, ETV Bharat); camped at Gughal, Jwalapur, 18 Dec 2026 (Amar Ujala); peshwai 14 Jan 2027.
+- Gokul 1757: Jadunath Sarkar, Fall of the Mughal Empire vol. II pp. 70-71. Paid soldiers on several sides; 1773 Bengal ban: Live History India (Sarkar, Lorenzen, Jha).
+- Girnar: Gujarat Tourism; DeshGujarat 2016; legend of sadhus not coming out: festivalsofindia.in (told as folk belief).
+- Badrinath winter 2026-27: 22 applied, 13 allowed, 7 under police check (Amar Ujala, Navabharat 18 Dec 2026); 4 ft snow, 3,100 m, rations (Aaj Tak 20 Dec 2026); -15 C last winter (ETV Bharat Feb 2026). News says "sadhus", not how many are Nagas.
+- Kashi to Haridwar 4 Jan 2027, 45 silver thrones, 6 silver palanquins, about 15 districts: Amar Ujala 30 Dec 2026.
+- Nashik-Trimbak first Amrit Snan 2 Aug 2027: PTI/ThePrint, Deccan Herald. Haridwar Amrit Snan 6 Mar, 8 Mar, 14 Apr 2027.
+- RECHECK on upload day: 13 permits, 4 Jan departure, peshwai date.
