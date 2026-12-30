@@ -3,3 +3,4 @@
 - title.txt, description.txt, tags.txt, thumb.jpg (doors); second thumbnail for Test & compare: Downloads/char-dham-thumb-bujurg.jpg
 - Category 19, language hi, not for kids, altered content: yes, playlist Complete Travel Guide PLAqVbO_xBpZ8, end screen from 11:05.
 - 2027 dates rechecked 30 Dec 2026: 11 Feb, 6 Mar, 9 May (no temple committee announcement yet).
+- Uploaded PRIVATE 30 Dec 2026 05:36 IST: https://youtu.be/R2nv0NI-Ay4 (waits for Sushil's yes to go public).
