@@ -1,0 +1,305 @@
+{
+ "date_label": "31 दिसंबर 2026",
+ "series": "ghumakkad-gyaan",
+ "brand": [
+  "घुमक्कड़",
+  "ज्ञान"
+ ],
+ "ticker": [],
+ "music": "travel_upbeat.mp3",
+ "caption_size": 70,
+ "caption_words": 3,
+ "no_captions_from": 43.13,
+ "impacts": [
+  7.83,
+  12.22,
+  17.91,
+  38.78
+ ],
+ "end": {
+  "line": "रोज़ नया घुमक्कड़ ज्ञान"
+ },
+ "cover": {
+  "bg": "img:cover_taj_reflecting_pool_dawn",
+  "kicker": "घुमक्कड़ ज्ञान",
+  "title": [
+   "कल ताज बंद!",
+   "क्यों?"
+  ],
+  "highlight": "1 जनवरी = शुक्रवार",
+  "date": ""
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:taj_mahal_reflecting_pool_winter_mist_dawn_front",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.0,
+    "z1": 1.15,
+    "f0": [
+     0.5,
+     0.45
+    ],
+    "f1": [
+     0.5,
+     0.35
+    ]
+   },
+   "params": {
+    "badge": "40 सेकंड में इतिहास",
+    "line1": "कल ताजमहल जाना है?",
+    "line2": "पहले ये सुनिए",
+    "line2_at": 3.54
+   }
+  },
+  {
+   "t": 5.4,
+   "kind": "board",
+   "bg": "img:taj_sunrise_yamuna_pink",
+   "bg_opts": {
+    "dim": 0.38,
+    "blur": 1,
+    "z0": 1.2,
+    "z1": 1.05,
+    "f0": [
+     0.35,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.5
+    ]
+   },
+   "params": {
+    "tag": "1 जनवरी 2027",
+    "tag_color": "orange",
+    "boards": [
+     {
+      "at": 7.7,
+      "text": "शुक्रवार",
+      "y": 640
+     }
+    ],
+    "stamp": {
+     "at": 12.22,
+     "text": "ताजमहल बंद",
+     "y": 900
+    },
+    "line": {
+     "at": 10.17,
+     "text": "हर शुक्रवार",
+     "y": 1120,
+     "color": "yellow",
+     "size": 72
+    },
+    "source": "स्रोत: ताजमहल की सरकारी वेबसाइट, आगरा ज़िला प्रशासन"
+   }
+  },
+  {
+   "t": 13.4,
+   "kind": "fact",
+   "bg": "img:taj_minaret_plinth_corner_sunrise_pink_lowangle",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.05,
+    "z1": 1.22,
+    "f0": [
+     0.3,
+     0.4
+    ],
+    "f1": [
+     0.38,
+     0.3
+    ]
+   },
+   "params": {
+    "badge": "कम लोग जानते हैं",
+    "line": {
+     "at": 16.2,
+     "text": "ताज की चारों मीनारें"
+    },
+    "big": {
+     "at": 17.91,
+     "text": "40+ मीटर",
+     "color": "yellow"
+    },
+    "sub": {
+     "at": 21.26,
+     "text": "थोड़ी बाहर की तरफ़"
+    },
+    "source": "स्रोत: ताजमहल की सरकारी वेबसाइट, विकिपीडिया"
+   }
+  },
+  {
+   "t": 23.3,
+   "kind": "cards",
+   "bg": "img:taj_sunrise_yamuna_pink",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.35,
+    "z1": 1.15,
+    "f0": [
+     0.6,
+     0.4
+    ],
+    "f1": [
+     0.5,
+     0.45
+    ]
+   },
+   "params": {
+    "tag": "ताकि",
+    "tag_color": [
+     30,
+     110,
+     200
+    ],
+    "items": [
+     {
+      "at": 24.26,
+      "title": "गिरें तो बाहर की ओर",
+      "sub": "मक़बरे पर नहीं",
+      "icon": "warn",
+      "color": "yellow"
+     }
+    ],
+    "source": "स्रोत: ताजमहल की सरकारी वेबसाइट, विकिपीडिया"
+   }
+  },
+  {
+   "t": 27.9,
+   "kind": "split",
+   "bg": "img:agra_fort_amar_singh_gate_golden_hour_taj_horizon",
+   "bg_opts": {
+    "dim": 0.4,
+    "blur": 3,
+    "z0": 1.15,
+    "z1": 1.02,
+    "f0": [
+     0.6,
+     0.5
+    ],
+    "f1": [
+     0.4,
+     0.5
+    ]
+   },
+   "params": {
+    "tag": "कल आगरा में हैं?",
+    "tag_color": "orange",
+    "left": {
+     "name": "शुक्रवार",
+     "color": "red"
+    },
+    "right": {
+     "name": "शनिवार",
+     "color": "green"
+    },
+    "line_at": 28.6,
+    "items": [
+     {
+      "at": 29.91,
+      "side": "l",
+      "text": "आगरा क़िला"
+     },
+     {
+      "at": 31.48,
+      "side": "l",
+      "text": "सातों दिन खुला"
+     },
+     {
+      "at": 33.3,
+      "side": "r",
+      "text": "ताजमहल"
+     },
+     {
+      "at": 35.36,
+      "side": "r",
+      "text": "सूर्योदय से"
+     },
+     {
+      "at": 36.35,
+      "side": "r",
+      "text": "30 मिनट पहले"
+     }
+    ],
+    "source": "स्रोत: आगरा ज़िला प्रशासन, ताजमहल की सरकारी वेबसाइट"
+   }
+  },
+  {
+   "t": 38.35,
+   "kind": "duo",
+   "bg": "img:taj_minaret_plinth_corner_sunrise_pink_lowangle",
+   "bg_opts": {
+    "dim": 0.45,
+    "blur": 4,
+    "z0": 1.6,
+    "z1": 1.35,
+    "f0": [
+     0.7,
+     0.55
+    ],
+    "f1": [
+     0.6,
+     0.5
+    ]
+   },
+   "params": {
+    "head": "टिकट",
+    "head_icon": "check",
+    "items": [
+     {
+      "at": 38.78,
+      "name": "भारतीय",
+      "value": 50,
+      "suffix": "",
+      "label": "रुपये"
+     },
+     {
+      "at": 40.04,
+      "name": "15 से छोटे",
+      "value": 0,
+      "suffix": "",
+      "label": "मुफ़्त",
+      "color": "green"
+     }
+    ],
+    "source": "स्रोत: ताजमहल की सरकारी वेबसाइट (मक़बरे के अंदर 200 अलग)"
+   }
+  },
+  {
+   "t": 43.05,
+   "kind": "cta",
+   "bg": "img:taj_mahal_reflecting_pool_winter_mist_dawn_front",
+   "bg_opts": {
+    "dim": 0.45,
+    "blur": 3,
+    "z0": 1.3,
+    "z1": 1.05,
+    "f0": [
+     0.5,
+     0.25
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ]
+   },
+   "params": {
+    "line1": "ताज पहली बार कब देखा?",
+    "line2": {
+     "at": 45.71,
+     "text": "कमेंट में बताइए"
+    },
+    "follow_at": 46.3,
+    "share": {
+     "at": 46.96,
+     "top": "जो कल ताज पर फ़ोटो लेगा —",
+     "bottom": "उस दोस्त को भेजिए"
+    }
+   }
+  }
+ ]
+}
