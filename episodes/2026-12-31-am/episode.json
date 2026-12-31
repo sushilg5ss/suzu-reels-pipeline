@@ -1,0 +1,527 @@
+{
+ "date_label": "31 दिसंबर 2026",
+ "brand": [
+  "हिमाचल",
+  "मौसम बुलेटिन"
+ ],
+ "ticker": [
+  "हिमाचल में 339 सड़कें, 4 राष्ट्रीय राजमार्ग बंद",
+  "लाहौल-स्पीति में सबसे ज़्यादा 146 सड़कें बंद",
+  "सोलंग नाला से अटल टनल: सिर्फ़ 4×4",
+  "केलांग माइनस 14.8 डिग्री",
+  "5 ज़िलों में 1 जनवरी तक कोहरे का येलो अलर्ट",
+  "2-4 जनवरी फिर बारिश-बर्फ़ (अनुमान)"
+ ],
+ "no_captions_from": 77.86,
+ "impacts": [
+  4.4,
+  13.2,
+  17.92,
+  24.86,
+  33.28,
+  40.88,
+  50.08
+ ],
+ "cover": {
+  "bg": "img:solang_atal_road_4x4_convoy_chains_open_barrier_noon_aerial",
+  "kicker": "नए साल पर पहाड़?",
+  "title": [
+   "339 सड़कें",
+   "बंद!"
+  ],
+  "highlight": "जाएँ या रुकें?",
+  "date": "31 दिसंबर"
+ },
+ "end": {
+  "line": "कल सुबह फिर ताज़ा बुलेटिन"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:solang_atal_road_4x4_convoy_chains_open_barrier_noon_aerial",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.7
+    ],
+    "f1": [
+     0.5,
+     0.45
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "आज रात निकल रहे हो?",
+    "line1": "नए साल पर पहाड़?",
+    "line2": "पहले ये सुन लो",
+    "line2_at": 2.48,
+    "counter": {
+     "at": 4.4,
+     "value": 339,
+     "suffix": "",
+     "label": "सड़कें बंद"
+    },
+    "pill": {
+     "at": 4.64,
+     "text": "हिमाचल: राज्य आपदा केंद्र",
+     "color": "orange"
+    }
+   }
+  },
+  {
+   "t": 6.41,
+   "kind": "title",
+   "bg": "img:tabo_monastery_frost_sunrise",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.2,
+    "z1": 1.04,
+    "f0": [
+     0.3,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.5
+    ]
+   },
+   "params": {
+    "title": "सुबह का बुलेटिन",
+    "subtitle": "नए साल से पहले",
+    "date_line": "सुज़ू ट्रैवल्स | 31 दिसंबर 2026"
+   }
+  },
+  {
+   "t": 10.42,
+   "kind": "big_number",
+   "bg": "img:lahaul_road_closed_barrier_noon",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.04,
+    "z1": 1.18,
+    "f0": [
+     0.75,
+     0.5
+    ],
+    "f1": [
+     0.25,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "बुधवार शाम 5 बजे तक",
+    "tag_color": "red",
+    "at": 13.2,
+    "value": 339,
+    "suffix": "",
+    "label": "सड़कें बंद",
+    "sub": "4 राष्ट्रीय राजमार्ग भी",
+    "card": {
+     "at": 17.92,
+     "icon": "warn",
+     "top": "146 सड़कें",
+     "bottom": "अकेले लाहौल-स्पीति में",
+     "color": "orange"
+    },
+    "source": "स्रोत: राज्य आपदा केंद्र (एएनआई, पीटीआई, 30 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 20.18,
+   "kind": "cards",
+   "bg": "img:kalpa_road_yellow_4x4_chains_kinnaur_kailash_golden_lowangle",
+   "bg_opts": {
+    "dim": 0.32,
+    "blur": 1,
+    "z0": 1.18,
+    "z1": 1.04,
+    "f0": [
+     0.6,
+     0.7
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "थोड़ी राहत",
+    "tag_color": "green",
+    "items": [
+     {
+      "at": 22.08,
+      "title": "सोलंग नाला से अटल टनल",
+      "sub": "रास्ता खुला, पर सिर्फ़ 4×4 गाड़ियाँ",
+      "icon": "check",
+      "color": "green"
+     },
+     {
+      "at": 26.93,
+      "title": "रिकांग पिओ से कल्पा",
+      "sub": "सिर्फ़ 4×4 गाड़ियाँ",
+      "icon": "warn",
+      "color": "orange"
+     }
+    ],
+    "source": "स्रोत: राज्य आपदा केंद्र (एएनआई, 30 दिसंबर 2026, रात 10 बजे)"
+   }
+  },
+  {
+   "t": 30.35,
+   "kind": "temp_map",
+   "bg": "img:keylong_icicles_prayerflags_dawn",
+   "bg_opts": {
+    "dim": 0.4,
+    "blur": 2,
+    "z0": 1.04,
+    "z1": 1.16,
+    "f0": [
+     0.5,
+     0.3
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ]
+   },
+   "snow": false,
+   "params": {
+    "tag": "कड़ाके की ठंड",
+    "corner": "न्यूनतम तापमान, 30 दिसंबर",
+    "stations": [
+     {
+      "at": 31.89,
+      "name": "केलांग",
+      "lon": 77.03,
+      "lat": 32.57,
+      "temp": "-14.8"
+     },
+     {
+      "at": 34.64,
+      "name": "मनाली",
+      "lon": 77.19,
+      "lat": 32.24,
+      "temp": "-1.1"
+     }
+    ],
+    "highlight": {
+     "at": 33.28,
+     "text": "सबसे ठंडा: केलांग",
+     "value": ""
+    },
+    "source": "स्रोत: मौसम विभाग (पीटीआई, 30 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 37.36,
+   "kind": "fact",
+   "bg": "img:bilaspur_gobind_sagar_fog_yellow_sign_truck_dawn",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.2,
+    "z1": 1.05,
+    "f0": [
+     0.4,
+     0.6
+    ],
+    "f1": [
+     0.55,
+     0.45
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "घना कोहरा",
+    "line": {
+     "at": 38.96,
+     "text": "बिलासपुर, बुधवार सुबह"
+    },
+    "big": {
+     "at": 40.88,
+     "text": "50 मीटर",
+     "color": "yellow"
+    },
+    "sub": {
+     "at": 41.2,
+     "text": "तक ही दिख रहा था"
+    },
+    "source": "स्रोत: मौसम विभाग (पीटीआई, 30 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 42.61,
+   "kind": "map_alert",
+   "bg": "img:gobind_sagar_fog_sunrise_aerial",
+   "bg_opts": {
+    "dim": 0.4,
+    "blur": 3,
+    "z0": 1.05,
+    "z1": 1.15,
+    "f0": [
+     0.3,
+     0.5
+    ],
+    "f1": [
+     0.7,
+     0.5
+    ]
+   },
+   "params": {
+    "tag": "1 जनवरी तक",
+    "date_pill": "मौसम केंद्र शिमला",
+    "items": [
+     {
+      "at": 42.61,
+      "district": "bilaspur",
+      "level": "yellow"
+     },
+     {
+      "at": 43.39,
+      "district": "mandi",
+      "level": "yellow"
+     },
+     {
+      "at": 43.89,
+      "district": "kangra",
+      "level": "yellow"
+     },
+     {
+      "at": 44.45,
+      "district": "hamirpur",
+      "level": "yellow"
+     },
+     {
+      "at": 45.36,
+      "district": "una",
+      "level": "yellow"
+     }
+    ],
+    "legend": {
+     "yellow": "कोहरे का येलो अलर्ट"
+    },
+    "source": "स्रोत: मौसम केंद्र शिमला (पीटीआई, 30 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 48.5,
+   "kind": "statement",
+   "bg": "img:shimla_circular_road_tourist_car_queue_red_bus_golden_aerial",
+   "bg_opts": {
+    "dim": 0.38,
+    "z0": 1.16,
+    "z1": 1.04,
+    "f0": [
+     0.5,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ]
+   },
+   "params": {
+    "lines": [
+     {
+      "at": 48.56,
+      "text": "शिमला में आज",
+      "size": 72,
+      "y": 520
+     },
+     {
+      "at": 50.08,
+      "text": "8-10 हज़ार",
+      "size": 130,
+      "color": "yellow",
+      "y": 700
+     },
+     {
+      "at": 50.64,
+      "text": "गाड़ियाँ पहुँचने की उम्मीद",
+      "pill": "orange",
+      "size": 56,
+      "y": 880
+     }
+    ],
+    "source": "स्रोत: ज़िला प्रशासन शिमला (आज तक, 30 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 52.2,
+   "kind": "split",
+   "bg": "img:kullu_valley_sunrise_after_snowfall_colourful_houses_aerial",
+   "bg_opts": {
+    "dim": 0.42,
+    "blur": 3,
+    "z0": 1.04,
+    "z1": 1.16,
+    "f0": [
+     0.7,
+     0.5
+    ],
+    "f1": [
+     0.3,
+     0.5
+    ]
+   },
+   "params": {
+    "tag": "जाएँ या रुकें?",
+    "tag_color": "red",
+    "left": {
+     "name": "जाइए",
+     "color": "green"
+    },
+    "right": {
+     "name": "रुकिए",
+     "color": "red"
+    },
+    "line_at": 53.28,
+    "items": [
+     {
+      "at": 53.92,
+      "side": "l",
+      "text": "मनाली"
+     },
+     {
+      "at": 54.64,
+      "side": "l",
+      "text": "शिमला"
+     },
+     {
+      "at": 56.16,
+      "side": "both",
+      "text": "दिन में चलाइए, रात के कोहरे में नहीं"
+     },
+     {
+      "at": 59.28,
+      "side": "r",
+      "text": "लाहौल-स्पीति"
+     },
+     {
+      "at": 60.52,
+      "side": "r",
+      "text": "ऊपरी किन्नौर"
+     }
+    ],
+    "source": "सुज़ू की सलाह, ऊपर दिए स्रोतों के आधार पर"
+   }
+  },
+  {
+   "t": 62.84,
+   "kind": "fact",
+   "bg": "img:old_manali_sun_storm_front_dawn",
+   "bg_opts": {
+    "dim": 0.36,
+    "z0": 1.04,
+    "z1": 1.2,
+    "f0": [
+     0.5,
+     0.35
+    ],
+    "f1": [
+     0.5,
+     0.65
+    ]
+   },
+   "snow": false,
+   "params": {
+    "badge": "अनुमान",
+    "line": {
+     "at": 62.96,
+     "text": "2 जनवरी के बाद?"
+    },
+    "big": {
+     "at": 65.2,
+     "text": "2-4 जनवरी",
+     "color": "yellow"
+    },
+    "sub": {
+     "at": 66.48,
+     "text": "फिर बारिश-बर्फ़ के आसार"
+    },
+    "source": "स्रोत: भारतीय मौसम विभाग (इंडिया डॉट कॉम, 31 दिसंबर 2026)"
+   }
+  },
+  {
+   "t": 70.1,
+   "kind": "plan",
+   "bg": "img:manali_first_snow_bluehour",
+   "bg_opts": {
+    "dim": 0.38,
+    "blur": 2,
+    "z0": 1.18,
+    "z1": 1.04,
+    "f0": [
+     0.35,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.5
+    ]
+   },
+   "params": {
+    "badge": "सुज़ू का प्लान",
+    "question": {
+     "at": 71.2,
+     "text": "आज दिन में पहुँचिए"
+    },
+    "box": {
+     "at": 72.56,
+     "top": "घूमिए",
+     "big": "1 जनवरी",
+     "bottom": "2 को लौटने की सोचिए"
+    },
+    "chips": [
+     {
+      "at": 74.0,
+      "icon": "warn",
+      "text": "मौसम देखें"
+     },
+     {
+      "at": 75.68,
+      "icon": "check",
+      "text": "हमें कॉल करें"
+     }
+    ]
+   }
+  },
+  {
+   "t": 77.86,
+   "kind": "cta",
+   "bg": "img:solang_atal_road_4x4_convoy_chains_open_barrier_noon_aerial",
+   "bg_opts": {
+    "dim": 0.4,
+    "blur": 2,
+    "z0": 1.25,
+    "z1": 1.1,
+    "f0": [
+     0.45,
+     0.75
+    ],
+    "f1": [
+     0.5,
+     0.55
+    ]
+   },
+   "params": {
+    "line1": "फ़ॉलो कीजिए",
+    "line2": {
+     "at": 78.88,
+     "text": "और ये रील भेजिए"
+    },
+    "follow_at": 77.92,
+    "share": {
+     "at": 79.68,
+     "top": "जो दोस्त आज रात",
+     "bottom": "पहाड़ निकल रहा है"
+    }
+   }
+  }
+ ]
+}
