@@ -14,3 +14,10 @@ Facebook page 102371355018489: https://www.facebook.com/reel/1014814654682439/ (
 **Pinned comment (draft):**
 आपका सवाल क्या है? रास्ता, हेलिकॉप्टर, गर्भजून या ठंड, यहाँ पूछिए।
 ध्यान दें: पुरानी गुफा की 2027 की तारीख़ बोर्ड ने अभी नहीं बताई है। तारीख़ आते ही इसी कमेंट में लिख दूँगा।
+
+## Facebook boost (31 Dec 2026)
+- Goal: page followers (PAGE_LIKES), Facebook only, 18-65, 14 Hindi-understanding states
+- Budget: Rs 200 total, 31 Dec 22:00 IST to 1 Jan 22:00 IST
+- Campaign 52624595713795, ad set 52624595719795, ad 52624595750395, creative 4706755839602041
+- Unused creatives (no ad, no spend): 3286452368220935, 2281439405800976
+- Note: LIKE_PAGE button needs value.page = page id. Make the creative with create_ad_creative + experimental_raw_fields; create_existing_post_ad_creative leaves it out and create_ad fails (2446128).
