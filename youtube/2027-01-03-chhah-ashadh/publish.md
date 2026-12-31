@@ -1,4 +1,8 @@
-# Publish pack: 6 आषाढ़ (NOT published; waits for the owner's yes)
+# Publish pack: 6 आषाढ़
+- PUBLIC on YouTube 31 Dec 2026, 11:04 IST on Sushil's yes: https://youtu.be/FZlsT2fm0rk . Category 24, AI use yes, no claims, Hindi subtitles, playlist "100 Incredible Stories of India" (PLK2gvy7GJ2j4), end screen from 6:57, comment posted and pinned.
+- Title used: इस पहाड़ पर बाँसुरी मत बजाना! जीतू बगड्वाल और खैट पर्वत की परियाँ | Khait Parvat Horror Story
+- Thumbnail A/B test running since 31 Dec, about 11:30 (14 days): "मत बजाना" against "पीछे कौन है?".
+- Facebook page 102371355018489: https://www.facebook.com/reel/2105170263521939/ (31 Dec, about 11:35; first 0.5 s is the thumbnail).
 Length 7:08, 1080p 24 fps. Voice: Diksha (ElevenLabs, 1,746 credits). Flow: 58 + 280 + 120 + 204 + 10 + 20 = 692 of 1,050 credits.
 
 ## Title (YouTube)
@@ -36,7 +40,7 @@ A 6-ashadh-thumb-mat-bajana.jpg "यहाँ बाँसुरी मत ब�
 #KhaitParvat #JeetuBagdwal #HorrorStory
 
 ## Tags
-khait parvat, khet parvat, jeetu bagdwal, jeetu bagdwal story, 6 ashadh, aachari, acheri, pariyon ka desh, uttarakhand horror story, garhwali folk tale, bagdwal nritya, hindi horror story, himalaya mystery, uttarakhand ki lok katha, real horror story hindi
+khait parvat, khet parvat, jeetu bagdwal, jeetu bagdwal story, 6 ashadh, aachari, acheri, pariyon ka desh, uttarakhand horror story, garhwali folk tale, bagdwal nritya, hindi horror story, himalaya mystery, uttarakhand ki lok katha
 
 ## Settings
 Category Entertainment; not made for kids; AI use = yes; Hindi; subtitles 6-ashadh-hindi.srt; playlist to be chosen; end screen over the last 13 s.
