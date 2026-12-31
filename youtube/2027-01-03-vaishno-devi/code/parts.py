@@ -54,11 +54,11 @@ def P4():
     def torso(f,T,C,k):
         g=sm((T-6.4)/.6)*(1-sm((T-13.8)/.6));a,b=proj(C,(path_(2.6)-.42,.95,.30)),proj(C,(path_(2.6)-.30,4.7,.30))
         if a and b and g>0 and T<11.4:poly(f,[a[:2],b[:2]],(255,205,110),5,.8*g,sm((T-6.4)/1.2))
-    br=cave(5.0,5.9,over=drops)
+    br=cave(5.0,5.9,over=drops,ex=2.5)
     def cold(t,d,T):
         f=br(t,d,T);f=(f*np.array([.84,.95,1.12],f32)).clip(0,255).astype(np.uint8);return mist(f,T,.16,(205,220,240),.3,40)
     cold.lab='सांकेतिक 3D दृश्य'
-    S=[(-1,hf('sect1'),0),(3.0,cave(.0,.75,over=torso),.35),(9.0,cave(.75,1.35),.4),(15.4,cave(2.5,4.0,over=drops),.35),(20.3,cave(4.0,5.3,over=drops),.35),(25.7,cold,.4)]
+    S=[(-1,hf('sect1'),0),(3.0,cave(.0,.75,over=torso),.35),(9.0,cave(.75,1.35),.4),(15.4,cave(2.5,4.0,over=drops),.35),(20.3,cave(4.0,5.3,over=drops,ex=2.1),.35),(25.7,cold,.4)]
     def ov(f,t):
         cap(f,t,'14 फ़ुट लंबी चट्टान',6.9,9.2,110,980,'R',GOLD);cap(f,t,'मान्यता: ये भैरवनाथ का धड़ है',9.6,12.9,92,985,'R');bigc(f,t,'चरण गंगा',18.0,20.2,190,940,k=.05);cap(f,t,'माता के चरणों से निकली धारा',20.6,23.3,92,985,'R');cap(f,t,'जनवरी की ठंड में, सोचिए!',26.3,28.9,100,985,'R',ICE)
     return S,ov
@@ -78,6 +78,9 @@ def P5():
         g=sm((T-10.2)/.5);w,u=rad_(18.0);v=proj(C,(path_(18.0)+w*.96,18.0,pz_(18.0)+.42))
         if v and g>0:
             R=v[3]*.34;ring(f,v[0],v[1],R*(1.25-.25*g),(255,210,120),.85*g,4);
+            for j,(a,b,ra,rb) in enumerate([(0,-.05,.105,.075)]+[(d,.10-abs(d)*.45,.036,.05) for d in(-.125,-.043,.043,.125)]):
+                q=[proj(C,(path_(18.0+a+ra*math.cos(k))+w*.97,18.0+a+ra*math.cos(k),pz_(18.0)+.42+b+rb*math.sin(k))) for k in np.linspace(0,6.4,26)]
+                if all(q):poly(f,[z[:2] for z in q],(255,190,90),3,.8*g,sm((T-10.5-.12*j)/.6))
             for i in range(2):u_=((T-10.2)*.55+i*.5)%1;ring(f,v[0],v[1],R*(1+.7*u_),(255,210,120),.4*g*(1-u_),2)
     three=[(-.36,(255,120,96)),(0,(255,222,150)),(.36,(236,240,255))]
     def dar(f,T,C,k):
@@ -129,7 +132,7 @@ def P7():
             if len(pts)>2:poly(f,pts,(255,214,130),7,.9)
             if pts:halo(f,*pts[-1],90,1.2);halo(f,*pts[-1],26,1.4,(255,250,235))
     ps=lambda T:{'empty':1-sm((T-23.0)/1.6),'full':sm((T-23.0)/1.6)}
-    def kanya(o,T,C):steps2(o,T,C,12.6,9,.0,6.3,-.62);v=proj(C,(0,1.0,.5));return o
+    def kanya(o,T,C):steps2(o,T,C,12.6,9,.0,4.0,-.58);v=proj(C,(0,1.0,.5));return o
     def food(o,T,C):
         for i in range(11):
             for sx in(-1.05,1.05):
@@ -152,14 +155,14 @@ def P8():
         smap(f,q,1,T,{'katra':('कटरा',8.6)} if T<12 else {});smap(f,q,1,T,{'ban':('बाणगंगा',10.0)} if T<16.8 else {});smap(f,q,1,T,{'charan':('चरण पादुका',17.4)} if T<26 else {});smap(f,q,1,T,{'adh':('अर्धकुंवारी',26.8)})
     pr=lambda T:min(1,.0+.55*sm((T-.6)/7)) if T<8.6 else .55
     def spring(t,d,T):
-        on=T>=13.75;u=t/d;k=lerp(.4,3.6,u);r,z,C=BL('spring').at(k,{'a' if on else 'n':1});hit_=proj(C,(-.12,-.38,1.92));h2=proj(C,(-1.05,-2.5,2.85));base=proj(C,(-.05,-1.3,-.15));o=tone(bloom(r,1.2,.3),1.35)
+        on=T>=13.75;u=t/d;k=lerp(.4,3.6,u);r,z,C=BL('spring').at(k,{'a' if on else 'n':1});hit_=proj(C,(-.12,-.38,1.92));h2=proj(C,(-1.05,-2.5,2.85));base=proj(C,(-.05,-1.3,-.15));o=tone(bloom(r,1.2,.3),1.75)
         if 13.35<T<13.8:
             a=(T-13.35)/.4;p=[(lerp(-200,hit_[0],x),lerp(120,hit_[1],x)) for x in(max(0,a-.35),min(1,a))];poly(o,p,(255,206,110),7,1.)
         if T>13.72:
             e=T-13.72;halo(o,hit_[0],hit_[1],240,1.4*math.exp(-e*4));w=sm(e/.7);rg=once('wj',lambda:np.random.default_rng(3).uniform(0,1,(900,4)));l=np.zeros((H//2,W//2),np.uint8);S_=hit_[3]
             for a,b,c,q in rg:
                 life=(e*1.15+a)%1.0
-                if e*1.15<a and e<1:continue
+                if e*1.15+a<1:continue
                 x=hit_[0]+S_*((b-.5)*.20+(b-.5)*.95*life+.12*life);y=hit_[1]+S_*((c-.5)*.10-.42*life+2.75*life*life);
                 if y>base[1]+S_*.25*(q-.3):continue
                 x0,y0=x-S_*((b-.5)*.95+.12)*.05,y-S_*(-.42+5.5*life)*.045;cv2.line(l,(int(x*4),int(y*4)),(int(x0*4),int(y0*4)),int((40+130*q)*w),1 if q<.6 else 2,cv2.LINE_AA,3)
@@ -175,7 +178,7 @@ def P8():
             y=C[1]+1.5;a,b=proj(C,(.30*math.sin(y*.9)+.1*math.sin(y*2.3+1)-.33,y,.42)),proj(C,(.30*math.sin(y*.9)+.1*math.sin(y*2.3+1)+.33,y,.42))
             if a and b:m_=((a[0]+b[0])/2,(a[1]+b[1])/2);poly(f,[m_,(lerp(m_[0],a[0],g),a[1])],(255,206,110),6,1);poly(f,[m_,(lerp(m_[0],b[0],g),b[1])],(255,206,110),6,1);[poly(f,[(x,yy-26),(x,yy+26)],(255,206,110),6,g) for x,yy in(a[:2],b[:2])]
         return f
-    S=[(-1,ter(m,'t8',o,prog=pr),0),(12.2,spring,.35),(17.05,ter(m,'t8',o,prog=pr),.35),(29.45,setf('garbh',0,11.2,{'a':1},1.9,gar,mo=.3),.4)]
+    S=[(-1,ter(m,'t8',o,prog=pr),0),(12.2,spring,.35),(17.05,ter(m,'t8',o,prog=pr),.35),(29.45,setf('garbh',0,11.2,{'a':1},2.8,gar,mo=.3),.4)]
     def ov(f,t):
         cap(f,t,'यात्रा का हर पड़ाव = कहानी की एक निशानी',5.3,8.7,78,990,'R');cap(f,t,'बाणगंगा  •  1 कि.मी.',10.3,12.4,100,985,'R',GOLD);cap(f,t,'बाण चला, और चट्टान से पानी फूटा',13.9,16.9,88,985,'R');cap(f,t,'चरण पादुका  •  2.5 कि.मी.',17.9,20.0,96,985,'R',GOLD);cap(f,t,'माता ने पीछे मुड़कर देखा',20.4,23.0,92,985,'R')
         if 20.6<=t<26.1:
@@ -273,9 +276,9 @@ def P15():
     dr=mouth(1.0,3.6,.15,snow=0)
     def storm(t,d,T):f=np.ascontiguousarray(dr(t,d,T));SN(700,9,wind=260,fall=230).draw(f,T,.95);return mist(f,T,.22,(214,224,238),.0,120)
     storm.lab='सांकेतिक 3D दृश्य'
-    S=[(-1,ter(m,'t15',o),0),(8.3,storm,.4),(13.7,pho('fog',(.55,.45,.72),(.5,.5,.96),'mS',mis=.30,ex=.95),.4),(18.85,hf('pack'),.4)]
+    S=[(-1,ter(m,'t15',o),0),(8.3,storm,.4),(13.7,pho('rt5',(.52,.50,.66),(.50,.50,.96),'mS',mis=.50,ex=1.15),.4),(18.85,hf('pack'),.4)]
     def ov(f,t):
-        if 3.1<=t<6.2:shade(f,'b',.5*inout(t,3.1,6.2),.5);text(f,t,'−2°C',960,930,230,4.1,6.15,'R',ICE,'c',mode='pop',sh=20);text(f,t,'सर्दी में भवन पर',960,1015,60,3.3,6.15,'X',WHITE,'c',mode='rise')
+        if 3.1<=t<6.2:shade(f,'x',.45*inout(t,3.1,6.2));text(f,t,'−2°C',960,900,250,4.1,6.15,'X',ICE,'c',mode='pop',sh=22);text(f,t,'सर्दी में भवन पर',960,1015,60,3.3,6.15,'X',WHITE,'c',mode='rise')
         if 7.7<=t<13.6:shade(f,'b',.5*inout(t,7.7,13.6),.5);text(f,t,'23 जनवरी 2026',960,925,150,9.3,13.5,'R',al='c',gold=True,mode='pop');text(f,t,'पहली बर्फ़',960,1010,62,8.3,11.6,'X',WHITE,'c',mode='rise');text(f,t,'और उसी दिन यात्रा रोक दी गई',960,1010,62,11.7,13.5,'X',RED,'c',mode='rise')
         cap(f,t,'दिसंबर 2026: 3 दिन यात्रा बंद रही',14.9,18.7,92,985,'R',RED)
     return S,ov

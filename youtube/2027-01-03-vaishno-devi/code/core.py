@@ -86,7 +86,7 @@ class Blen:
         k=min(max(k,0),len(s.cams)-1);i=min(int(k),len(s.cams)-2) if len(s.cams)>1 else 0;t=k-i;a=s.cams[i];b=s.cams[min(i+1,len(s.cams)-1)];g=lambda x,y:[lerp(q,w,t) for q,w in zip(x,y)];return g(a[0],b[0]),g(a[1],b[1]),lerp(a[2],b[2],t)
     def at(s,k,gains,dpos=(0,0,0),dto=(0,0,0),fov=None):
         p,t,f=s.cam(k);p=[a+b for a,b in zip(p,dpos)];t=[a+b for a,b in zip(t,dto)];T=camv(p,t,fov or f);acc=np.zeros((H,W,3),f32);ws=np.zeros((H,W),f32);zo=np.zeros((H,W),f32)
-        ks=s.ks;j=[q for q in ks if q<=k];n=[q for q in ks if q>k];use=[]
+        on=[p_n for p_n,g in gains.items() if np.max(g)>.02] or list(gains);ks=[q for q in s.ks if all(os.path.isfile(f'{R_}/r/{s.sc}/{q}_{p_n}.exr') for p_n in on)] or s.ks;j=[q for q in ks if q<=k];n=[q for q in ks if q>k];use=[]
         if j:use.append(j[-1])
         if n:use.append(n[0])
         if len(use)==2:a=(k-use[0])/(use[1]-use[0]);wt=[1-a,a]
@@ -94,13 +94,13 @@ class Blen:
         for q,w in zip(use,wt):
             w=max(w,.0015);im=None
             for ps,g in gains.items():
-                if np.max(g)<=0:continue
+                if np.max(g)<=0 or ps not in on:continue
                 try:r,z=load(s.sc,q,ps)
                 except (FileNotFoundError,RuntimeError):
                     r,z=load(s.sc,min(ks,key=lambda c:(not os.path.isfile(f'{R_}/r/{s.sc}/{c}_{ps}.exr'),abs(c-q))),ps)
                 im=r*f32(g) if im is None else im+r*f32(g)
-            if im is None:r,z=load(s.sc,q,next(iter(gains)));im=r*0
-            z=load(s.sc,q,next(iter(gains)))[1];c=s.cams[q];A=camv(*c);h,w_=im.shape[:2];im=np.ascontiguousarray(im,f32)
+            if im is None:r,z=load(s.sc,q,on[0]);im=r*0
+            z=load(s.sc,q,on[0])[1];c=s.cams[q];A=camv(*c);h,w_=im.shape[:2];im=np.ascontiguousarray(im,f32)
             L.warp(p_(im),p_(z),p_(msk(z)),w_,h,p_(A),p_(T),W,H,cf(w),p_(acc),p_(ws),p_(zo),p_(_tmp))
         s.T=T;acc,zo=fill(acc,ws,zo);return acc,zo,T
 _env={}
