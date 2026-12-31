@@ -4,54 +4,47 @@ Written every night by the nightly report task (overwritten each night). Reel ru
 choose topic, hook and format. It never overrides the fixed rules, the facts rules or the quality gates in RUNBOOK.md,
 and real breaking news (a new alert, a closure, a big event) still beats it.
 
-**For:** 31 Dec 2026 (Thursday, New Year's Eve) · **Based on:** report-2026-12-30.md (data pulled 30 Dec, ~23:30 IST)
+**For:** 1 Jan 2027 (Friday, New Year's Day) · **Based on:** report-2026-12-31.md (data pulled 31 Dec, ~23:25 IST)
 
-## What is working (last 7 days)
+Owner's direction (31 Dec): weather reel **only on a real weather event**; otherwise a **value reel** with practical
+travel information from anywhere in India; calm, slower voice; no news-anchor / bulletin / ticker style.
 
-- **"जाएँ या रुकें?" decision format:** 30-am (नए साल पर अटल टनल जाएँ या रुकें?) 3,063 views, 47 shares (16.7 per 1k
-  reach) at ~21 h with **no ad** — it held up organically. Owner's Kashmir reel in the same format: 526,934 views,
-  2,933 shares.
-- **Dates + "kab jaayein":** 28-am 10,818 views, 217 shares (23.0 per 1k) — still the best slot reel of the week.
-- **One famous place in depth with fresh orders:** 28-pm Manali 8,205 views, 150 shares (20.4 per 1k); 29-pm Shimla
-  recovered late to 4,652 views, 76 shares (18.7 per 1k).
-- **Quirky gyaan is a slow burner:** 29-gyaan toy train went from 0 shares at 2 h to 33 shares (14.5 per 1k) at 26 h —
-  best gyaan of the week. Cost (23-gyaan 9.3) and weekend (25-gyaan 7.3) also solid.
+## Scorecard (25–31 Dec, slot-reel median 2,283 views / 20 shares)
 
-## What is not working
-
-- **No boost on any of today's 3 reels:** ad set 52619801900595 is at Meta's 50-ad limit, so `create_ad` fails.
-  Today's 3 reels: 4,551 views, 51 shares vs yesterday's 9,023 / 65 with ads. Until the owner frees slots, do not
-  retry `create_ad` more than once; make the creative, note it, move on.
-- **Thursday history pillar is the weakest gyaan:** 24-gyaan चाँद बावड़ी 1,719 views, 0 shares.
-- **Plain weather/snow updates without a decision:** 26-pm Sissu snow 758 views, 0 shares; 26-am 926 views, 2 shares.
-- **30-pm Mussoorie** 442 views, 3 shares at ~4 h (unboosted, too early to judge fully). Facebook organic for slot reels
-  stays small (best today 236 reach).
+1. **Works:** a travel decision with dates — 28-am बर्फ़ के बाद धूप कब? 10,840 views / 217 shares; 27-am 6,985 / 108;
+   30-am जाएँ या रुकें? 3,198 / 47 with no ad. All 4 decision reels above median (median 5,815 / 85).
+2. **Works:** one famous place in depth, "ये 5 बातें" — 28-pm Manali 8,265 / 150; 29-pm Shimla 4,767 / 83. In gyaan,
+   myth tied to a trip (27: 4,474) and quirky (29 toy train: 2,608 / 33).
+3. **Does not work:** plain weather/snow-count updates — 3 of last 4 below median (26-pm 779 / 0, 26-am 937 / 2,
+   25-am 2,062 / 25): **stop them**. Also weak: multi-place planners (27-pm 2,194 / 26), a strike checklist (30-pm
+   Mussoorie 837 / 7), gyaan rule and quiz (0 and 2 shares). Paid views (≈137k) did not lift organic views (62k).
 
 ## What to do tomorrow
 
-- **am (07:40):** New Year's Eve morning: "आज रात/कल निकल रहे हो? जाएँ या रुकें?" — one decision for 31 Dec–1 Jan
-  travellers, by destination people are heading to (Manali / Shimla / Atal Tunnel or wherever the bigger news is),
-  with what is open/shut today and what to do by time of day, only from official sources you open tomorrow. Don't
-  repeat 30-am's Atal Tunnel story unless there is a real update (say what changed). If an official forecast now
-  covers 4–5 Jan, add one line (viewer ask, still unanswered).
-- **pm (18:40):** "आज रात की आख़िरी ज़रूरी बातें" for the place most people are in tonight (Manali beat Shimla and
-  Mussoorie on shares): police/traffic orders, timings, closures for the 31st night and the morning-after return
-  traffic on 1 Jan — only facts from sources you open tomorrow. Place + "आज रात" in the hook; share line naming the
-  friend who is already on the road.
-- **gyaan (21:10, Thursday = 40 सेकंड में इतिहास):** weakest pillar, so give it a New-Year twist: a little-known,
-  provable fact about how/when a place in India marks the new year or about a famous place people visit on 1 Jan —
-  or borrow the slow-burn quirky style that worked on 29-gyaan (one place, numbers in every beat, a light funny line).
-  Lead with the surprising number.
-- **Every slot:** hook = a decision, a date or a number in the first line; one place as the star; cover title ≤ 6
-  words; one specific friend type in the share line. Boost will likely fail (ad limit) — log it, don't block on it.
+- **am (07:40) — value reel unless there is a real weather event.** Weather only if an official IMD / state Met
+  orange or red alert, or a major official closure, is in force for 1–3 Jan; then use the "जाएँ या रुकें?" decision
+  format with dates and say what changed (weather = one beat, not the story). Otherwise: **"जनवरी में कहाँ जाएँ —
+  तारीख़ के साथ"** — one place, one dated reason to go this month (an event, season or opening date you verify from
+  an official page tomorrow; e.g. a winter carnival or festival with its dates). Hook idea: "जनवरी में [जगह] जाना है?
+  इन तारीख़ों पर जाइए". Format: one place as the star, 4–5 practical beats (dates, how to reach, what it costs,
+  where to stay), calm voice. Stop: road/snow counts as the lead.
+- **pm (18:40) — all-India value, one famous place in depth ("ये 5 बातें").** Pick a winter place people from
+  Gujarat / Delhi-NCR / Rajasthan / Maharashtra actually plan in January, outside Himachal (Rajasthan, Gujarat, Goa,
+  Kerala…), and give 5 checked facts: timings, closed days, entry fee, best time of day, one money/queue tip. Hook
+  idea: "जनवरी में [जगह] जा रहे हो? पहले ये 5 बातें". Share line naming the friend who is going. Stop: lists of
+  4+ places with no lead place; stories built on a one-day news item.
+- **gyaan (21:10, Friday = इस वीकेंड कहाँ?) — from Delhi this time** (rotation: 18-gyaan Mumbai, 25-gyaan
+  Ahmedabad). One 2-day trip within ~5–6 h of Delhi for the 2–3 Jan weekend; numbers in every beat (km/hours,
+  train or bus, one stay price labelled "लगभग" from a source within 30 days). Hook idea: "इस वीकेंड दिल्ली से 2
+  दिन — [जगह], [X] घंटे में". Stop: rule/quiz style with no trip use.
+- **Every slot:** hook = a decision, a date or a number + one place in the first line; cover title ≤ 6 words with the
+  question or the date; calm voice, no ticker or bulletin header; log type, category and region in runs.csv notes.
+  Boost will fail until old ads are cleared (ad set at 50-ad limit, 0 active) — try once, log it, move on.
 
 ## Audience asks (from comments)
 
-- 28-am: "4 या 5 January को कैसा weather है, जा सकते हैं या नहीं?" — early-January weather / is it safe to go (still
-  unanswered).
-- 30-am: a viewer says the reel is lying ("ku jhuth bol rhe ho") about the Atal Tunnel/Solang situation — show the
-  official source on screen when stating a closure.
-- 30-gyaan: answer to "sabse bada kharcha?" was "Daru" — people engage with the cost question; keep ending cost reels
-  with it.
-- Shrikhand 4: what is needed for the Shrikhand yatra (medical papers etc.) — possible future reel after checking
-  official sources.
+- 28-am: "4 या 5 January को कैसा weather है, जा सकते हैं या नहीं?" — still open. If an official forecast for 4–5 Jan is
+  out tomorrow, the am reel can answer it in one line (only from the official source, shown on screen).
+- Shrikhand 4: what papers are needed for the Shrikhand yatra (medical etc.) — possible value reel later, only from the
+  official yatra notice.
+- No new questions on 31 Dec reels yet (31-pm and 31-gyaan only a few hours old).
