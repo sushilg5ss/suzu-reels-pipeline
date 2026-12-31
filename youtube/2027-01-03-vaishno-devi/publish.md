@@ -1,0 +1,15 @@
+# Vaishno Devi old cave film: publishing sheet
+**Status (31 Dec 2026):** film in render; publish only after Sushil's yes. Plan: 3 or 4 January 2027, YouTube first, then the Facebook page 102371355018489.
+
+**Title:** वैष्णो देवी की पुरानी गुफा कब खुलेगी? पूरा रास्ता 3D मैप पर | Vaishno Devi Yatra 2027
+**Description:** description.txt · **Subtitles:** vaishno-devi-hindi.srt
+**Tags:** vaishno devi, vaishno devi yatra 2027, vaishno devi old cave, vaishno devi purani gufa, vaishno devi gufa, vaishno devi helicopter, vaishno devi battery car, vaishno devi new route, tarakote marg, ardhkuwari, garbh joon, bhairon baba, katra to bhawan, vaishno devi january, vaishno devi snowfall, वैष्णो देवी, वैष्णो देवी पुरानी गुफा, वैष्णो देवी की कहानी, माता वैष्णो देवी, अर्धकुंवारी गर्भजून
+**Category:** Travel & Events (19) · Hindi · not made for kids · AI use: yes (voice, 3D scenes) · Playlists: Complete Travel Guide, 100 Incredible Stories of India
+**Thumbnails (A/B):** darwaza (असली गुफा बंद क्यों?), gufa (पुरानी गुफा अंदर क्या है?)
+**End screen:** last 15 s
+
+**Before upload, check again:** 2027 opening date, yatra open or halted, helicopter fare, battery car fare, weather bulletin for 2 to 5 January.
+
+**Pinned comment (draft):**
+आपका सवाल क्या है? रास्ता, हेलिकॉप्टर, गर्भजून या ठंड, यहाँ पूछिए।
+ध्यान दें: पुरानी गुफा की 2027 की तारीख़ बोर्ड ने अभी नहीं बताई है। तारीख़ आते ही इसी कमेंट में लिख दूँगा।
