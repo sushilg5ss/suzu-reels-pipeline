@@ -1,5 +1,6 @@
 # Vaishno Devi old cave film: publishing sheet
-**Status (31 Dec 2026):** film ready (10:51), sent to Sushil for review; publish only after Sushil's yes. Plan: 3 or 4 January 2027, YouTube first, then the Facebook page 102371355018489.
+**Status:** PUBLIC on YouTube 31 Dec 2026, about 21:36 IST on Sushil's yes: https://youtu.be/6pSLMJdQuEI . Category 19, AI use yes, no claims, Hindi subtitles serving, playlist Complete Travel Guide, end screen from 10:35 (best for viewer + subscribe). Thumbnail A/B test set 31 Dec: darwaza against gufa.
+Facebook page 102371355018489: https://www.facebook.com/reel/1014814654682439/ (31 Dec 21:05, post 102371355018489_1697091482430736; first 0.5 s is the thumbnail). Not on Instagram. Pinned comment waits for his yes.
 
 **Title:** वैष्णो देवी की पुरानी गुफा कब खुलेगी? पूरा रास्ता 3D मैप पर | Vaishno Devi Yatra 2027
 **Description:** description.txt · **Subtitles:** vaishno-devi-hindi.srt
