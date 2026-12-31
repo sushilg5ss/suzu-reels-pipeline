@@ -1,0 +1,10 @@
+episodes/*/reel.mp4
+episodes/*/*.mp3
+episodes/*/*.wav
+episodes/*/page.html
+episodes/*/part*.mp4
+episodes/*/tmp_*
+episodes/*/sheet.jpg
+episodes/*/s[0-9]*.jpg
+episodes/*/status*.json
+__pycache__/

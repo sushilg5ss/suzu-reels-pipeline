@@ -1,0 +1,29 @@
+# Topic bank (ideas only: every fact must be researched before use)
+
+## Followers asked (first priority: date | platform | question | status)
+
+## January, by pillar
+- Mon | पाले से आलू और सरसों कैसे बचाएँ (sources seen: IMD "Dos and Don'ts cold wave/ground frost", ICAR-CRIDA bulletin 13 Jan 2023: light evening irrigation, covering) | todo
+- Mon | गेहूँ में पहली और दूसरी सिंचाई का सही समय | todo
+- Mon | सरसों में माहू दिखे तो पहला कदम क्या हो | todo
+- Mon | कोहरे में आलू का झुलसा कैसे पहचानें | todo
+- Tue | ठंड में गाय-भैंस का दूध क्यों घटता है | todo
+- Tue | नवजात बछड़े को पहले घंटे में खीस क्यों | todo
+- Tue | सर्दी में पशु को कितनी बार और कैसा पानी | todo
+- Wed | PM-Kisan की किस्त का स्टेटस कैसे देखें | todo
+- Wed | फसल बीमा: नुकसान होने पर कितने समय में सूचना दें | todo
+- Wed | मृदा स्वास्थ्य कार्ड क्या बताता है | todo
+- Wed | किसान क्रेडिट कार्ड में पशुपालन भी शामिल है क्या | todo
+- Thu | ड्रोन से छिड़काव कैसे होता है | todo
+- Thu | हाइब्रिड और देसी बीज में असली फर्क | todo
+- Thu | ड्रिप सिंचाई में पानी कैसे बचता है | todo
+- Fri | सर्दी में चूज़ों को गर्म कैसे रखें | todo
+- Fri | बायोफ्लॉक मछली पालन क्या है | todo
+- Fri | बकरी पालन शुरू करने से पहले 3 बातें | todo
+- Sat | गमले में धनिया कैसे उगाएँ | todo
+- Sat | तुलसी सर्दी में क्यों सूखती है | todo
+- Sat | रसोई के कचरे से खाद | todo
+- Sun | हल-बैल से ट्रैक्टर तक | todo
+- Sun | पहले बीज कैसे सँभालते थे | todo
+- South | केले को ठंडी हवा से कैसे बचाते हैं | todo
+- North-East | असम की चाय: सर्दी में छँटाई क्यों | todo
