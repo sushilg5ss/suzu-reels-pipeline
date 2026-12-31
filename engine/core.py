@@ -258,10 +258,11 @@ class Layers:
         return im
 
     def _chunks(self):
-        out, cur = [], []; f = dev(58, "ExtraBold"); d = ImageDraw.Draw(Image.new("L", (1, 1)))
+        self.cs = self.ep.get("caption_size", 58); mw = self.ep.get("caption_words", 5)   # bigger, fewer words: owner 31 Dec 2026
+        out, cur = [], []; f = dev(self.cs, "ExtraBold"); d = ImageDraw.Draw(Image.new("L", (1, 1)))
         for w in self.words:
             test = " ".join([x["text"] for x in cur] + [w["text"]])
-            if cur and (d.textlength(test, font=f) > 940 or len(cur) >= 5): out.append(cur); cur = []
+            if cur and (d.textlength(test, font=f) > 940 or len(cur) >= mw): out.append(cur); cur = []
             cur.append(w)
             if w["text"][-1] in "।?!,": out.append(cur); cur = []
         if cur: out.append(cur)
@@ -278,15 +279,15 @@ class Layers:
         if v >= self.skip: return
         for c in self.chunks:
             if c[0]["start"] - 0.05 <= v < c[-1]["end"] + 0.25:
-                f = dev(58, "ExtraBold"); d0 = ImageDraw.Draw(Image.new("L", (1, 1)))
+                cs = self.cs; f = dev(cs, "ExtraBold"); d0 = ImageDraw.Draw(Image.new("L", (1, 1)))
                 words = [x["text"] for x in c]; sp = d0.textlength(" ", font=f)
                 widths = [d0.textlength(x, font=f) for x in words]
                 x = (W - (sum(widths) + sp * (len(words) - 1))) / 2; y = 1440
                 for wd, ww, w in zip(words, widths, c):
                     col = YELLOW if w["start"] - 0.03 <= v else WHITE
                     k = 1.0 + (0.08 * (1 - prog(v, w["start"], 0.15)) if w["start"] <= v < w["start"] + 0.15 else 0)
-                    put(fr, txt(wd, D(58, "ExtraBold"), (0, 0, 0), stroke=6, shadow=False), x + ww / 2, y, scale=k)
-                    put(fr, txt(wd, D(58, "ExtraBold"), col), x + ww / 2, y, scale=k)
+                    put(fr, txt(wd, D(cs, "ExtraBold"), (0, 0, 0), stroke=7, shadow=False), x + ww / 2, y, scale=k)
+                    put(fr, txt(wd, D(cs, "ExtraBold"), col), x + ww / 2, y, scale=k)
                     x += ww + sp
                 return
 

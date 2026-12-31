@@ -1,0 +1,349 @@
+{
+ "date_label": "31 दिसंबर 2026",
+ "series": "suzu-safar-tip",
+ "brand": [
+  "सुज़ू",
+  "सफ़र टिप"
+ ],
+ "ticker": [],
+ "music": "travel_upbeat.mp3",
+ "caption_size": 70,
+ "caption_words": 3,
+ "no_captions_from": 45.61,
+ "impacts": [
+  9.16,
+  20.28,
+  43.2
+ ],
+ "cover": {
+  "bg": "img:manali_hotel_lane_family_suitcases_closed_door_bluehour_street",
+  "kicker": "मनाली में हुआ",
+  "title": [
+   "होटल पहुँचे,",
+   "बुकिंग नहीं!"
+  ],
+  "highlight": "ये गलती न करें",
+  "date": ""
+ },
+ "end": {
+  "line": "रोज़ एक काम की सफ़र टिप"
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:phone_fake_booking_warning_hotel_room_snow_window_golden_closeup",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.04,
+    "z1": 1.18,
+    "f0": [
+     0.4,
+     0.6
+    ],
+    "f1": [
+     0.35,
+     0.55
+    ]
+   },
+   "params": {
+    "badge": "होटल बुक कर रहे हैं?",
+    "line1": "बस एक मिनट",
+    "line2": "रुकिए!",
+    "line2_at": 3.74,
+    "pill": {
+     "at": 4.24,
+     "text": "नकली बुकिंग से बचिए",
+     "color": "orange"
+    }
+   }
+  },
+  {
+   "t": 5.45,
+   "kind": "statement",
+   "bg": "img:old_manali_night_red_umbrella_fairy_lights",
+   "bg_opts": {
+    "dim": 0.38,
+    "z0": 1.18,
+    "z1": 1.04,
+    "f0": [
+     0.6,
+     0.5
+    ],
+    "f1": [
+     0.4,
+     0.5
+    ],
+    "blur": 1
+   },
+   "params": {
+    "lines": [
+     {
+      "at": 5.51,
+      "text": "दिखती असली है…",
+      "size": 84,
+      "y": 480
+     },
+     {
+      "at": 9.16,
+      "text": "नकली वेबसाइट",
+      "size": 108,
+      "color": "red",
+      "y": 640
+     },
+     {
+      "at": 11.32,
+      "text": "पैसा ठग के खाते में",
+      "pill": "red",
+      "size": 56,
+      "y": 820
+     }
+    ]
+   }
+  },
+  {
+   "t": 14.04,
+   "kind": "cards",
+   "bg": "img:manali_hotel_lane_family_suitcases_closed_door_bluehour_street",
+   "bg_opts": {
+    "dim": 0.32,
+    "z0": 1.04,
+    "z1": 1.16,
+    "f0": [
+     0.3,
+     0.5
+    ],
+    "f1": [
+     0.65,
+     0.45
+    ]
+   },
+   "params": {
+    "tag": "मनाली में हो चुका है",
+    "tag_color": "red",
+    "items": [
+     {
+      "at": 15.8,
+      "title": "होटल पहुँचे…",
+      "sub": "बुकिंग ही नहीं मिली",
+      "icon": "warn",
+      "color": "orange"
+     }
+    ],
+    "source": "स्रोत: द ट्रिब्यून (मनाली होटलों की नकली वेबसाइटें)"
+   }
+  },
+  {
+   "t": 19.37,
+   "kind": "big_number",
+   "bg": "img:sissu_snowfall_bluehour_homestays",
+   "bg_opts": {
+    "dim": 0.38,
+    "z0": 1.16,
+    "z1": 1.04,
+    "f0": [
+     0.5,
+     0.75
+    ],
+    "f1": [
+     0.5,
+     0.35
+    ]
+   },
+   "params": {
+    "tag": "इसलिए याद रखिए",
+    "tag_color": "green",
+    "at": 20.28,
+    "value": 3,
+    "suffix": "",
+    "label": "छोटी बातें",
+    "sub": ""
+   }
+  },
+  {
+   "t": 22.36,
+   "kind": "statement",
+   "bg": "img:manali_market_evening",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.04,
+    "z1": 1.18,
+    "f0": [
+     0.7,
+     0.5
+    ],
+    "f1": [
+     0.3,
+     0.5
+    ],
+    "blur": 1
+   },
+   "params": {
+    "lines": [
+     {
+      "at": 22.36,
+      "text": "पहली बात",
+      "pill": "orange",
+      "size": 60,
+      "y": 420
+     },
+     {
+      "at": 25.44,
+      "text": "स्पॉन्सर्ड लिंक",
+      "size": 104,
+      "y": 600
+     },
+     {
+      "at": 26.76,
+      "text": "हमेशा असली नहीं",
+      "size": 86,
+      "color": "yellow",
+      "y": 760
+     }
+    ],
+    "source": "सलाह: गृह मंत्रालय का साइबर अपराध केंद्र (आई4सी)"
+   }
+  },
+  {
+   "t": 28.68,
+   "kind": "statement",
+   "bg": "img:kasol_parvati_riverside_cafes_tents_golden_lowangle",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.18,
+    "z1": 1.04,
+    "f0": [
+     0.3,
+     0.6
+    ],
+    "f1": [
+     0.7,
+     0.45
+    ],
+    "blur": 1
+   },
+   "params": {
+    "lines": [
+     {
+      "at": 28.68,
+      "text": "दूसरी बात",
+      "pill": "orange",
+      "size": 60,
+      "y": 420
+     },
+     {
+      "at": 31.04,
+      "text": "बहुत सस्ता ऑफ़र?",
+      "size": 100,
+      "y": 600
+     },
+     {
+      "at": 32.6,
+      "text": "वहीं रुकिए",
+      "pill": "red",
+      "size": 72,
+      "y": 780
+     }
+    ]
+   }
+  },
+  {
+   "t": 34.04,
+   "kind": "plan",
+   "bg": "img:traveller_phone_call_yellow_bench_mall_road_prayerflags_noon_lowangle",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.04,
+    "z1": 1.16,
+    "f0": [
+     0.5,
+     0.3
+    ],
+    "f1": [
+     0.5,
+     0.6
+    ]
+   },
+   "params": {
+    "badge": "सबसे ज़रूरी",
+    "question": {
+     "at": 36.12,
+     "text": "एडवांस भेजने से पहले"
+    },
+    "box": {
+     "at": 37.84,
+     "top": "होटल को",
+     "big": "फ़ोन करें",
+     "bottom": "बुकिंग पक्की करें"
+    }
+   }
+  },
+  {
+   "t": 40.57,
+   "kind": "fact",
+   "bg": "img:gulmarg_chalets_golden_snow",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.16,
+    "z1": 1.04,
+    "f0": [
+     0.6,
+     0.4
+    ],
+    "f1": [
+     0.4,
+     0.6
+    ]
+   },
+   "params": {
+    "badge": "ठगी हो जाए तो",
+    "line": {
+     "at": 42.43,
+     "text": "तुरंत कॉल कीजिए"
+    },
+    "big": {
+     "at": 43.2,
+     "text": "1930",
+     "color": "yellow"
+    },
+    "sub": {
+     "at": 44.4,
+     "text": "राष्ट्रीय साइबर हेल्पलाइन"
+    },
+    "source": ""
+   }
+  },
+  {
+   "t": 45.61,
+   "kind": "cta",
+   "bg": "img:shimla_newyear_fireworks_night_aerial",
+   "bg_opts": {
+    "dim": 0.34,
+    "z0": 1.04,
+    "z1": 1.14,
+    "f0": [
+     0.5,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.4
+    ]
+   },
+   "params": {
+    "line1": "सुरक्षित सफ़र",
+    "line2": {
+     "at": 45.9,
+     "text": "नया साल मुबारक",
+     "color": "ice"
+    },
+    "follow_at": 46.3,
+    "share": {
+     "at": 46.52,
+     "top": "सबसे सस्ता ऑफ़र ढूँढने वाला दोस्त —",
+     "bottom": "उसे अभी भेजिए"
+    }
+   }
+  }
+ ]
+}
