@@ -35,5 +35,15 @@ function caption(t){const c=CAPS.find(c=>t>=c[0]-.04&&t<c[1]+.12);if(!c)return''
  return `<g opacity="${k}" transform="translate(0 ${(1-k)*24})">${o}</g>`}
 const wipe=(t,at,c)=>{const k=(t-at+.17)/.34;if(k<=0||k>=1)return'';const x=-1500+k*3000;return `<path d="M${x-700} 0H${x+520}L${x+300} 1920H${x-920}Z" fill="${c}"/>`};
 const bg=(t)=>`<rect width="1080" height="1920" fill="#0E5A3A"/><circle cx="540" cy="820" r="${480+S(t*2)*10}" fill="#1B7A50"/><path d="M0 1330C260 1250 620 1270 1080 1320V1920H0Z" fill="#2E9E55"/><path d="M0 1420C300 1340 700 1370 1080 1390V1920H0Z" fill="#14693A"/>`;
+// End ask: askCard(t,start,kind,line,colour) draws a tapping hand on a like / follow / share / save button plus one line of text (use \n for two lines). Put your own background behind it.
+function askCard(t,t0,kind,line,col='#E2323F'){const e=t-t0,k=back(P(t,t0,.4)),tap=C(1-Math.abs(e-1.15)/.16),on=e>1.15;
+ const I={like:`<path d="M0 92C-150-6-120-120-52-120-20-120 0-92 0-76 0-92 20-120 52-120 120-120 150-6 0 92Z" fill="${on?col:'#fff'}" stroke="${col}" stroke-width="16" stroke-linejoin="round"/>`,
+ share:`<path d="M-120 78C-110-30-40-62 20-62V-122L130-16 20 90V28C-40 28-90 40-120 78Z" fill="${on?col:'#fff'}" stroke="${col}" stroke-width="16" stroke-linejoin="round"/>`,
+ save:`<path d="M-78-118H78V110L0 46-78 110Z" fill="${on?col:'#fff'}" stroke="${col}" stroke-width="16" stroke-linejoin="round"/>`,
+ follow:`<rect x="-270" y="-78" width="540" height="156" rx="78" fill="${on?'#fff':col}" stroke="${col}" stroke-width="12"/>`+T(0,26,82,on?'फॉलो किया ✓':'फॉलो करें',on?col:'#fff')}[kind];
+ let sp='';if(on)for(let i=0;i<14;i++){const a=i/14*6.283,d=170+190*eo(P(t,t0+1.15,.7)),o=1-P(t,t0+1.35,.6);sp+=`<circle cx="${Math.cos(a)*d*(kind=='follow'?1.5:1)}" cy="${Math.sin(a)*d}" r="${12+6*rnd(i)}" fill="${i%2?'#FFC92E':col}" opacity="${o}"/>`}
+ const hx=70+(1-eo(P(t,t0+.35,.6)))*300,hy=60+(1-eo(P(t,t0+.35,.6)))*300;
+ const hand=`<g transform="translate(${hx} ${hy}) scale(${1.25-tap*.18}) rotate(-18)"><path d="M-20 0C-20-26 20-26 20 0V72L88 88C112 94 118 112 114 134L100 206H-6L-70 128C-84 108-58 90-40 104L-20 122Z" fill="#C97B42" stroke="#7A4A22" stroke-width="7" stroke-linejoin="round"/></g>`;
+ return G(540,760,k*1.35*(1-tap*.07),I+sp)+G(540,760,1.35*C(e*4),e>.3?hand:'')+line.split('\n').map((l,i)=>G(540,1200+i*112,back(P(t,t0+.25+i*.12,.4)),T(0,0,86,l,'#fff',800,'middle','stroke="#0B2E1E" stroke-width="18" stroke-linejoin="round" paint-order="stroke"'))).join('')}
 // ---- frame renderer (called by engine/render.py) ----
 function render(t){document.getElementById('r').innerHTML=`<svg width="1080" height="1920" viewBox="0 0 1080 1920">${scene(t)}${typeof CUT=="undefined"?"":CUT.map(([a,c])=>wipe(t,a,c)).join('')}${caption(t)}</svg>`}

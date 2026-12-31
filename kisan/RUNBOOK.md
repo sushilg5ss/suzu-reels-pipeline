@@ -24,6 +24,25 @@ connection is Suzu Travels. If `youtube_connection.txt` is missing or empty, cal
 channel is UC2y8oiQR3ReS3-ybvkS8CWg. If there is none, skip YouTube and tell the owner to connect it. Before every upload
 confirm that this connection's own channel is UC2y8oiQR3ReS3-ybvkS8CWg.
 
+## YouTube is paused (owner, 31 Dec 2026)
+
+He wants to see the response on Instagram and Facebook first and will connect YouTube himself later. Until `kisan/log/youtube_connection.txt`
+holds an id: do not check Zapier, do not upload, read or reply on YouTube, and **do not remind him about it** in any message. A reel published on
+Instagram and Facebook is a complete success. When he says it is connected, the YouTube steps below apply again.
+
+## Asking for like, follow and share (owner, 31 Dec 2026: ask nicely, in different styles)
+
+Every reel asks once, at the end, in the voice and on screen, and once in the caption. Give first, ask after: the useful part is always complete before the ask.
+Say it like a neighbour, with a reason, in one sentence, and one main ask per reel (rotate; never the same line within 10 reels; note the line in runs.csv notes):
+- **Share, with a person in mind:** "जिस भाई ने इस साल सरसों लगाई है, उसे ये वीडियो ज़रूर भेजिए।" / "अपने गाँव के ग्रुप में डाल दीजिए, किसी की फसल बच सकती है।"
+- **Follow, with what comes next:** "कल बताएँगे सिंचाई का सही समय, फॉलो कर लीजिए ताकि छूटे नहीं।" / "रोज़ एक काम की बात, बस एक फॉलो की दूरी पर।"
+- **Like, as thanks:** "बात काम की लगी हो तो एक लाइक से हौसला बढ़ा दीजिए।" / "हर जानकारी जाँचकर लाते हैं, आपका एक लाइक हमारी मेहनत का दाम है।"
+- **Save:** "इसे सेव कर लीजिए, बुवाई के दिन काम आएगा।"
+- **Light humour** is welcome when it hurts nobody: "भैंस लाइक नहीं कर सकती, आप तो कर सकते हैं!"
+Use `askCard(t, start, 'like'|'follow'|'share'|'save', line)` from lib.js for the last 3 to 4 seconds, with a new background each time.
+Do not beg, scare or guilt anyone, promise gifts, or use bait such as "YES लिखो", "10 लोगों को टैग करो", "शेयर नहीं किया तो…": Facebook shows such posts to fewer
+people. The comment question stays a real question about his farm. Thank people by name in replies when they share or help another farmer.
+
 ## Safety rules (a wrong line can cost a farmer his crop or animal)
 
 1. Every fact comes from a page you opened, written with URL and date in `research.md`. Accepted sources: ICAR and its institutes,
@@ -50,7 +69,7 @@ confirm that this connection's own channel is UC2y8oiQR3ReS3-ybvkS8CWg.
 3. **Research** as in the safety rules. If you cannot confirm a topic, drop it and take another.
 4. **Script** (`script.txt`, 85 to 115 Hindi words, 35 to 50 s, at most 650 characters). Simple village Hindi, short sentences, warm and unhurried.
    Line 1 = a question, a surprising fact or a problem he has today, understood in 2 seconds (no नमस्ते, no channel name first).
-   Then why it happens, then 2 or 3 clear steps, then one question that is easy to answer in a comment, and "ये वीडियो उस किसान भाई को भेजिए जो …".
+   Then why it happens, then 2 or 3 clear steps, then one question that is easy to answer in a comment, then the one ask (section above).
    One idea per reel. Tags such as `[warm]`, `[curious]`, `[excited]` are allowed at line starts. If a follower asked, open with
    "एक किसान भाई ने पूछा …" (first name only if it is his public name).
 5. **Voice.** `account_get_usage` first: if remaining credits < 4,300 × days until reset + 500, make no speech; publish a still photo post
@@ -72,7 +91,7 @@ confirm that this connection's own channel is UC2y8oiQR3ReS3-ybvkS8CWg.
    * YouTube Zapier `upload_video` with the Kisan connection_id: title ≤ 95 characters (Hindi hook + the words people search + ` #Shorts`),
      description = caption + sources, 8 to 12 tags, category_id 27, public, made_for_kids false, languages hi, thumbnail = cover (retry without
      it if refused). If it times out, check the uploads playlist `UU2y8oiQR3ReS3-ybvkS8CWg` before trying again.
-   * Caption: hook line, 3 or 4 useful lines, the question, "मात्रा/इलाज के लिए कृषि विज्ञान केंद्र या पशु चिकित्सक से पूछें" where it fits, sources by name,
+   * Caption: hook line, 3 or 4 useful lines, the question, the ask in a fresh wording, "मात्रा/इलाज के लिए कृषि विज्ञान केंद्र या पशु चिकित्सक से पूछें" where it fits, sources by name,
      "आवाज़ और एनिमेशन एआई की मदद से बने हैं।", at most 5 hashtags including #TheKisanAcademy.
    * One platform failing never stops the others.
 9. **Log.** Row in `kisan/log/runs.csv`; mark the topic DONE and add 2 new checked ideas in topics.md. Commit `kisan/` only (no mp3, mp4, wav),
@@ -99,11 +118,11 @@ confirm that this connection's own channel is UC2y8oiQR3ReS3-ybvkS8CWg.
 
 ## Supervisor run (nightly)
 
-1. Check today's two reels: live on all three, right account, no mistake in facts or spelling, link works. A factual mistake: correct it in the
+1. Check today's two reels: live on Instagram and Facebook (and YouTube once it is connected), right account, no mistake in facts or spelling, link works. A factual mistake: correct it in the
    caption or a comment, and tell the owner. Never delete a post; recommend it.
 2. Check today's replies against the comment rules.
 3. Numbers for the last 7 days (Instagram, Facebook, YouTube): views, shares, saves, comments, follows per reel; followers in total. Zero followers in the first weeks is normal.
-4. Overwrite `kisan/log/daily_brief.md`: what worked, what did not, tomorrow's two topics (slot, hook idea, region), questions to answer. Follower questions first.
+4. Overwrite `kisan/log/daily_brief.md`: what worked, what did not, which kind of ask (like, follow, share, save) brought most, tomorrow's two topics (slot, hook idea, region), questions to answer. Follower questions first.
 5. Sundays: update `kisan/strategy.md` from data only (more of / less of / drop after 4 weak tries / try next), refill topics.md to at least 20 ideas for
    the season, and say whether a third daily reel is earned (only when average views per reel grew two weeks in a row and quality held).
    When one topic passes 10,000 views or 50 comments, propose a long YouTube video on it to the owner.
