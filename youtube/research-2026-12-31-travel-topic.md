@@ -10,7 +10,7 @@ Shimla Jan 39,201; Kumbh dates 12,784; Kashmir Jan 12,434; Kashmir snow 7,157; H
 - Kerala tour plan: vlogs win, plan videos mostly under 3,000. Rajasthan plan: nearly all under 1,000 (one Jaipur tour 34k). Golden Triangle: 6 results, no views.
 - Goa: "tourism crisis" 12.4 lakh and 2.2 lakh; plain plans weak; police notice risk (see last-7-days file).
 - Auli: 10 of 48 over 10k (59k, 41k, 40k). Searches 368k Dec, 201k Jan.
-- Vaishno Devi: 34 of 46 over 10k, but most are two daily-update channels (Yakshom, Ayush Maurya) and news.
+- Vaishno Devi: 32 of 46 over 10k, but most are two daily-update channels (Yakshom, Ayush Maurya) and news.
 - Last season, 15 Dec 2025 to 28 Feb 2026, Vaishno Devi guides: 16 of 38 over 10k, 4 over 1 lakh, median about 4,000. "Prachin gufa kab khulti hai" 82,530 (25 Dec 2025, Ayush Maurya); "New track vs old track" 1.46 lakh; full guide 1.15 lakh and 88,830. Small explainers on the cave mystery: 57 to 1,061. Best 3D map video found: 1,241.
 - Map journey: Antarbodh Yatra "Badrinath ke aage" now 10.2 lakh (25 Dec, 11:09).
 
