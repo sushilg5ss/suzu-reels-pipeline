@@ -3,6 +3,7 @@
 - Title used: इस पहाड़ पर बाँसुरी मत बजाना! जीतू बगड्वाल और खैट पर्वत की परियाँ | Khait Parvat Horror Story
 - Thumbnail A/B test running since 31 Dec, about 11:30 (14 days): "मत बजाना" against "पीछे कौन है?".
 - Facebook page 102371355018489: https://www.facebook.com/reel/2105170263521939/ (31 Dec, about 11:35; first 0.5 s is the thumbnail).
+- Facebook boost (Sushil, 31 Dec 15:52): ₹200 total, page followers (PAGE_LIKES), Facebook only, Uttarakhand + Saharanpur, Bijnor, Najibabad, 18-65, 31 Dec 16:15 to 1 Jan 16:15. Campaign 52624552242795, ad set 52624552308795, ad 52624552326595.
 Length 7:08, 1080p 24 fps. Voice: Diksha (ElevenLabs, 1,746 credits). Flow: 58 + 280 + 120 + 204 + 10 + 20 = 692 of 1,050 credits.
 
 ## Title (YouTube)
