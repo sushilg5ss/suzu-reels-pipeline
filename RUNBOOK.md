@@ -14,7 +14,7 @@ fails a gate.
 | Instagram account | @suzutravels — `instagram_user_id` 17841452423207372 |
 | Facebook Page | Suzu Travels — `page_id` 102371355018489 |
 | Ad account | act_206984245998270 (INR, budgets in paise) |
-| Always-on boost | campaign 52619801881795 (₹200/day on the campaign, set by owner), **current ad set 52624650258395** (since 1 Jan 2027). The old ad set 52619801900595 is full (Meta allows 50 ads per ad set, paused ones count). If a task prompt still names the old ad set, use the one in this row. |
+| Always-on boost | campaign 52619801881795, ₹200/day in total, split by the owner on 1 Jan 2027 so Facebook and Instagram grow equally. The budget now sits on two ad sets, ₹100/day each: **Instagram ad set 52624650258395** (Instagram placements only) and **Facebook ad set 52624681519995** (Facebook placements only). **Every reel gets two ads, one in each** (Step 8, point 5). Old ad set 52619801900595 is full and paused: never switch it on, it would add spend. If a task prompt names one ad set or only the Instagram reel, this row wins. |
 | YouTube channel | Suzu Travels `UCXJG81FqAOrT3tm18ka3yaA` via Zapier app `YouTubeV4CLIAPI` |
 | Collaborator invite | `sushil.suzu` on every Instagram reel |
 | Voice | ElevenLabs voice_id `cNM4k58MTssBgQ6BHNt7` ("Sushil Hindi Punjabi"), model `eleven_v4`, `generations_count` 1 |
@@ -286,17 +286,22 @@ middle and end and look at them; open `cover.jpg` — it must be bright, readabl
    caption, collaborators ["sushil.suzu"], is_ai_generated true, share_to_feed true, skip_if_recently_published true.
 4. `publish_facebook_page_post`: page_id 102371355018489, post_type VIDEO, video_url (same URL; only a filebin fallback needs a fresh link after 10 min),
    video_title (short headline), message (same caption), account_id act_206984245998270.
-5. Boost: `create_existing_post_ad_creative` (account act_206984245998270, page_id 102371355018489,
-   source_instagram_media_id = new media id, instagram_user_id 17841452423207372), then `create_ad`
-   (adset_id = the current ad set in "Fixed facts", status ACTIVE, name `Auto <ep>`). Then list ads in that ad set and **pause ads whose
-   reel is older than 48 h** (keep at most the 4 newest active). Never touch budgets or other campaigns.
-   **Ad set full (owner asked on 1 Jan 2027 that the daily boost must not stop again):** when the current ad set holds
-   45 or more ads, or `create_ad` fails with error_subcode 2490588 (50-ad limit), make the next ad set yourself:
-   `create_adset` in the same campaign 52619801881795, name `India 18-65 - Auto Reels <n>`, POST_ENGAGEMENT, IMPRESSIONS,
-   ON_POST, promoted_object page_id 102371355018489, status ACTIVE, targeting copied from the current ad set, and
-   **no budget fields** (the ₹200/day sits on the campaign, so spend does not rise). First check with `get_adsets` that
-   another run has not already made one. Then create the ad there, pause the ads left in the old ad set, put the new ID in
-   "Fixed facts", commit, push. Do not delete or archive old ads.
+5. Boost: **two ads for every reel** (owner, 1 Jan 2027: Facebook and Instagram must get equal money; before the split
+   Facebook got ₹53 of ₹4,200). Account act_206984245998270, page_id 102371355018489, both ads status ACTIVE:
+   - Instagram: `create_existing_post_ad_creative` with source_instagram_media_id = the new media id and instagram_user_id
+     17841452423207372, then `create_ad` in the **Instagram ad set** from "Fixed facts", name `Auto <ep> - IG`.
+   - Facebook: `create_existing_post_ad_creative` with object_story_id = the Facebook **page post** id
+     (`102371355018489_<post>`, from `get_facebook_posts`; no instagram_user_id), then `create_ad` in the **Facebook ad set**,
+     name `Auto <ep> - FB`. Use the page's own post, not the Instagram reel, so views and likes land on the Facebook page.
+   If one platform's post failed, make only the other ad. Then list the ads in both ad sets and **pause ads whose reel is
+   older than 48 h** (keep at most the 4 newest active in each). Never touch budgets or other campaigns.
+   **Ad set full (owner asked on 1 Jan 2027 that the daily boost must not stop again):** when one of the two ad sets holds
+   45 or more ads, or `create_ad` fails with error_subcode 2490588 (50-ad limit), replace that ad set yourself:
+   first check with `get_adsets` that another run has not already done it; **pause the full ad set first**, then `create_adset`
+   in campaign 52619801881795 with the same name plus a number, POST_ENGAGEMENT, IMPRESSIONS, ON_POST, promoted_object
+   page_id 102371355018489, status ACTIVE, targeting copied from the full one (same platform only) and **daily_budget 10000**
+   (₹100, the same as the one it replaces). Never more than one active ad set per platform, so the total stays ₹200/day.
+   Create the ad there, put the new ID in "Fixed facts", commit, push. Do not delete or archive old ads.
    If `create_ad` fails for any other reason, say so in the final message with the exact error.
 
 6. YouTube: **no slot goes to YouTube since 27 Dec 2026.** The `am` and `pm` bulletins stopped on 19 Dec 2026 (4 to 160
@@ -326,7 +331,8 @@ middle and end and look at them; open `cover.jpg` — it must be bright, readabl
 
 1. Read `log/runs.csv`; for reels of the last 7 days collect metrics with `get_instagram_posts`
    (include_insights), `get_facebook_posts` and `get_insights` for campaign 52619801881795 (spend, reach).
-2. Pause ads in the current ad set (see "Fixed facts") for reels older than 48 h. If today's reels have no ad, or the campaign
+2. Pause ads in **both** current ad sets, Instagram and Facebook (see "Fixed facts"), for reels older than 48 h, and report the spend
+   and reach of each platform separately (`get_insights`, breakdown publisher_platform): they should be about equal. If today's reels have no ad, or the campaign
    spent nothing today, put that in the **first line** of the owner's message with the reason (full ad set, empty ad wallet,
    rejected ad). Also say when the ad wallet (`get_account_info`, funding_source_details) is below ₹1,000.
 3. Write `log/report-YYYY-MM-DD.md`: per reel views, reach, likes, comments, shares, saves; spend and cost per
