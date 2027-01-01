@@ -1,6 +1,6 @@
 # Growth strategy (updated on Sundays from data)
 
-Start, 1 Jan 2027: 2 reels a day, same reel on Instagram and Facebook. YouTube Shorts joins when the owner connects it. No ads.
+Start, 1 Jan 2027: 2 reels a day, same reel on Instagram, Facebook and YouTube Shorts (YouTube connected 1 Jan 2027). No ads.
 - **Reach:** first 2 seconds carry a problem the farmer has today. Useful enough to forward on WhatsApp.
 - **Trust:** official source named, region named, no exaggeration. This is how we differ from other farming pages.
 - **Engagement:** an easy question at the end, quick replies, and follower questions become the next videos.

@@ -21,14 +21,20 @@ This channel is separate from Suzu Travels. Work only inside `kisan/`; never edi
 Technology (FB 644865482585764, IG 17841461758889387), Suzu Travel (1034132319777064), or sushil.suzu. The Zapier default YouTube
 connection is Suzu Travels. If `youtube_connection.txt` is missing or empty, call `list_zapier_connections`
 (selected_api YouTubeV4CLIAPI); for each connection run `find_channel` for the connected account, and save the id of the one whose
-channel is UC2y8oiQR3ReS3-ybvkS8CWg. If there is none, skip YouTube and tell the owner to connect it. Before every upload
+channel is UC2y8oiQR3ReS3-ybvkS8CWg. If there is none, skip YouTube and tell the owner. Before every upload
 confirm that this connection's own channel is UC2y8oiQR3ReS3-ybvkS8CWg.
 
-## YouTube is paused (owner, 31 Dec 2026)
+## YouTube is live (connected by the owner, 1 Jan 2027)
 
-He wants to see the response on Instagram and Facebook first and will connect YouTube himself later. Until `kisan/log/youtube_connection.txt`
-holds an id: do not check Zapier, do not upload, read or reply on YouTube, and **do not remind him about it** in any message. A reel published on
-Instagram and Facebook is a complete success. When he says it is connected, the YouTube steps below apply again.
+Every reel now goes to Instagram, Facebook **and** YouTube. The id is in `kisan/log/youtube_connection.txt` ("YouTube #2" in Zapier). The Zapier
+default is still Suzu Travels, so use only `execute_zapier_write_action` / `execute_zapier_read_action`, where `connection_id` can be passed.
+**Never use the short tools `youtube_upload_video`, `youtube_make_api_...` or `youtube_find_...`: they take no connection_id and act on Suzu Travels.** Never change the default connection.
+- Check the channel: read action `_zap_raw_request`, tool_name `youtube_make_api_get_request`, params `url` = `https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true`, `fail_on_errors` true. It must return UC2y8oiQR3ReS3-ybvkS8CWg.
+- Upload: write action `upload_video`, tool_name `youtube_upload_video`. **Send no `thumbnail`** until `kisan/log/youtube_thumbnail_ok.txt` exists: the channel's phone is not verified yet,
+  and with a thumbnail the call returns an error although the video was uploaded.
+- After any error or timeout, wait 60 s and look at the uploads playlist `UU2y8oiQR3ReS3-ybvkS8CWg` (and `search?part=snippet&forMine=true&type=video`) before trying again, so that no video goes up twice.
+- In the YouTube description say "चैनल को सब्सक्राइब कर लीजिए" where the Instagram caption says follow. Write the video id in the yt_video_id column.
+- If the connection fails or shows another channel, skip YouTube, finish the other two, and tell the owner in one line.
 
 ## Asking for like, follow and share (owner, 31 Dec 2026: ask nicely, in different styles)
 
@@ -89,8 +95,8 @@ people. The comment question stays a real question about his farm. Thank people 
    * Instagram `publish_instagram_media`: REELS, video_url, cover_url, caption, share_to_feed true, is_ai_generated true, skip_if_recently_published true.
    * Facebook `publish_facebook_page_post`: VIDEO, video_url, video_title, message.
    * YouTube Zapier `upload_video` with the Kisan connection_id: title ≤ 95 characters (Hindi hook + the words people search + ` #Shorts`),
-     description = caption + sources, 8 to 12 tags, category_id 27, public, made_for_kids false, languages hi, thumbnail = cover (retry without
-     it if refused). If it times out, check the uploads playlist `UU2y8oiQR3ReS3-ybvkS8CWg` before trying again.
+     description = caption + sources, 8 to 12 tags, category_id 27, public, made_for_kids false, languages hi, no thumbnail for now.
+     Follow the section "YouTube is live" above, also after an error or timeout.
    * Caption: hook line, 3 or 4 useful lines, the question, the ask in a fresh wording, "मात्रा/इलाज के लिए कृषि विज्ञान केंद्र या पशु चिकित्सक से पूछें" where it fits, sources by name,
      "आवाज़ और एनिमेशन एआई की मदद से बने हैं।", at most 5 hashtags including #TheKisanAcademy.
    * One platform failing never stops the others.
@@ -118,7 +124,7 @@ people. The comment question stays a real question about his farm. Thank people 
 
 ## Supervisor run (nightly)
 
-1. Check today's two reels: live on Instagram and Facebook (and YouTube once it is connected), right account, no mistake in facts or spelling, link works. A factual mistake: correct it in the
+1. Check today's two reels: live on Instagram, Facebook and YouTube, right account, no mistake in facts or spelling, link works. A factual mistake: correct it in the
    caption or a comment, and tell the owner. Never delete a post; recommend it.
 2. Check today's replies against the comment rules.
 3. Numbers for the last 7 days (Instagram, Facebook, YouTube): views, shares, saves, comments, follows per reel; followers in total. Zero followers in the first weeks is normal.
