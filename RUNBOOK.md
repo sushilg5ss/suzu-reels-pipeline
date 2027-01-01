@@ -14,7 +14,7 @@ fails a gate.
 | Instagram account | @suzutravels — `instagram_user_id` 17841452423207372 |
 | Facebook Page | Suzu Travels — `page_id` 102371355018489 |
 | Ad account | act_206984245998270 (INR, budgets in paise) |
-| Always-on boost | campaign 52619801881795 (₹200/day, set by owner), ad set 52619801900595 |
+| Always-on boost | campaign 52619801881795 (₹200/day on the campaign, set by owner), **current ad set 52624650258395** (since 1 Jan 2027). The old ad set 52619801900595 is full (Meta allows 50 ads per ad set, paused ones count). If a task prompt still names the old ad set, use the one in this row. |
 | YouTube channel | Suzu Travels `UCXJG81FqAOrT3tm18ka3yaA` via Zapier app `YouTubeV4CLIAPI` |
 | Collaborator invite | `sushil.suzu` on every Instagram reel |
 | Voice | ElevenLabs voice_id `cNM4k58MTssBgQ6BHNt7` ("Sushil Hindi Punjabi"), model `eleven_v4`, `generations_count` 1 |
@@ -237,8 +237,16 @@ middle and end and look at them; open `cover.jpg` — it must be bright, readabl
    video_title (short headline), message (same caption), account_id act_206984245998270.
 5. Boost: `create_existing_post_ad_creative` (account act_206984245998270, page_id 102371355018489,
    source_instagram_media_id = new media id, instagram_user_id 17841452423207372), then `create_ad`
-   (adset_id 52619801900595, status ACTIVE, name `Auto <ep>`). Then list ads in that ad set and **pause ads whose
+   (adset_id = the current ad set in "Fixed facts", status ACTIVE, name `Auto <ep>`). Then list ads in that ad set and **pause ads whose
    reel is older than 48 h** (keep at most the 4 newest active). Never touch budgets or other campaigns.
+   **Ad set full (owner asked on 1 Jan 2027 that the daily boost must not stop again):** when the current ad set holds
+   45 or more ads, or `create_ad` fails with error_subcode 2490588 (50-ad limit), make the next ad set yourself:
+   `create_adset` in the same campaign 52619801881795, name `India 18-65 - Auto Reels <n>`, POST_ENGAGEMENT, IMPRESSIONS,
+   ON_POST, promoted_object page_id 102371355018489, status ACTIVE, targeting copied from the current ad set, and
+   **no budget fields** (the ₹200/day sits on the campaign, so spend does not rise). First check with `get_adsets` that
+   another run has not already made one. Then create the ad there, pause the ads left in the old ad set, put the new ID in
+   "Fixed facts", commit, push. Do not delete or archive old ads.
+   If `create_ad` fails for any other reason, say so in the final message with the exact error.
 
 6. YouTube: **no slot goes to YouTube since 27 Dec 2026.** The `am` and `pm` bulletins stopped on 19 Dec 2026 (4 to 160
    views each, and repeated templates put the channel's monetisation at risk); `gyaan` stopped on 27 Dec 2026 (9 uploads in a
@@ -267,7 +275,9 @@ middle and end and look at them; open `cover.jpg` — it must be bright, readabl
 
 1. Read `log/runs.csv`; for reels of the last 7 days collect metrics with `get_instagram_posts`
    (include_insights), `get_facebook_posts` and `get_insights` for campaign 52619801881795 (spend, reach).
-2. Pause ads in ad set 52619801900595 for reels older than 48 h.
+2. Pause ads in the current ad set (see "Fixed facts") for reels older than 48 h. If today's reels have no ad, or the campaign
+   spent nothing today, put that in the **first line** of the owner's message with the reason (full ad set, empty ad wallet,
+   rejected ad). Also say when the ad wallet (`get_account_info`, funding_source_details) is below ₹1,000.
 3. Write `log/report-YYYY-MM-DD.md`: per reel views, reach, likes, comments, shares, saves; spend and cost per
    engagement; best and worst topic/slot; followers change. Commit and push.
 4. **Every night: rewrite `log/daily_brief.md`** (overwrite it; the reel runs read it in Step 1 the next day). Keep it

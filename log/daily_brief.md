@@ -39,7 +39,7 @@ travel information from anywhere in India; calm, slower voice; no news-anchor / 
   दिन — [जगह], [X] घंटे में". Stop: rule/quiz style with no trip use.
 - **Every slot:** hook = a decision, a date or a number + one place in the first line; cover title ≤ 6 words with the
   question or the date; calm voice, no ticker or bulletin header; log type, category and region in runs.csv notes.
-  Boost will fail until old ads are cleared (ad set at 50-ad limit, 0 active) — try once, log it, move on.
+  Boost is fixed (1 Jan, 15:00): add every reel to the new ad set 52624650258395, not the old full one (RUNBOOK, Step 8, point 5).
 
 ## Audience asks (from comments)
 
