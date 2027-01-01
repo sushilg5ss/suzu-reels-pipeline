@@ -89,6 +89,9 @@ Three reels a day from 2 Jan 2027 (owner, 1 Jan 2027).
    whose videos look alike, so change palette, scene order, layout, opening and music (seed, key, bpm in `audio.json`) every time and do
    not reuse the last 6 reels' main drawings. The farmer character is the brand: 1 or 2 short appearances, not every scene.
    Big text at the top at most 4 words. Keep y 1480 to 1660 free for captions and everything important between y 220 and y 1660.
+   **Look (owner, 1 Jan 2027, every video):** read `engine/cine/LOOK.md` (outside this folder: read it, never edit it) and use its right-hand column in the drawn style:
+   several tones, texture and a contact shadow on every object, one light direction, lamps or sun that really light things, wet soil or water that reflects, mist,
+   dust or steam, particles in three depths, soft glow and one colour grade. Rain, dew or fog only when they fit the advice, never to suggest wrong weather for a farm job.
    Draw anatomy and plants correctly; no map of India; no real logos, flags on objects, or real people.
    `python3 kisan/engine/build.py EP` → `audio.py EP` → `render.py EP sheet <12+ times, one in every scene>` → look at every tile, fix → `render.py EP cover` → `render.py EP all`.
 7. **Gates.** 30 to 58 s, 1080×1920, text readable and not cut, nothing under captions, spelling right, drawings match the words, every claim is in

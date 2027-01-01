@@ -58,6 +58,9 @@ skeleton for each new episode and change the scenes to fit the story — never r
 * Setup once per run: `mkdir -p ~/hf && cd ~/hf && npm i hyperframes@0.10.85 gsap`; copy `gsap.min.js`, the Noto
   Devanagari and Inter fonts (`NotoSansDevanagari-ExtraBold/Bold/SemiBold.ttf`, `Inter-Black.otf`) from `assets/fonts` into `episodes/<ep>/hf/assets/` (the template folder keeps only gsap.min.js). The cover can be a static page like `hf/cover.html`, screenshotted with Playwright + /usr/bin/google-chrome. Chrome and ffmpeg are in the image
   (`npx hyperframes doctor`).
+* **The 8 look points (owner, 1 Jan 2027) are compulsory in every reel: read `engine/cine/LOOK.md` before designing the scenes** and pass its
+  gate at the end: detailed shapes, real textures, sky light, visible lamps, reflections, steam or mist, particles with depth, bloom and
+  grade. For a topic with a building, street, train or landscape render one 3D hero frame with `engine/cine/cine.py` for the hook or cover.
 * Look: cinematic colour grade (teal-and-orange or the story's own palette), moving gradient light blobs, drifting
   particles, film grain, vignette, a light-leak flash and a punch-in on every cut. Use cheap effects only
   (radial-gradient blobs, no big CSS `filter: blur` and no `backdrop-filter` — they make renders 5× slower).

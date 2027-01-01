@@ -63,6 +63,9 @@ Every run also does **Old-video SEO** (below) after its main job.
    Look at the contact sheets. At least 80% of the shots must be real photos of the exact place; at most 5 AI pictures
    from `assets/img` (the renderer labels them सांकेतिक). Never label a photo as a place or season it does not show.
    No close-up of a guest or child as the main subject.
+   **Look (owner, 1 Jan 2027, every video, long or short):** read `engine/cine/LOOK.md` and use its 8 points wherever something is drawn, rendered or
+   generated (detail, real textures, sky light, visible lamps, reflections, steam or mist, particles with depth, bloom and grade), and pass its gate.
+   Real photos stay real: only grade, light dust and a slow depth move.
 6. **Scenes**: write `EP/make.py` that dumps `episode.json` (see `youtube/2026-12-19-manali-january/make.py`; kinds and
    parameters are in the docstrings of `engine/long.py`). A new picture every 3 to 8 seconds; use a table, route,
    ladder or list whenever numbers are spoken. Do not copy the last guide's order of scenes or its thumbnail layout.
@@ -85,6 +88,8 @@ Every run also does **Old-video SEO** (below) after its main job.
     * After 3 minutes read the video back: public, no rejectionReason, right duration and thumbnail.
 
 ## Story Short
+
+The 8 look points in `engine/cine/LOOK.md` apply to every scene of a Short too.
 
 Use the 9:16 engine (`engine/render.py`, RUNBOOK.md Steps 3 to 7), folder `episodes/YYYY-MM-DD-yts/`,
 `"series": "bharat-darshan"`, `"brand": ["भारत", "दर्शन"]`, `"ticker": []`, music `travel_upbeat.mp3`.
