@@ -14,7 +14,7 @@ fails a gate.
 | Instagram account | @suzutravels — `instagram_user_id` 17841452423207372 |
 | Facebook Page | Suzu Travels — `page_id` 102371355018489 |
 | Ad account | act_206984245998270 (INR, budgets in paise) |
-| Always-on boost | campaign 52619801881795, ₹200/day in total, split by the owner on 1 Jan 2027 so Facebook and Instagram grow equally. The budget now sits on two ad sets, ₹100/day each: **Instagram ad set 52624650258395** (Instagram placements only) and **Facebook ad set 52624681519995** (Facebook placements only). **Every reel gets two ads, one in each** (Step 8, point 5). Old ad set 52619801900595 is full and paused: never switch it on, it would add spend. If a task prompt names one ad set or only the Instagram reel, this row wins. |
+| Always-on boost | campaign 52619801881795, **₹300/day in total** (owner, 1 Jan 2027, 21:20; it was ₹200), split equally so Facebook and Instagram both grow. The budget sits on two ad sets, ₹150/day each: **Instagram ad set 52624650258395** (Instagram placements only) and **Facebook ad set 52624681519995** (Facebook placements only). **Every video gets two ads, one in each** (Step 8, point 5; "Daily pool rule" below it). Old ad set 52619801900595 is full and paused: never switch it on, it would add spend. If a task prompt names one ad set or only the Instagram reel, this row wins. |
 | YouTube channel | Suzu Travels `UCXJG81FqAOrT3tm18ka3yaA` via Zapier app `YouTubeV4CLIAPI` |
 | Collaborator invite | `sushil.suzu` on every Instagram reel |
 | Voice | ElevenLabs voice_id `cNM4k58MTssBgQ6BHNt7` ("Sushil Hindi Punjabi"), model `eleven_v4`, `generations_count` 1 |
@@ -294,14 +294,18 @@ middle and end and look at them; open `cover.jpg` — it must be bright, readabl
      (`102371355018489_<post>`, from `get_facebook_posts`; no instagram_user_id), then `create_ad` in the **Facebook ad set**,
      name `Auto <ep> - FB`. Use the page's own post, not the Instagram reel, so views and likes land on the Facebook page.
    If one platform's post failed, make only the other ad. Then list the ads in both ad sets and **pause ads whose reel is
-   older than 48 h** (keep at most the 4 newest active in each). Never touch budgets or other campaigns.
+   older than 48 h** (keep at most the 10 newest active in each, so that days with 3 or 4 videos fit). Never touch budgets or other campaigns.
    **Ad set full (owner asked on 1 Jan 2027 that the daily boost must not stop again):** when one of the two ad sets holds
    45 or more ads, or `create_ad` fails with error_subcode 2490588 (50-ad limit), replace that ad set yourself:
    first check with `get_adsets` that another run has not already done it; **pause the full ad set first**, then `create_adset`
    in campaign 52619801881795 with the same name plus a number, POST_ENGAGEMENT, IMPRESSIONS, ON_POST, promoted_object
-   page_id 102371355018489, status ACTIVE, targeting copied from the full one (same platform only) and **daily_budget 10000**
-   (₹100, the same as the one it replaces). Never more than one active ad set per platform, so the total stays ₹200/day.
+   page_id 102371355018489, status ACTIVE, targeting copied from the full one (same platform only) and **daily_budget equal to the one it replaces**
+   (15000 = ₹150 now). Never more than one active ad set per platform, so the total stays ₹300/day.
    Create the ad there, put the new ID in "Fixed facts", commit, push. Do not delete or archive old ads.
+   **Daily pool rule (owner, 1 Jan 2027):** every video uploaded to @suzutravels or the Suzu Travels page goes into this pool
+   without asking: daily reels, customer testimonials, shorts, trailers, long films, team uploads, 2, 3 or 4 a day. Left out are
+   only (a) videos that already have an ad in another campaign and (b) videos the owner wants boosted separately or not at all,
+   listed in `log/pool_skip.md`. The scheduled task "Suzu daily boost pool" looks for missed videos three times a day.
    If `create_ad` fails for any other reason, say so in the final message with the exact error.
 
 6. YouTube: **no slot goes to YouTube since 27 Dec 2026.** The `am` and `pm` bulletins stopped on 19 Dec 2026 (4 to 160
@@ -346,7 +350,7 @@ middle and end and look at them; open `cover.jpg` — it must be bright, readabl
    Commit it together with the report.
 5. Sundays: add a weekly analysis — which slot/topic types win, what to do more/less next week (write it into
    `log/strategy.md` so the reel runs read it in Step 1), and whether organic reach is strong enough to suggest
-   lowering the ₹200/day budget (only *suggest*; the owner changes budgets).
+   lowering the ₹300/day budget (only *suggest*; the owner changes budgets).
 6. Growth checks (owner's goal, 14 Dec 2026: grow @suzutravels, the FB page and YouTube with useful + fun content):
    per slot (am / pm / gyaan) and per gyaan pillar, shares per 1,000 reach and saves per 1,000 reach; follower
    change; name any reel that got 3,000+ views and 50+ shares in its first 6 h as a candidate for an extra boost

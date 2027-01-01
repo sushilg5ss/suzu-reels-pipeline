@@ -39,7 +39,7 @@ travel information from anywhere in India; calm, slower voice; no news-anchor / 
   दिन — [जगह], [X] घंटे में". Stop: rule/quiz style with no trip use.
 - **Every slot:** hook = a decision, a date or a number + one place in the first line; cover title ≤ 6 words with the
   question or the date; calm voice, no ticker or bulletin header; log type, category and region in runs.csv notes.
-  Boost is fixed (1 Jan, 15:00): since 21:20 every reel gets TWO ads: Instagram ad set 52624650258395 and Facebook ad set 52624681519995, ₹100/day each (RUNBOOK, Step 8, point 5).
+  Boost is fixed (1 Jan, 15:00): since 21:20 every reel gets TWO ads: Instagram ad set 52624650258395 and Facebook ad set 52624681519995, ₹150/day each (RUNBOOK, Step 8, point 5).
 
 ## Audience asks (from comments)
 

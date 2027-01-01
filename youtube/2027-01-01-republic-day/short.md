@@ -8,4 +8,4 @@
 - Instagram: https://www.instagram.com/reel/DhqH6fDskv4/ (media 18102901325244324)
 - Facebook: https://www.facebook.com/reel/1848779246176367/ (post 102371355018489_1698380462301838)
 - YouTube: not uploaded (upload refused 3 times; owner said Instagram and Facebook are enough)
-- Daily pool: Instagram ad 52624681558595, Facebook ad 52624681560795 (₹100/day per platform, shared with the daily reels)
+- Daily pool: Instagram ad 52624681558595, Facebook ad 52624681560795 (₹150/day per platform, shared with all other videos)
