@@ -14,7 +14,7 @@ This channel is separate from Suzu Travels. Work only inside `kisan/`; never edi
 | Instagram | `instagram_user_id` 17841479835970125 |
 | Facebook Page | `page_id` 1491066014098072 |
 | YouTube | channel `UC2y8oiQR3ReS3-ybvkS8CWg` through Zapier app `YouTubeV4CLIAPI`, **always with the connection_id in `kisan/log/youtube_connection.txt`** |
-| Voice | ElevenLabs `wHhzg5zM2DoNSrAgtQPl` (Rakesh, warm Hindi narrator), model `eleven_v4`, generations_count 1 |
+| Voice | ElevenLabs `cNM4k58MTssBgQ6BHNt7` ("Sushil Hindi Punjabi", the owner's own voice; his decision, 1 Jan 2027), model `eleven_v4`, generations_count 1. Use no other voice. Start the script with `[warmly]` or `[curious]`, put `…` and commas for natural pauses, calm and unhurried. If this voice fails, do not switch to a stock voice: publish the still photo post and tell the owner |
 | Hosting | `kisan/tools/host.sh FILE EP` → https://sushilg5ss.github.io/suzu-reels-media/kisan/EP/FILE |
 
 **Never** post to any other account: Suzu Travels (FB 102371355018489, IG 17841452423207372, YT UCXJG81FqAOrT3tm18ka3yaA), Suzu
