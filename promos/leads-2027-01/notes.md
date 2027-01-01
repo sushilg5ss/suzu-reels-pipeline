@@ -32,3 +32,5 @@ approved three new ones built on it. All earlier ads in these two campaigns are 
 Scenes: ElevenLabs flow nJKmb8Ar85I4UrT0gHDY (Nano Banana 3). Text and prices are drawn by make_posters.py.
 Website page 9193 still says 23,999 with four people sharing; the poster says 17,499 for four. Owner to decide.
 All three prices are for travel 6 Jan to 14 Mar: change or stop before 15 Mar.
+
+Budget, 1 Jan 16:10 (owner): family ad set Rs 700/day, honeymoon ad set Rs 300/day. Total stays Rs 1,000/day.
