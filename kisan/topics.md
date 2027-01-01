@@ -21,7 +21,9 @@
 - Thu | ड्रिप सिंचाई में पानी कैसे बचता है | todo
 - Fri | सर्दी में चूज़ों को गर्म कैसे रखें | todo
 - Fri | बायोफ्लॉक मछली पालन क्या है | todo
-- Fri | बकरी पालन शुरू करने से पहले 3 बातें | todo
+- Fri | बकरी पालन शुरू करने से पहले 3 बातें | DONE 2027-01-01 eve
+- Fri | बकरी के बाड़े में कितनी जगह चाहिए, भीड़ से क्या नुकसान (opened 1 Jan 2027: ICAR-CIRG, Indian Farming Jan 2018: adults 1.5 sq m covered, open area about double the covered area, avoid overcrowding, https://krishi.icar.gov.in/jspui/bitstream/123456789/23335/1/Dobling%20rural%20farmers%20income%20%281%29.pdf; BASU manual 66/2025 says 1.2 to 1.5 sq m per adult) | todo
+- Tue | नई गाय-भैंस खरीदी? पहले 3 हफ़्ते अलग क्यों रखें (opened 1 Jan 2027: NDDB, isolation at least 3 weeks with tests for mastitis, brucella, TB and Johne's disease in that time, https://www.dairyknowledge.in/dkp/node/1928; no medicine names or doses) | todo
 - Sat | गमले में धनिया कैसे उगाएँ | todo
 - Sat | तुलसी सर्दी में क्यों सूखती है | todo
 - Sat | रसोई के कचरे से खाद | todo
