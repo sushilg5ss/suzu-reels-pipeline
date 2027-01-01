@@ -17,3 +17,18 @@ Baseline, 27 Dec to 1 Jan (old campaign): Rs 6,532, 132 leads, Rs 49 per lead; H
 Changed: no Kolkata (Rs 75), no Facebook feed (Rs 130), no iPhone-only set. Added Hyderabad, Surat, Vadodara, Thane. Delhi stays out.
 Compare on cost per lead AND share of Rs 15,000+ budgets. Do not edit the ad sets before 5 Jan: edits restart learning.
 The Rs 12,499 price is for travel 6 Jan to 14 Mar. Change or stop the family ads before 15 Mar (peak rate +25%).
+
+## Update, 1 Jan evening: owner's hit-poster layout
+
+The owner sent his best performing poster (one trip, five places, prices for 2/4/6 people, nights per place) and
+approved three new ones built on it. All earlier ads in these two campaigns are paused.
+
+| Ad | ID | Ad set |
+|---|---|---|
+| Poster 1 Deluxe 3 star 9N10D (23,999 / 17,499 / 16,400) | see Ads Manager "FAM | Poster 1" | 52624654347395 |
+| Poster 2 Premium 4 star 9N10D (32,399 / 23,699 / 22,199) | "FAM | Poster 2" | 52624654347395 |
+| Poster 3 Honeymoon 5N6D (3 star 13,000, 4 star 17,500) | "HM | Poster 3" | 52624654331395 |
+
+Scenes: ElevenLabs flow nJKmb8Ar85I4UrT0gHDY (Nano Banana 3). Text and prices are drawn by make_posters.py.
+Website page 9193 still says 23,999 with four people sharing; the poster says 17,499 for four. Owner to decide.
+All three prices are for travel 6 Jan to 14 Mar: change or stop before 15 Mar.
