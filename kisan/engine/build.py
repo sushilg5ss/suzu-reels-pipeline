@@ -9,7 +9,7 @@ raw=subprocess.run(["ffmpeg","-v","error","-i",f"{ep}/vo.mp3","-ac","1","-ar","1
 a=np.frombuffer(raw,np.float32);n=16000/30;dur=len(a)/16000
 env=[float(np.sqrt((a[int(i*n):int((i+1)*n)]**2).mean())) if (i+1)*n<=len(a) else 0 for i in range(int(dur*30)+90)]
 m=np.percentile(env,95);env=[round(min(1,e/m),2) for e in env]
-W=[w for w in json.load(open(f"{ep}/words.json"))["words"] if not w["text"].startswith("[") and w["text"].strip()]
+W=[w for w in json.load(open(f"{ep}/words.json"))["words"] if not w["text"].startswith("[") and re.search(r"\w",w["text"])]
 caps=[];cur=[]
 def flush():
     global cur
