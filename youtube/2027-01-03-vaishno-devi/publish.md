@@ -21,3 +21,4 @@ Facebook page 102371355018489: https://www.facebook.com/reel/1014814654682439/ (
 - Campaign 52624595713795, ad set 52624595719795, ad 52624595750395, creative 4706755839602041
 - Unused creatives (no ad, no spend): 3286452368220935, 2281439405800976
 - Note: LIKE_PAGE button needs value.page = page id. Make the creative with create_ad_creative + experimental_raw_fields; create_existing_post_ad_creative leaves it out and create_ad fails (2446128).
+- 1 Jan 15:00: no delivery in the first 17 h (ad active, no issue shown by Meta, Rs 0 spent, cause unknown). End time moved to 2 Jan 22:00 IST, total still Rs 200.
