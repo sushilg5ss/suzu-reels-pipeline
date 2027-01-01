@@ -1,0 +1,524 @@
+{
+ "date_label": "1 जनवरी 2027",
+ "series": "bharat-darshan",
+ "brand": [
+  "भारत",
+  "दर्शन"
+ ],
+ "ticker": [],
+ "music": "travel_upbeat.mp3",
+ "impacts": [
+  2.84,
+  12,
+  14.88,
+  29.84,
+  43.18,
+  51.18,
+  67.49,
+  76.17
+ ],
+ "no_captions_from": 89.49,
+ "end": {
+  "line": "हर हफ़्ते नई कहानी"
+ },
+ "cover": {
+  "bg": "img:kuldhara-ruined-village-near-jaisalmer",
+  "kicker": "भारत दर्शन",
+  "title": [
+   "एक रात में",
+   "84 गाँव ख़ाली?"
+  ],
+  "highlight": "कुलधरा, जैसलमेर",
+  "date": ""
+ },
+ "scenes": [
+  {
+   "t": 0,
+   "kind": "hook",
+   "bg": "img:kuldhara-ruined-village-near-jaisalmer",
+   "bg_opts": {
+    "dim": 0.25,
+    "z0": 1.0,
+    "z1": 1.25,
+    "f0": [
+     0.45,
+     0.5
+    ],
+    "f1": [
+     0.4,
+     0.55
+    ]
+   },
+   "params": {
+    "badge": "भारत दर्शन",
+    "line1": "410 घर...",
+    "line2": "एक भी इंसान नहीं!",
+    "line2_at": 2.84,
+    "pill": {
+     "at": 4.32,
+     "text": "सूरज ढलने के बाद रुकना मना",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "t": 8.32,
+   "kind": "big_number",
+   "bg": "img:kuldhara-restored-house-interior",
+   "bg_opts": {
+    "dim": 0.35,
+    "z0": 1.25,
+    "z1": 1.05,
+    "f0": [
+     0.55,
+     0.5
+    ],
+    "f1": [
+     0.45,
+     0.45
+    ]
+   },
+   "params": {
+    "tag": "कुलधरा, राजस्थान",
+    "tag_color": "orange",
+    "at": 12,
+    "value": 18,
+    "label": "किलोमीटर, जैसलमेर से (करीब)",
+    "sub": "पीले पत्थर का उजड़ा गाँव"
+   }
+  },
+  {
+   "t": 13.68,
+   "kind": "duo",
+   "bg": "img:kuldhara-ruined-village-near-jaisalmer",
+   "bg_opts": {
+    "dim": 0.42,
+    "blur": 2,
+    "z0": 1.3,
+    "z1": 1.1,
+    "f0": [
+     0.25,
+     0.45
+    ],
+    "f1": [
+     0.35,
+     0.5
+    ]
+   },
+   "params": {
+    "head": "पत्थरों पर लेख",
+    "head_icon": "pin",
+    "pill": {
+     "at": 18.24,
+     "text": "ईस्वी सन्"
+    },
+    "items": [
+     {
+      "at": 14.88,
+      "name": "पहला",
+      "value": 1235,
+      "suffix": "",
+      "label": "ईस्वी",
+      "color": "yellow"
+     },
+     {
+      "at": 16.8,
+      "name": "दूसरा",
+      "value": 1238,
+      "suffix": "",
+      "label": "ईस्वी",
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "t": 19.28,
+   "kind": "cards",
+   "bg": "img:sam-sand-dunes-camel-sunset-jaisalmer",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.05,
+    "z1": 1.25,
+    "f0": [
+     0.5,
+     0.5
+    ],
+    "f1": [
+     0.55,
+     0.45
+    ]
+   },
+   "params": {
+    "tag": "कौन रहते थे?",
+    "tag_color": "orange",
+    "corner": "जैसलमेर का रेगिस्तान",
+    "items": [
+     {
+      "at": 20,
+      "title": "करीब 800 साल पहले भी",
+      "sub": "यहाँ लोग रहते थे",
+      "icon": "check",
+      "color": "yellow"
+     },
+     {
+      "at": 23.24,
+      "title": "पालीवाल ब्राह्मणों का गाँव",
+      "sub": "कुलधरा",
+      "icon": "pin",
+      "color": "ice"
+     },
+     {
+      "at": 26.6,
+      "title": "रेगिस्तान में खेती",
+      "sub": "सूखी ज़मीन पर भी फ़सल",
+      "icon": "sun",
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "t": 28,
+   "kind": "fact",
+   "bg": "img:kuldhara-restored-house-interior",
+   "bg_opts": {
+    "dim": 0.35,
+    "z0": 1.0,
+    "z1": 1.2,
+    "f0": [
+     0.35,
+     0.45
+    ],
+    "f1": [
+     0.45,
+     0.5
+    ]
+   },
+   "params": {
+    "badge": "सवाल",
+    "line": {
+     "at": 28.44,
+     "text": "फिर पूरा गाँव ख़ाली..."
+    },
+    "big": {
+     "at": 29.84,
+     "text": "क्यों?",
+     "color": "yellow"
+    }
+   }
+  },
+  {
+   "t": 31.18,
+   "kind": "cards",
+   "bg": "img:jaisalmer-fort-golden-walls",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.2,
+    "z1": 1.0,
+    "f0": [
+     0.6,
+     0.5
+    ],
+    "f1": [
+     0.4,
+     0.5
+    ]
+   },
+   "params": {
+    "tag": "मान्यता है",
+    "tag_color": "orange",
+    "corner": "जैसलमेर का क़िला",
+    "items": [
+     {
+      "at": 34.94,
+      "title": "जैसलमेर रियासत का दीवान",
+      "sub": "सालिम सिंह",
+      "icon": "warn",
+      "color": "red"
+     },
+     {
+      "at": 37.58,
+      "title": "गाँव की एक लड़की",
+      "sub": "से शादी करना चाहता था",
+      "icon": "pin",
+      "color": "yellow"
+     }
+    ]
+   }
+  },
+  {
+   "t": 40.02,
+   "kind": "big_number",
+   "bg": "img:kuldhara_legend_moonlit_exodus_bullock_carts_lanterns",
+   "bg_opts": {
+    "dim": 0.28,
+    "z0": 1.0,
+    "z1": 1.18,
+    "f0": [
+     0.5,
+     0.65
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "params": {
+    "tag": "मान्यता",
+    "tag_color": "orange",
+    "at": 43.18,
+    "value": 83,
+    "label": "गाँव और, कुलधरा के साथ",
+    "sub": "एक ही रात में सब छोड़ गए"
+   }
+  },
+  {
+   "t": 47.18,
+   "kind": "fact",
+   "bg": "img:kuldhara-ruined-village-near-jaisalmer",
+   "bg_opts": {
+    "dim": 0.45,
+    "z0": 1.2,
+    "z1": 1.35,
+    "f0": [
+     0.7,
+     0.4
+    ],
+    "f1": [
+     0.6,
+     0.45
+    ]
+   },
+   "params": {
+    "badge": "श्राप",
+    "line": {
+     "at": 49.86,
+     "text": "यहाँ फिर कभी..."
+    },
+    "big": {
+     "at": 51.18,
+     "text": "कोई नहीं बसेगा!",
+     "color": "red"
+    }
+   }
+  },
+  {
+   "t": 52.53,
+   "kind": "list",
+   "bg": "img:thar_dry_stone_well_cracked_mud_golden",
+   "bg_opts": {
+    "dim": 0.35,
+    "blur": 1,
+    "z0": 1.25,
+    "z1": 1.02,
+    "f0": [
+     0.5,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "params": {
+    "badge": "पुराने रिकॉर्ड",
+    "items": [
+     {
+      "at": 55.65,
+      "text": "1815 तक: ज़्यादातर कुएँ सूखे",
+      "icon": "sun"
+     },
+     {
+      "at": 59.94,
+      "text": "पानी घटता गया",
+      "icon": "warn"
+     },
+     {
+      "at": 61.41,
+      "text": "पर लगान कम नहीं हुआ",
+      "icon": "warn"
+     }
+    ]
+   }
+  },
+  {
+   "t": 63.17,
+   "kind": "bars",
+   "bg": "img:kuldhara-restored-house-interior",
+   "bg_opts": {
+    "dim": 0.45,
+    "blur": 3,
+    "z0": 1.05,
+    "z1": 1.2,
+    "f0": [
+     0.6,
+     0.4
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "params": {
+    "tag": "आबादी घटती गई",
+    "tag_color": "orange",
+    "panel_title": "कुलधरा में लोग",
+    "unit": "लोग",
+    "max": 800,
+    "items": [
+     {
+      "at": 64.45,
+      "label": "1815 में (करीब)",
+      "value": 800
+     },
+     {
+      "at": 67.49,
+      "label": "1890 में भी",
+      "value": 37
+     }
+    ]
+   }
+  },
+  {
+   "t": 69.77,
+   "kind": "statement",
+   "bg": "img:sam-sand-dunes-camel-sunset-jaisalmer",
+   "bg_opts": {
+    "dim": 0.3,
+    "z0": 1.25,
+    "z1": 1.05,
+    "f0": [
+     0.45,
+     0.5
+    ],
+    "f1": [
+     0.55,
+     0.5
+    ]
+   },
+   "params": {
+    "lines": [
+     {
+      "at": 69.77,
+      "text": "एक रात में नहीं...",
+      "size": 86,
+      "color": "white",
+      "y": 520
+     },
+     {
+      "at": 72.21,
+      "text": "धीरे-धीरे ख़ाली हुआ",
+      "size": 92,
+      "color": "yellow",
+      "y": 700
+     }
+    ]
+   }
+  },
+  {
+   "t": 74.33,
+   "kind": "fact",
+   "bg": "img:kuldhara-ruined-village-near-jaisalmer",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.05,
+    "z1": 1.3,
+    "f0": [
+     0.55,
+     0.6
+    ],
+    "f1": [
+     0.5,
+     0.5
+    ]
+   },
+   "params": {
+    "badge": "2017 की रिसर्च",
+    "line": {
+     "at": 77.2,
+     "text": "इशारा..."
+    },
+    "big": {
+     "at": 76.17,
+     "text": "भूकंप?",
+     "color": "yellow"
+    },
+    "sub": {
+     "at": 79.33,
+     "text": "इस पर अब भी बहस है"
+    }
+   }
+  },
+  {
+   "t": 80.21,
+   "kind": "cards",
+   "bg": "img:kuldhara-restored-house-interior",
+   "bg_opts": {
+    "dim": 0.35,
+    "z0": 1.2,
+    "z1": 1.0,
+    "f0": [
+     0.5,
+     0.5
+    ],
+    "f1": [
+     0.6,
+     0.45
+    ]
+   },
+   "params": {
+    "tag": "और आज?",
+    "tag_color": "red",
+    "corner": "कुलधरा",
+    "items": [
+     {
+      "at": 81.17,
+      "title": "बिना छत के घर",
+      "sub": "पीला पत्थर, सीधी गलियाँ",
+      "icon": "pin",
+      "color": "yellow"
+     },
+     {
+      "at": 86.37,
+      "title": "एक मंदिर और कुछ घर",
+      "sub": "फिर से सँवारे गए",
+      "icon": "check",
+      "color": "green"
+     }
+    ]
+   }
+  },
+  {
+   "t": 89.49,
+   "kind": "cta",
+   "bg": "img:kuldhara_legend_moonlit_exodus_bullock_carts_lanterns",
+   "bg_opts": {
+    "dim": 0.4,
+    "z0": 1.25,
+    "z1": 1.05,
+    "f0": [
+     0.5,
+     0.3
+    ],
+    "f1": [
+     0.5,
+     0.45
+    ]
+   },
+   "params": {
+    "line1": "श्राप या सूखे कुएँ?",
+    "line2": {
+     "at": 92.57,
+     "text": "कमेंट में बताइए!"
+    },
+    "follow_at": 93.89,
+    "share": {
+     "at": 94.85,
+     "top": "उस दोस्त को भेजिए",
+     "bottom": "जो हर हवेली को भूतिया कहे!"
+    }
+   }
+  }
+ ]
+}

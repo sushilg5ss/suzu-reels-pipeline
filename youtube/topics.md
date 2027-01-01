@@ -36,7 +36,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 ## Story Shorts (Mon, Wed, Fri)
 - DONE 2026-12-21 qywlx3fvpvA: Malana: the village where you may not touch anything, and its own language (malana village is our no. 2 search term; others' Malana Shorts got 3.5 to 4 million views). Page malana-village; Alexander story only as a legend; tell the rules with respect
 - DONE 2026-12-26 zFLkyjm4PFk: Rohtang: what the name means and why the pass was feared (made 23 Dec; uploaded 26 Dec after 2 throttled days)
-- todo: Kuldhara: the village that emptied (27,100, Dec 74,000), legend vs what historians say
+- DONE 2027-01-01 zSKc7WWbAsQ: Kuldhara: the village that emptied (27,100, Dec 74,000), legend vs what historians say
 - todo: Hidimba temple: why a demoness is worshipped, the footprint shrine (165,000)
 - todo: Himachal's sulphur village and hot water springs (a search term that already brings us views; find the exact place first)
 - todo: Atal Tunnel: how it was cut under a river of water (110,000)
@@ -49,6 +49,7 @@ Volumes = Google searches a month in India (Keyword Planner, Dec 2025 to Nov 202
 - todo: Haridwar: why the Kumbh comes back, the planets behind the dates
 - todo: Chanderkhani / Naggar castle: the stone carried by bees (legend)
 - todo: Trilokinath, Pattan valley, Lahaul: a day out from Keylong (our page lahaul-valley); the temple is said to be holy to both Hindus and Buddhists: verify both traditions and the idol story in 2 non-travel-company sources first
+- todo (SIBLING of Kuldhara, if zSKc7WWbAsQ does well): Khaba (Khabha), Jaisalmer: the other deserted Paliwal village with a fort on the hill; Wikipedia 'Kuldhara' names Khabha among the villages in the 2017 Current Science earthquake study (A. B. Roy et al.); check the fort, the museum and the distance from Jaisalmer in 2 non-travel-company sources first
 - todo: Tabo monastery, Spiti: founded in 996 CE, over 1,000 years old, called the 'Ajanta of the Himalayas' for its murals (spiti valley 368,000); check the year and the nickname in 2 sources
 
 Already told on this channel, do not repeat: Shrikhand Mahadev, Kanyakumari, Baijnath (Ravana), Panch Kedar, Bijli Mahadev,
