@@ -64,7 +64,7 @@ Every run also does **Old-video SEO** (below) after its main job.
    from `assets/img` (the renderer labels them सांकेतिक). Never label a photo as a place or season it does not show.
    No close-up of a guest or child as the main subject.
    **Look (owner, 1 Jan 2027, every video, long or short):** read `engine/cine/LOOK.md` and use its 8 points wherever something is drawn, rendered or
-   generated (detail, real textures, sky light, visible lamps, reflections, steam or mist, particles with depth, bloom and grade), and pass its gate.
+   generated (detail, real textures, sky light, visible lamps, reflections, steam or mist, particles with depth, bloom and grade), add points 9 to 16 (camera, sound design, directing and more), and pass its gate.
    Real photos stay real: only grade, light dust and a slow depth move.
 6. **Scenes**: write `EP/make.py` that dumps `episode.json` (see `youtube/2026-12-19-manali-january/make.py`; kinds and
    parameters are in the docstrings of `engine/long.py`). A new picture every 3 to 8 seconds; use a table, route,

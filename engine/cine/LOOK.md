@@ -13,6 +13,21 @@ in every video we make: long film, short, reel, trailer, ad, for every channel. 
 | 7 | Particles | Rain, snow, dust, sparks, petals, with depth | `rain(rgb,depth,t)`, `snow=True` | Three layers: far small and slow, near big, fast and blurred; some pass **behind** objects |
 | 8 | Bloom and colour grade | Lights bloom softly, warm against cool, one grade for the whole film | `finish()` | Additive glow on lights, cool shadows with warm highlights, vignette, fine grain |
 
+## Beyond the 8: points 9 to 16 (owner asked on 1 Jan 2027 to add whatever raises quality further)
+| # | Point | What it means | 3D kit | Code animation and edit |
+|---|---|---|---|---|
+| 9 | Wear and age | Damp, dust, scratches, faded edges; nothing is factory new | `wear(material)` | Grain and stain textures inside shapes, uneven edges |
+| 10 | Real camera | A move with a reason (push in to reveal, crane up to show size), eased, slight hand-held life, something in the **foreground** | `move(a,b,t,dur)`; put a branch, pillar or lamp near the lens | Three depth layers moving at different speeds; no endless slow zoom; one move per shot |
+| 11 | Motion blur and depth of field | Fast things smear, and focus leads the eye | `shutter(frame,t)`; `cam(...,dof=m,f=2.0)` | Blur trail on fast objects, soft background and foreground |
+| 12 | Air and light shafts | Far hills lose contrast; light falls in beams | `haze(rgb,z)`, `rays(rgb,x,y)` | Lighter, bluer far layers; soft beams from a window or the sun |
+| 13 | Lens character | Halation round lamps, faint streak, tiny colour shift at the edges | `lens(rgb)`, keep it subtle | Same, very light; never over text |
+| 14 | Life | Something small always moves: flag, bird, cloth, leaf, flicker, a person far away | animate 1 or 2 small things per shot | the same |
+| 15 | Sound design | Place sound (rain, bazaar, temple bell, train), foley on every visible action, a riser before and a hit on a reveal, half a second of silence before the big line, music that ducks under the voice | tracks in the mix | voice stays at least 6 dB above music; −14 LUFS |
+| 16 | Directing | Frame 1 already has the question; shot sizes change (wide, medium, detail); cuts land on the beat or the word; one hero shot per 20 to 30 s; the colour mood follows the story; the last frame leads back to the first in a reel | | the same |
+
+Points 1 to 8 are compulsory. Of 9 to 16 use 10, 15 and 16 in every video, and the others wherever the scene has room for them.
+Order of finishing: frame, `rain`, `shutter`, `haze`, `rays`, `lens`, `finish`; then text on top.
+
 ## Use them with sense
 * **Truth first.** Rain, snow, fog, night and crowds change what a viewer believes. In a weather, road or "right now" scene show only what the
   sources say; where the picture is only a mood, write सांकेतिक. Noon scenes keep points 1, 2, 3, 8 and dust or pollen; do not force rain or lamps on them.
@@ -37,4 +52,4 @@ needed) into `~/.cache/cine_assets`. Names: `https://api.polyhaven.com/assets?t=
 
 ## Gate before publishing
 Look at the contact sheet and answer for every scene: which of the 8 are in it, and if one is missing, is that because it does not belong there?
-A scene with flat colours, no light source, no depth or no grade is redone. Write one line in the log: `look: 1,2,3,4,8 (no rain: daytime)`.
+A scene with flat colours, no light source, no depth or no grade is redone. Write one line in the log: `look: 1,2,3,4,8 + 10,15,16 (no rain: daytime)`.

@@ -96,3 +96,35 @@ def finish(rgb,ex=1.,bloom=.35,th=1.,teal=.5,sat=1.06,vig=.30,grain=2.4,i=0):
 def shoot(path,samples=48,**k):
     """render now and return linear rgb, depth"""
     bpy.context.scene.cycles.samples=samples;render(path);return rd(path)
+# ---- beyond the 8 points (LOOK.md, points 9 to 16) ----
+def wear(m,amt=.5,sc=1.7):
+    """9 dirt, damp and worn patches: breaks up colour and shine so no surface is uniform"""
+    t=m.node_tree;p=t.nodes['Principled BSDF'];N=t.nodes.new;L=t.links.new;g=N('ShaderNodeNewGeometry');n=N('ShaderNodeTexNoise');n.inputs['Scale'].default_value=sc;n.inputs['Detail'].default_value=8;n.inputs['Roughness'].default_value=.65;L(g.outputs['Position'],n.inputs['Vector'])
+    k=N('ShaderNodeMapRange');k.inputs[1].default_value=.38;k.inputs[2].default_value=.68;k.inputs[3].default_value=1-.55*amt;k.inputs[4].default_value=1+.12*amt;L(n.outputs[0],k.inputs[0]);b=p.inputs['Base Color'];x=N('ShaderNodeVectorMath');x.operation='SCALE'
+    if b.links:L(b.links[0].from_socket,x.inputs[0])
+    else:x.inputs[0].default_value=b.default_value[:3]
+    L(k.outputs[0],x.inputs['Scale']);L(x.outputs[0],b);return m
+def ease(u):u=min(1,max(0,u));return u**3*(u*(6*u-15)+10)
+def move(a,b,t,dur,hand=.012,seed=1):
+    """10 camera: eased move from a=(pos,to,fov) to b, with a little hand-held life. returns pos,to,fov"""
+    u=ease(t/dur);w=lambda f,s:math.sin(t*f+s+seed)*.6+math.sin(t*f*2.3+s*2.1+seed)*.4;l=lambda p,q:tuple(i+(j-i)*u for i,j in zip(p,q))
+    h=(hand*w(1.1,0),hand*.5*w(.9,2),hand*w(1.3,4));return tuple(i+j for i,j in zip(l(a[0],b[0]),h)),tuple(i+j*.6 for i,j in zip(l(a[1],b[1]),h)),a[2]+(b[2]-a[2])*u
+def shutter(frame,t,fps=30,n=4,angle=180):
+    """11 motion blur: frame(t) -> linear rgb, averaged over the time a film shutter is open"""
+    d=angle/360/fps;return sum(frame(t+d*i/n) for i in range(n))/n
+def haze(rgb,z,near=12,far=140,col=(.10,.14,.20),g=.8):
+    """12 aerial depth: far things lose contrast and take the sky colour"""
+    z=cv2.medianBlur(np.ascontiguousarray(z,np.float32),5);k=(np.clip((z-near)/(far-near),0,1)**.7*g*(z<1e5)).astype(np.float32);k=cv2.GaussianBlur(k,(0,0),1.5)[...,None];return rgb*(1-k)+np.array(col,np.float32)*k
+def rays(rgb,x,y,g=.5,th=1.2,n=24,length=.45):
+    """12 light shafts from a bright spot at x,y (0..1 of the picture)"""
+    H,W=rgb.shape[:2];s=np.clip(cv2.resize(rgb,(W//4,H//4),interpolation=cv2.INTER_AREA)-th,0,4).astype(np.float32);o=np.zeros_like(s);h,w=s.shape[:2]
+    for i in range(n):
+        k=1+length*i/n;M=np.float32([[k,0,(1-k)*x*w],[0,k,(1-k)*y*h]]);o+=cv2.warpAffine(s,M,(w,h))*(1-i/n)
+    return rgb+cv2.resize(cv2.GaussianBlur(o/n*2,(0,0),3),(W,H))*g
+def lens(rgb,halo=.10,streak=.05,ca=.0012,th=1.4):
+    """13 real lens: red-orange halation round lamps, a faint blue streak, slight colour shift at the edges. Keep it subtle"""
+    H,W=rgb.shape[:2];s=np.clip(cv2.resize(rgb,(W//4,H//4),interpolation=cv2.INTER_AREA)-th,0,6).astype(np.float32);l=s.mean(-1);k=W/1080
+    a=cv2.GaussianBlur(l,(0,0),9*k)[...,None]*np.array([1,.32,.10],np.float32)*halo*3+cv2.GaussianBlur(l,(0,0),sigmaX=70*k,sigmaY=.9*k)[...,None]*np.array([.35,.6,1],np.float32)*streak*3
+    o=(rgb+cv2.resize(a,(W,H))).astype(np.float32)
+    for c,q in((0,1+ca),(2,1-ca)):o[...,c]=cv2.warpAffine(o[...,c],np.float32([[q,0,(1-q)*W/2],[0,q,(1-q)*H/2]]),(W,H),borderMode=cv2.BORDER_REPLICATE)
+    return o
