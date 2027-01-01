@@ -30,8 +30,8 @@ Every reel now goes to Instagram, Facebook **and** YouTube. The id is in `kisan/
 default is still Suzu Travels, so use only `execute_zapier_write_action` / `execute_zapier_read_action`, where `connection_id` can be passed.
 **Never use the short tools `youtube_upload_video`, `youtube_make_api_...` or `youtube_find_...`: they take no connection_id and act on Suzu Travels.** Never change the default connection.
 - Check the channel: read action `_zap_raw_request`, tool_name `youtube_make_api_get_request`, params `url` = `https://www.googleapis.com/youtube/v3/channels?part=snippet,statistics&mine=true`, `fail_on_errors` true. It must return UC2y8oiQR3ReS3-ybvkS8CWg.
-- Upload: write action `upload_video`, tool_name `youtube_upload_video`. **Send no `thumbnail`** until `kisan/log/youtube_thumbnail_ok.txt` exists: the channel's phone is not verified yet,
-  and with a thumbnail the call returns an error although the video was uploaded.
+- Upload: write action `upload_video`, tool_name `youtube_upload_video`. Send `thumbnail` = the hosted cover.jpg (phone verified 1 Jan 2027, works).
+  If the thumbnail is refused, the video may still be up: check first, then set it with write action `upload_video_thumbnail` (tool_name `youtube_update_video_thumbnail`, params video_id, thumbnail; under 2 MB).
 - After any error or timeout, wait 60 s and look at the uploads playlist `UU2y8oiQR3ReS3-ybvkS8CWg` (and `search?part=snippet&forMine=true&type=video`) before trying again, so that no video goes up twice.
 - In the YouTube description say "चैनल को सब्सक्राइब कर लीजिए" where the Instagram caption says follow. Write the video id in the yt_video_id column.
 - If the connection fails or shows another channel, skip YouTube, finish the other two, and tell the owner in one line.
@@ -95,7 +95,7 @@ people. The comment question stays a real question about his farm. Thank people 
    * Instagram `publish_instagram_media`: REELS, video_url, cover_url, caption, share_to_feed true, is_ai_generated true, skip_if_recently_published true.
    * Facebook `publish_facebook_page_post`: VIDEO, video_url, video_title, message.
    * YouTube Zapier `upload_video` with the Kisan connection_id: title ≤ 95 characters (Hindi hook + the words people search + ` #Shorts`),
-     description = caption + sources, 8 to 12 tags, category_id 27, public, made_for_kids false, languages hi, no thumbnail for now.
+     description = caption + sources, 8 to 12 tags, category_id 27, public, made_for_kids false, languages hi, thumbnail = cover.
      Follow the section "YouTube is live" above, also after an error or timeout.
    * Caption: hook line, 3 or 4 useful lines, the question, the ask in a fresh wording, "मात्रा/इलाज के लिए कृषि विज्ञान केंद्र या पशु चिकित्सक से पूछें" where it fits, sources by name,
      "आवाज़ और एनिमेशन एआई की मदद से बने हैं।", at most 5 hashtags including #TheKisanAcademy.
