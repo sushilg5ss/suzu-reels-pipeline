@@ -31,6 +31,57 @@ instead; if only a travel company has it, leave it out.
 
 ## Slots
 
+**Owner's direction, 1 Jan 2027 (overrides every older rule in this file that conflicts):** only **2 reels a day**,
+published at **07:00** (`am`) and **17:00** (`pm`) IST. `gyaan` (घुमक्कड़ ज्ञान) is stopped. Both slots make
+**code-animated cinematic reels** (see "Code-animated reels" below) — no AI photos with zoom-in/zoom-out. Content is
+useful, little-known travel facts and information from anywhere in India that most people can use and want to share
+(rules, money-saving tricks, railway/flight/permit facts, hidden facts about famous places, festivals worth a trip,
+India-tourism highlights). Himachal / Kashmir weather only when there is real news tourists must know (fresh heavy
+snow, IMD orange/red alert, major road/tunnel/flight closure or reopening). Voice: **fast, energetic, exciting** —
+audio tags `[excited]`, `[energetic]`, one `[serious]` for a warning line; no slow-down with atempo, no long pauses;
+about 150–175 Hindi words for 48–60 s. No news-anchor / bulletin / ticker look.
+
+| Slot | Post at (IST) | Content |
+|---|---|---|
+| `am` | 07:00 | Real Himachal/Kashmir (or other hill) weather news for tourists **only if** there is such news; otherwise a value fact reel. |
+| `pm` | 17:00 | Value fact reel (a different region and category from the `am` reel). |
+
+Runs start early enough to be ready: build, render and check everything first, then wait until the post time
+(`sleep` until 07:00 / 17:00 IST) and publish. If the run is late, publish as soon as it is ready.
+
+### Code-animated reels (owner's rule, 1 Jan 2027)
+
+Every reel is drawn with code and rendered by HyperFrames (HTML + GSAP → MP4), like
+`episodes/2027-01-01-pm/` (the approved sample: circular journey ticket). Copy that folder's `build.py` and `hf/`
+skeleton for each new episode and change the scenes to fit the story — never reuse its scenes unchanged.
+
+* Setup once per run: `mkdir -p ~/hf && cd ~/hf && npm i hyperframes@0.10.85 gsap`; copy `gsap.min.js`, the Noto
+  Devanagari and Inter fonts (`NotoSansDevanagari-ExtraBold/Bold/SemiBold.ttf`, `Inter-Black.otf`) from `assets/fonts` into `episodes/<ep>/hf/assets/` (the template folder keeps only gsap.min.js). The cover can be a static page like `hf/cover.html`, screenshotted with Playwright + /usr/bin/google-chrome. Chrome and ffmpeg are in the image
+  (`npx hyperframes doctor`).
+* Look: cinematic colour grade (teal-and-orange or the story's own palette), moving gradient light blobs, drifting
+  particles, film grain, vignette, a light-leak flash and a punch-in on every cut. Use cheap effects only
+  (radial-gradient blobs, no big CSS `filter: blur` and no `backdrop-filter` — they make renders 5× slower).
+* Motion: every scene has a real animation that explains the fact — a line/route drawing itself, a counter rolling
+  up, a 3-D card flip, a stamp slam, a chart drawing, icons flying in, a calendar flip. 4–8 s per scene, a new visual
+  idea in each, timed to the words in `words.json` (ElevenLabs speech returns word timings in `media[].words`; use
+  them, no separate transcription needed).
+* Never draw India's outer border or any state/country boundary map (boundary accuracy is a legal issue in India);
+  use abstract route diagrams with city dots instead.
+* Captions: 3-word chunks from `words.json`, the spoken word turns yellow, `data-track-kind="captions"`, bottom
+  ~330 px up so Instagram's buttons don't cover them. Keep all other text above 1,450 px height.
+* Sources line at the bottom in small text; brand chip top-left; an end card with +91 70874 88961 and suzutravels.com.
+* Check: `npx hyperframes check` must pass with 0 errors; then `npx hyperframes snapshot --at <6–16 times>` and look at
+  the contact sheet (no overlap, nothing cut off, no empty scene). Render with
+  `npx hyperframes render -o ../video.mp4 --workers 2 --background` and poll its log (about 5–8 min for 55 s).
+* Sound: `tools/mix_reel.sh episodes/<ep> "<cut times>"` does all of this — VO at full level, `assets/music/travel_upbeat.mp3` looped under it at about −22 dB,
+  a `whoosh` on each cut, loudness −14 LUFS; put the cover as a 0.4 s silent first frame.
+* The cover still comes from `engine/thumb.py` (2 variants, keep the stronger) using a snapshot frame of the reel as
+  the background. Images from `creative_generate_image` are no longer needed (saves ElevenLabs credits).
+
+## Old slot table (before 1 Jan 2027, kept for history)
+
+
+
 | Slot | Time (IST) | Content |
 |---|---|---|
 | `am` | 07:40 | **Weather & roads bulletin.** Overnight snow/rain, closed roads & passes, alerts for today, what tourists should do. Himachal by default; switch to Uttarakhand / J&K / Ladakh when the bigger news is there. Brand header: `["हिमाचल", "स्नो बुलेटिन"]` (or e.g. `["उत्तराखंड", "मौसम बुलेटिन"]`). |
@@ -41,7 +92,7 @@ instead; if only a travel company has it, leave it out.
 If the slot's main angle has nothing new since the last run (check `log/runs.csv`), use the other angle — never
 repeat a story already covered unless there is a real update, and say what changed.
 
-## Slot gyaan — घुमक्कड़ ज्ञान (rules that override Steps 2–6)
+## Slot gyaan — STOPPED on 1 Jan 2027 (kept for history)
 
 Goal: viewers say "अरे, ये तो पता ही नहीं था" and send it to a friend. Shares per reach are the main score.
 Audience: Gujarat, Delhi-NCR, Rajasthan, MP, Maharashtra; 18–44; families. Favour topics from those states often.
@@ -125,7 +176,7 @@ Save as `episodes/<ep>/script.txt`.
    `words_download_url` to `episodes/<ep>/words.json`.
 5. Check duration 55–95 s (`ffprobe`). If outside, shorten/lengthen the script once and regenerate.
 
-## Step 5 — visuals (every reel must look new — owner's rule, 2026-12-11)
+## Step 5 — visuals — REPLACED since 1 Jan 2027 by "Code-animated reels" in Slots (keep the "every reel must look new" idea: new scenes, colours and motion each time)
 
 A viewer who saw yesterday's reel must not recognise today's backgrounds. The news changes every day, so the
 pictures must change with it and match today's story. Bright, colourful, cinematic — never grey and samey.
@@ -160,7 +211,7 @@ pictures must change with it and match today's story. Bright, colourful, cinemat
   once per run: if (remaining credits ÷ reels left until the reset, at 2 per day) is below 1,300, make 2 new images
   instead of 3 and note it in the run log. Never exceed the budget to add images.
 
-## Step 6 — episode.json
+## Step 6 — episode.json (old engine; code-animated reels use build.py + hf/ instead; the cover rules below still apply)
 
 Write `episodes/<ep>/episode.json` (see `episodes/2026-12-10-test/episode.json` for a complete example).
 Top level: `date_label` ("11 दिसंबर 2026"), `brand` (2 strings), `ticker` (4–6 short Hindi headlines),
