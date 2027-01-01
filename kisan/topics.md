@@ -3,10 +3,12 @@
 ## Followers asked (first priority: date | platform | question | status)
 
 ## January, by pillar
-- Mon | पाले से आलू और सरसों कैसे बचाएँ (sources seen: IMD "Dos and Don'ts cold wave/ground frost", ICAR-CRIDA bulletin 13 Jan 2023: light evening irrigation, covering) | todo
+- Mon | पाले से आलू और सरसों कैसे बचाएँ (sources seen: IMD "Dos and Don'ts cold wave/ground frost", ICAR-CRIDA bulletin 13 Jan 2023: light evening irrigation, covering) | DONE 2027-01-01 noon
 - Mon | गेहूँ में पहली और दूसरी सिंचाई का सही समय | todo
 - Mon | सरसों में माहू दिखे तो पहला कदम क्या हो | todo
 - Mon | कोहरे में आलू का झुलसा कैसे पहचानें | todo
+- Mon | पाले से झुलसी टहनियाँ तुरंत न काटें, कब काटें (IMD "Dos and Don'ts for Cold Wave": prune at the end of February or early March, https://imdagrimet.gov.in/Files/Dos_Donts/Cold%20wave_Dos_and_Donts.pdf; but the National Disaster Mitigation Plan says prune damaged tips immediately, so check fruit by fruit with a second source) | todo
+- East | बोरो धान की नर्सरी को ठंड से कैसे बचाएँ (same IMD page: cover at night and open in the morning, irrigate in the evening and drain in the morning; ICAR-CRIDA bulletin 23 Dec 2024, West Bengal: cover the seed bed) | todo
 - Tue | ठंड में गाय-भैंस का दूध क्यों घटता है | todo
 - Tue | नवजात बछड़े को पहले घंटे में खीस क्यों | todo
 - Tue | सर्दी में पशु को कितनी बार और कैसा पानी | todo
