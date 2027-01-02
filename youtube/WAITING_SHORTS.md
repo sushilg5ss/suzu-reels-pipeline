@@ -13,4 +13,4 @@ Base: https://sushilg5ss.github.io/suzu-reels-media/reels/
 ## Long guide waiting for YouTube
 | Key | Made | Title | Details | Status |
 |---|---|---|---|---|
-| shimla-feb | 2 Jan 2027 (upload throttled 3 times, 15:41 to 15:46 IST) | Shimla in February 2027: बर्फ़ मिलेगी? मौसम, 3 रात का प्लान और ख़र्च \| Shimla Tour Guide | youtube/2027-01-02-shimla-february/publish.md (files on Pages till 8 Jan) | WAITING: upload once, never twice |
+| shimla-feb | 2 Jan 2027 (upload throttled 4 times, 15:41 to 16:01 IST) | Shimla in February 2027: बर्फ़ मिलेगी? मौसम, 3 रात का प्लान और ख़र्च \| Shimla Tour Guide | youtube/2027-01-02-shimla-february/publish.md (files on Pages till 8 Jan) | WAITING: upload once, never twice |
