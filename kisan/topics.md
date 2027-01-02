@@ -4,7 +4,9 @@
 
 ## January, by pillar
 - Mon | पाले से आलू और सरसों कैसे बचाएँ (sources seen: IMD "Dos and Don'ts cold wave/ground frost", ICAR-CRIDA bulletin 13 Jan 2023: light evening irrigation, covering) | DONE 2027-01-01 noon
-- Mon | गेहूँ में पहली और दूसरी सिंचाई का सही समय, और बारिश से पहले रुकना (sources in daily_brief of 1 Jan 2027) | planned 2027-01-02 morning
+- Mon | गेहूँ में पहली और दूसरी सिंचाई का सही समय, और बारिश से पहले रुकना (sources in daily_brief of 1 Jan 2027) | DONE 2027-01-02 morning (rain rule: 1 cm = next irrigation 5 days later)
+- Mon | गेहूँ की पत्ती कहाँ से पीली है? बीच से, नसों के बीच या ऊपर की पत्ती: जिंक, मैंगनीज़ और सल्फर की पहचान (opened 2 Jan 2027: PAU "Farm Operations in December", https://pau.edu/content/extserv/fo/12.pdf: zinc = leaf yellow in the middle, tip and bottom green; manganese = streaks, veins green; sulphur = upper leaves first; only how to recognise it, no dose) | todo, not before 2027-01-09
+- Mon | तेज़ हवा वाले दिन गेहूँ में पानी क्यों नहीं (opened 2 Jan 2027: PAU Rabi 2025-26 wheat irrigation: do not irrigate on windy days, the crop can lodge, https://pau.edu/content/ccil/pf/pp_rabi.pdf) | todo, good for February and March
 - Mon | सरसों में माहू दिखे तो पहला कदम क्या हो | todo
 - Mon | कोहरे में आलू का झुलसा कैसे पहचानें (opened 1 Jan 2027: IARI agromet bulletin warns of blight in potato and tomato because of high humidity, https://www.iari.res.in/bms/agromet/index.php; no spray dose) | todo, good for 2027-01-04
 - Mon | पाले से झुलसी टहनियाँ तुरंत न काटें, कब काटें (IMD "Dos and Don'ts for Cold Wave": prune at the end of February or early March, https://imdagrimet.gov.in/Files/Dos_Donts/Cold%20wave_Dos_and_Donts.pdf; but the National Disaster Mitigation Plan says prune damaged tips immediately, so check fruit by fruit with a second source) | todo
