@@ -63,3 +63,9 @@ Use the new look (`engine/cine/LOOK.md`) in all three. Open every source again y
 - The noon reel (गमले में धनिया) is live on Instagram and Facebook but NOT on YouTube: Zapier refused the upload 6 times (429, then "throttled").
   The next run that uploads to YouTube: first check the uploads playlist; if the coriander video is not there and the upload works again, upload it too with
   `kisan/episodes/2027-01-02-noon/youtube.md`, then write the video id in runs.csv. If it is still throttled, one try is enough; tell the owner.
+
+## Voice credits (written by the eve run, 2 Jan 2027, 18:30 IST)
+- 42,906 ElevenLabs credits left at 18:10 IST; the rule needed 53,935. The eve slot therefore went out as a still photo post on Instagram and Facebook.
+- If nobody else uses credits, the rule passes again only from about the morning run of 5 Jan. Until then expect photo posts; check account_get_usage first in every run.
+- Coriander reel on YouTube: one more try at 18:14 IST, still "throttled" by Zapier. Still pending, same rule as above (one try per run).
+- A ready way to draw and render a 1080x1350 photo post: kisan/episodes/2027-01-02-eve/draw.js and render_post.py (make new drawings each time).

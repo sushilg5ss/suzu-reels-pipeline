@@ -12,7 +12,10 @@
 - Mon | पाले से झुलसी टहनियाँ तुरंत न काटें, कब काटें (IMD "Dos and Don'ts for Cold Wave": prune at the end of February or early March, https://imdagrimet.gov.in/Files/Dos_Donts/Cold%20wave_Dos_and_Donts.pdf; but the National Disaster Mitigation Plan says prune damaged tips immediately, so check fruit by fruit with a second source) | todo
 - East | बोरो धान की नर्सरी को ठंड से कैसे बचाएँ (same IMD page: cover at night and open in the morning, irrigate in the evening and drain in the morning; ICAR-CRIDA bulletin 23 Dec 2024, West Bengal: cover the seed bed) | todo
 - Tue | ठंड में गाय-भैंस का दूध क्यों घटता है | todo
-- Tue | नवजात बछड़े को पहले घंटे में खीस क्यों | planned 2027-01-02 eve
+- Tue | नवजात बछड़े को पहले घंटे में खीस क्यों | DONE 2027-01-02 eve (still photo post, no voice credits)
+- Tue | नवजात बछड़े को ठंड और निमोनिया से कैसे बचाएँ: सूखा बिछावन, सूखा फ़र्श (opened 2 Jan 2027: LUVAS Hisar, https://luvas.edu.in/downloads/files/n6a1d07bb5507e.pdf: keep the newborn out of cold and damp, use bedding, keep the floor dry; no medicine names) | todo, good for January
+- Tue | पैदा होने के कितनी देर में बछड़ा खड़ा होता है, कब मदद करें (opened 2 Jan 2027: same LUVAS page: normally stands in 15 to 30 minutes, help it if it struggles; weak calf: call the vet) | todo
+- Tue | क्या खीस पिलाने के लिए जेर गिरने का इंतज़ार करना चाहिए? (NOT yet confirmed on a page opened by us; try Indian Farming 64(10), https://epubs.icar.org.in/index.php/IndFarm/article/view/65275, whose text did not open on 2 Jan 2027) | todo, research first
 - Tue | सर्दी में पशु को कितनी बार और कैसा पानी | todo
 - Wed | PM-Kisan की किस्त का स्टेटस कैसे देखें | todo
 - Wed | फसल बीमा: नुकसान होने पर कितने समय में सूचना दें (1 Jan 2027: the 72 hour limit is NOT yet confirmed on an official page; check pmfby.gov.in or the operational guidelines first) | todo
