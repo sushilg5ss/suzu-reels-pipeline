@@ -26,7 +26,9 @@
 - Fri | बकरी पालन शुरू करने से पहले 3 बातें | DONE 2027-01-01 eve
 - Fri | बकरी के बाड़े में कितनी जगह चाहिए, भीड़ से क्या नुकसान (opened 1 Jan 2027: ICAR-CIRG, Indian Farming Jan 2018: adults 1.5 sq m covered, open area about double the covered area, avoid overcrowding, https://krishi.icar.gov.in/jspui/bitstream/123456789/23335/1/Dobling%20rural%20farmers%20income%20%281%29.pdf; BASU manual 66/2025 says 1.2 to 1.5 sq m per adult) | todo
 - Tue | नई गाय-भैंस खरीदी? पहले 3 हफ़्ते अलग क्यों रखें (opened 1 Jan 2027: NDDB, isolation at least 3 weeks with tests for mastitis, brucella, TB and Johne's disease in that time, https://www.dairyknowledge.in/dkp/node/1928; no medicine names or doses) | todo
-- Sat | गमले में धनिया कैसे उगाएँ | planned 2027-01-02 noon
+- Sat | गमले में धनिया कैसे उगाएँ | DONE 2027-01-02 noon (split the grain with a rolling pin, half an inch of soil, three weeks of patience)
+- Sat | गर्मी में धनिया कम क्यों उगता है, छाया जाली से क्या बदला (opened 2 Jan 2027: TNAU/KVK success story, germination only 45 to 60% in the open because of high temperature, about 80% under a 50% shade net, https://agritech.tnau.ac.in/success_stories/pdf/horti/2014/h_ss17_2014.pdf; one farmer's case in Tamil Nadu, say so) | todo, good for March and April
+- Sat | धनिया जल्दी फूल क्यों देने लगता है, पत्ती देर तक कैसे लें (opened 2 Jan 2027: PAU wants a cool climate early and cuts leaves at 20 to 25 cm, https://pau.edu/content/ccil/pf/pp_veg.pdf; Utah State Extension has a part on early flowering, https://extension.usu.edu/yardandgarden/research/cilantro-coriander-in-the-garden; find one Indian page on flowering first) | todo, good for late February
 - Sat | तुलसी सर्दी में क्यों सूखती है | todo
 - Sat | रसोई के कचरे से खाद | todo
 - Sun | हल-बैल से ट्रैक्टर तक | todo
