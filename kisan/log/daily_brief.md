@@ -58,3 +58,8 @@ Use the new look (`engine/cine/LOOK.md`) in all three. Open every source again y
 ## Keep for later
 - Potato blight: IARI on 1 Jan 2027 warns that high humidity makes potato and tomato prone to blight. Good for Monday 4 Jan (फसल और मौसम): how to recognise it, no spray dose.
 - Crop insurance (Wednesday 6 Jan): the "72 hours" limit for reporting a loss was seen only on news and insurer pages. Three government documents opened today do not state it. Do not say it until pmfby.gov.in or the guidelines confirm it.
+
+## Pending on YouTube (written by the noon run, 2 Jan 2027, 13:45 IST)
+- The noon reel (गमले में धनिया) is live on Instagram and Facebook but NOT on YouTube: Zapier refused the upload 6 times (429, then "throttled").
+  The next run that uploads to YouTube: first check the uploads playlist; if the coriander video is not there and the upload works again, upload it too with
+  `kisan/episodes/2027-01-02-noon/youtube.md`, then write the video id in runs.csv. If it is still throttled, one try is enough; tell the owner.
